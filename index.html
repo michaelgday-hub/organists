@@ -881,9 +881,11 @@
           ? '<a class="btn-pdf btn-tablet" href="' + safeUrl(s.externalUrl) + '" target="_blank" rel="noopener">' +
               'Scan on ' + esc(s.repo || 'IMSLP') + ' <span class="lock-icon">↗</span>' +
             '</a>' +
-            '<a class="btn-pdf btn-print" href="' + safeUrl(s.editionsUrl) + '" target="_blank" rel="noopener">' +
-              (s.repo === 'Gallica' ? 'BnF record' : 'All editions') + ' <span class="lock-icon">↗</span>' +
-            '</a>'
+            (s.editionsUrl && s.editionsUrl !== s.externalUrl
+              ? '<a class="btn-pdf btn-print" href="' + safeUrl(s.editionsUrl) + '" target="_blank" rel="noopener">' +
+                  (s.repo === 'Gallica' ? 'BnF record' : 'All editions') + ' <span class="lock-icon">↗</span>' +
+                '</a>'
+              : '')
           : '<a class="btn-pdf btn-tablet" href="' + s.tablet_pdf + '" onclick="return handleScoreDownload(event, \'' + s.tablet_pdf + '\')">' +
               '<span class="lock-icon">' + icon + '</span> Tablet PDF' +
             '</a>' +
