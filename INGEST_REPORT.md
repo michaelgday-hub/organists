@@ -122,7 +122,7 @@ See `IMSLP_BLOCKED` / `CPDL_BLOCKED` / `GITHUB_BLOCKED` lines above. Manual shop
 
 ## Review / merge / roll back
 
-- Review: `git -C ~/Desktop/organists diff pre-ingest-2026-11-29..ingest/2026-11-29 --stat` and `/Users/michaelday/Desktop/organ_library_test/ingest_reports/2026-11-29/catalog_diff_report.md`
+- Review: `git -C ~/Desktop/organists diff pre-ingest-2026-11-29..ingest/2026-11-29 --stat` and `~/Desktop/organ_library_test/ingest_reports/2026-11-29/catalog_diff_report.md`
 - Merge: through the pull request on GitHub (no direct pushes to main).
 - Abandon: `git switch main && git branch -D ingest/2026-11-29` (main was never changed).
 - Roll back main after a merge: `git switch main && git reset --hard pre-ingest-2026-11-29` (then push with care), or restore `backups/master_catalog.2026-11-29.json`.
