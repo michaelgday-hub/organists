@@ -2,34 +2,38 @@
 
 Branch `ingest/2026-11-29` · baseline tag `pre-ingest-2026-11-29`
 
-**Live scores:** 1581 before → 1652 after merge
+**Live scores:** 1652 before → 1683 after merge
 
 ## New scores
 
 | Tradition | Composer | Symbolic | OMR |
 |---|---|---:|---:|
+| French | Jehan Titelouze | 1 | 0 |
 | German | Felix Mendelssohn | 1 | 0 |
-| German | J. S. Bach | 70 | 0 |
+| German | J. S. Bach | 23 | 0 |
+| German | Matthias Weckmann | 1 | 0 |
+| German | RitterC | 1 | 0 |
+| German | ScheidemannH | 4 | 0 |
 
 ## Metadata completeness (non-empty %)
 
 | Field | Before | After |
 |---|---:|---:|
 | `composer` | 100.0 | 100.0 |
-| `catalog_num` | 14.6 | 14.6 |
+| `catalog_num` | 16.0 | 16.0 |
 | `title` | 100.0 | 100.0 |
 | `movement` | 0.7 | 0.7 |
-| `composer_dates` | 70.3 | 70.3 |
-| `tradition` | 70.3 | 70.3 |
-| `era` | 70.3 | 70.3 |
-| `catalog_number` | 58.7 | 58.7 |
-| `publication_year` | 16.6 | 16.6 |
-| `publisher` | 20.6 | 20.6 |
-| `key_signature` | 83.8 | 83.8 |
-| `time_signature` | 84.6 | 84.6 |
-| `staves` | 87.2 | 87.2 |
-| `liturgical_season` | 6.2 | 6.2 |
-| `tags` | 44.4 | 44.4 |
+| `composer_dates` | 70.8 | 70.8 |
+| `tradition` | 70.8 | 70.8 |
+| `era` | 70.8 | 70.8 |
+| `catalog_number` | 59.2 | 59.2 |
+| `publication_year` | 17.2 | 17.2 |
+| `publisher` | 22.1 | 22.1 |
+| `key_signature` | 83.4 | 83.4 |
+| `time_signature` | 84.9 | 84.9 |
+| `staves` | 87.4 | 87.4 |
+| `liturgical_season` | 6.9 | 6.9 |
+| `tags` | 44.5 | 44.5 |
 | `source_repository` | 100.0 | 100.0 |
 | `source_url` | 100.0 | 100.0 |
 
@@ -110,6 +114,7 @@ Branch `ingest/2026-11-29` · baseline tag `pre-ingest-2026-11-29`
 - QUARANTINED: Mutopia_Organ/ScheidemannH/ScheidemannH_HSpre5.ly -> REASON: LilyPond tablet failed for ScheidemannH_HSpre5.ly: to `ScheidemannH_HSpre5_tablet_out.pdf'...
 - QUARANTINED: Mutopia_Organ/TitelouzeJ/TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset.ly -> REASON: LilyPond tablet failed for TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset.ly: : "build_workspace/ly_TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset/TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset_tablet.ly"
 - QUARANTINED: Mutopia_Organ/WeckmannM/WeckmannM_MWfan.ly -> REASON: LilyPond tablet failed for WeckmannM_MWfan.ly: 
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV680.ly -> REASON: LilyPond tablet failed for BachJS_BWV680.ly: 4\rest
 - `needs_review.csv`: 1634 rows
 
 ## Sources that blocked automated downloads
