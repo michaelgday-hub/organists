@@ -1,131 +1,132 @@
-# Ingest report — 2026-11-24 (staging run)
+# Ingest report — 2026-11-29
 
-**Status:** committed and pushed on `ingest/2026-11-24`. Annotated tag `pre-ingest-2026-11-24` is on the old `main` head (`4f97732`). `main` is unchanged until this PR is merged.
+Branch `ingest/2026-11-29` · baseline tag `pre-ingest-2026-11-29`
 
-Commits on the branch:
-1. `89721fe` back up `master_catalog.json` to `backups/master_catalog.2026-11-24.json`
-2. `481dc24` non-destructive metadata backfill of the live catalog
-3. `331dd55` first version of this report
-4. `87d7893` **removed 100 entries** (and their 200 PDFs) at the maintainer's request; list in `ingest_reports/2026-11-24/removed_entries.md`
-5. `482887d` **corrected 12 mangled composer names**, then re-ran the backfill for them; list in `ingest_reports/2026-11-24/composer_corrections.md`
-6. this report
+**Live scores:** 1581 before → 1652 after merge
 
-No new scores were harvested or engraved. The session had no network, LilyPond, Audiveris or `gh`. The pipeline
-code in `organ_library_test/ingest_staging/2026-11-24/code/` is ready for `run_ingest.py` on your Mac.
+## New scores
 
-## Live score count
+| Tradition | Composer | Symbolic | OMR |
+|---|---|---:|---:|
+| German | Felix Mendelssohn | 1 | 0 |
+| German | J. S. Bach | 70 | 0 |
 
-| | Count |
-|---|---:|
-| Live `master_catalog.json` (repo, `main`) | 1,469 |
-| Live PDFs in `scores_tablet/` / `scores_print/` | 1,969 / 1,969 |
-| Drive/local catalog in `organ_library_test` | 1,464 (34 ids exist only live, 29 only locally) |
-| Live catalog after this branch | **1,369** (1,469 − 100 removed) |
-| New scores this run | 0 |
-| Existing PDFs vs `pre-ingest` tag | 200 deleted (the removed entries), 0 modified |
-
-## Metadata backfill (proposed, validated, not promoted)
-
-The backfill was applied to the live catalog after it passed validation: same 1,469 ids, same order, no keys removed,
-no existing non-empty value changed (re-checked independently against the tag). 20 conflicts are listed in
-`ingest_reports/2026-11-24/catalog_diff_report.md` but not applied. The percentages below are from the 1,464-entry
-local run; the live run gives the same figures to within 0.5 points (staves 100 %).
+## Metadata completeness (non-empty %)
 
 | Field | Before | After |
 |---|---:|---:|
-| title | 0 % | 100 % |
-| key_signature / time_signature | 0 % | 97.5 % / 96.9 % |
-| staves | 0 % | 98.3 % |
-| source_repository / source_url | 0 % | 99.8 % |
-| tradition / era / composer_dates | 0 % | 64.3 % / 64.3 % / 64.1 % |
-| catalog_number | 0 % | 55.5 % |
-| tags | 0 % | 47.0 % |
-| publisher | 0 % | 5.5 % |
-| liturgical_season | 0 % | 4.1 % |
-| publication_year | 0 % | 2.4 % (claimed only where the source says public domain) |
-| movement | 0 % | 0.8 % |
+| `composer` | 100.0 | 100.0 |
+| `catalog_num` | 14.6 | 14.6 |
+| `title` | 100.0 | 100.0 |
+| `movement` | 0.7 | 0.7 |
+| `composer_dates` | 70.3 | 70.3 |
+| `tradition` | 70.3 | 70.3 |
+| `era` | 70.3 | 70.3 |
+| `catalog_number` | 58.7 | 58.7 |
+| `publication_year` | 16.6 | 16.6 |
+| `publisher` | 20.6 | 20.6 |
+| `key_signature` | 83.8 | 83.8 |
+| `time_signature` | 84.6 | 84.6 |
+| `staves` | 87.2 | 87.2 |
+| `liturgical_season` | 6.2 | 6.2 |
+| `tags` | 44.4 | 44.4 |
+| `source_repository` | 100.0 | 100.0 |
+| `source_url` | 100.0 | 100.0 |
 
-Tradition after backfill: German 848, English 34, French 32, American 16, Italian 8, Spanish 3, none 523.
-504 of the 523 are the "Traditional / Hymnal" entries.
+## Quarantine and review
 
-## Decisions applied (2026-11-24)
+- QUARANTINED: Mutopia_Organ/BenoitP/BenoitP_benoit_magnificat_benoit_magnificat.ly -> REASON: LilyPond tablet failed for BenoitP_benoit_magnificat_benoit_magnificat.ly:  error: failed files: "build_workspace/ly_BenoitP_benoit_magnificat_benoit_magnificat/BenoitP_benoit_magnificat_benoit_magnificat_tablet.ly"
+- QUARANTINED: Mutopia_Organ/HandelGF/HandelGF_BWV351_LaRej.ly -> REASON: LilyPond tablet failed for HandelGF_BWV351_LaRej.ly: ndelGF_BWV351_LaRej_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/Mendelssohn-BartholdyF/Mendelssohn-BartholdyF_O23_Mendelssohn-BartholdyF_op_23_No_1.ly -> REASON: LilyPond tablet failed for Mendelssohn-BartholdyF_O23_Mendelssohn-BartholdyF_op_23_No_1.ly: pace/ly_Mendelssohn-BartholdyF_O23_Mendelssohn-BartholdyF_op_23_No_1/Mendelssohn-BartholdyF_O23_Mendelssohn-BartholdyF_op_23_No_1_tablet.ly"
+- QUARANTINED: Mutopia_Organ/Mendelssohn-BartholdyF/Mendelssohn-BartholdyF_O37_nr3.ly -> REASON: LilyPond tablet failed for Mendelssohn-BartholdyF_O37_nr3.ly: 3_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/Mendelssohn-BartholdyF/Mendelssohn-BartholdyF_O69_Nunc-dimittis.ly -> REASON: LilyPond tablet failed for Mendelssohn-BartholdyF_O69_Nunc-dimittis.ly: 
+- QUARANTINED: Mutopia_Organ/MozartWA/MozartWA_KV626_score.ly -> REASON: LilyPond tablet failed for MozartWA_KV626_score.ly: `MozartWA_KV626_score_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/RitterC/RitterC_CRson_CRson.ly -> REASON: LilyPond tablet failed for RitterC_CRson_CRson.ly: to `RitterC_CRson_CRson_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/ScheidemannH/ScheidemannH_HSpre13_HSpre13.ly -> REASON: LilyPond tablet failed for ScheidemannH_HSpre13_HSpre13.ly: pre13_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/ScheidemannH/ScheidemannH_HSpre3_HSpre3.ly -> REASON: LilyPond tablet failed for ScheidemannH_HSpre3_HSpre3.ly: e3_HSpre3_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/ScheidemannH/ScheidemannH_HSpre4_HSpre4.ly -> REASON: LilyPond tablet failed for ScheidemannH_HSpre4_HSpre4.ly: e4_HSpre4_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/ScheidemannH/ScheidemannH_HSpre5_HSpre5.ly -> REASON: LilyPond tablet failed for ScheidemannH_HSpre5_HSpre5.ly: e5_HSpre5_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/TarregaF/TarregaF_Alhambra_AlhambraAll.ly -> REASON: LilyPond tablet failed for TarregaF_Alhambra_AlhambraAll.ly: All_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/TarregaF/TarregaF_Alhambra_AlhambraOrgan.ly -> REASON: LilyPond tablet failed for TarregaF_Alhambra_AlhambraOrgan.ly: tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/TarregaF/TarregaF_Alhambra_AlhambraViolin.ly -> REASON: LilyPond tablet failed for TarregaF_Alhambra_AlhambraViolin.ly: blet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/TitelouzeJ/TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset_Titelouze-Conditor_alme_siderum-1er_verset.ly -> REASON: LilyPond tablet failed for TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset_Titelouze-Conditor_alme_siderum-1er_verset.ly: Conditor_alme_siderum-1er_verset/TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset_Titelouze-Conditor_alme_siderum-1er_verset_tablet.ly"
+- QUARANTINED: Mutopia_Organ/WeckmannM/WeckmannM_MWfan_MWfan.ly -> REASON: LilyPond tablet failed for WeckmannM_MWfan_MWfan.ly: ckmannM_MWfan_MWfan_tablet_out.pdf'...
+- [2026-11-24 16:58:50] IMSLP_BLOCKED: PMLP8167-Franck_-_3_Chorals_for_Organ_(Organ_Score).pdf: served text/html (1410 bytes) instead of a PDF — treated as an access policy (disclaimer/interstitial). Not bypassed. Metadata-only mode.
+- [2026-11-24 16:58:56] IMSLP_BLOCKED: PMLP10109-widor1.pdf: served text/html (1410 bytes) instead of a PDF — treated as an access policy (disclaimer/interstitial). Not bypassed. Metadata-only mode.
+- [2026-11-24 17:01:13] CPDL_BLOCKED: HTTP 403 for https://www.cpdl.org/wiki/api.php?action=query&list=search&srsearch=%22William+Byrd%22+organ&srlimit=50&format=json&formatversion=2. Skipped this run.
+- [2026-11-24 17:02:35] IMSLP_BLOCKED: PMLP8167-Franck_-_3_Chorals_for_Organ_(Organ_Score).pdf: served text/html (1410 bytes) instead of a PDF — treated as an access policy (disclaimer/interstitial). Not bypassed. Metadata-only mode.
+- [2026-11-24 17:02:38] IMSLP_BLOCKED: PMLP10109-widor1.pdf: served text/html (1410 bytes) instead of a PDF — treated as an access policy (disclaimer/interstitial). Not bypassed. Metadata-only mode.
+- [2026-11-24 17:02:47] CPDL_BLOCKED: HTTP 403 for https://www.cpdl.org/wiki/api.php?action=query&list=search&srsearch=%22William+Byrd%22+organ&srlimit=50&format=json&formatversion=2. Skipped this run.
+- [2026-11-24 17:05:12] IMSLP_BLOCKED: PMLP8167-Franck_-_3_Chorals_for_Organ_(Organ_Score).pdf: served text/html (1410 bytes) instead of a PDF — treated as an access policy (disclaimer/interstitial). Not bypassed. Metadata-only mode.
+- [2026-11-24 17:05:15] IMSLP_BLOCKED: PMLP10109-widor1.pdf: served text/html (1410 bytes) instead of a PDF — treated as an access policy (disclaimer/interstitial). Not bypassed. Metadata-only mode.
+- [2026-11-24 18:37:28] IMSLP_BLOCKED: PMLP8167-Franck_-_3_Chorals_for_Organ_(Organ_Score).pdf: served text/html (1410 bytes) instead of a PDF — treated as an access policy (disclaimer/interstitial). Not bypassed. Metadata-only mode.
+- [2026-11-24 18:37:31] IMSLP_BLOCKED: PMLP10109-widor1.pdf: served text/html (1410 bytes) instead of a PDF — treated as an access policy (disclaimer/interstitial). Not bypassed. Metadata-only mode.
+- [2026-11-24 21:25:01] CPDL_BLOCKED: HTTP 403 for https://www.cpdl.org/wiki/api.php?action=query&list=search&srsearch=%22William+Byrd%22+organ&srlimit=50&format=json&formatversion=2. Skipped this run.
+- [2026-11-24 21:26:05] IMSLP_BLOCKED: PMLP8167-Franck_-_3_Chorals_for_Organ_(Organ_Score).pdf: served text/html (1410 bytes) instead of a PDF — treated as an access policy (disclaimer/interstitial). Not bypassed. Metadata-only mode.
+- [2026-11-24 21:26:08] IMSLP_BLOCKED: PMLP10109-widor1.pdf: served text/html (1410 bytes) instead of a PDF — treated as an access policy (disclaimer/interstitial). Not bypassed. Metadata-only mode.
+- [2026-11-24 21:26:13] CPDL_BLOCKED: HTTP 403 for https://www.cpdl.org/wiki/api.php?action=query&list=search&srsearch=%22William+Byrd%22+organ&srlimit=50&format=json&formatversion=2. Skipped this run.
+- [2026-11-25 21:36:27] OMR_QUARANTINED: pdf_inbox/English/Hubert_Parry/IMSLP139875-PMLP265075-Parry_Elegy.pdf -> Audiveris exit 1; Audiveris reported errors or abandoned pages; no .mxl produced
+- [2026-11-25 21:38:53] OMR_QUARANTINED: pdf_inbox/English/Hubert_Parry/IMSLP140867-PMLP266426-Parry_Fantasia_and_Fugue.pdf -> Audiveris reported errors or abandoned pages
+- [2026-11-25 21:38:54] OMR_QUARANTINED: pdf_inbox/French/César_Franck/IMSLP03799-CantabileFranck.pdf -> Audiveris exit 1; Audiveris reported errors or abandoned pages; no .mxl produced
+- [2026-11-25 21:38:56] OMR_QUARANTINED: pdf_inbox/French/César_Franck/IMSLP03800-FantasiaAmajorFranck.pdf -> Audiveris exit 1; Audiveris reported errors or abandoned pages; no .mxl produced
+- [2026-11-25 21:38:59] OMR_QUARANTINED: pdf_inbox/French/Louis_Vierne/IMSLP04007-VierneOrganSymphonieNo3.pdf -> Audiveris exit 1; Audiveris reported errors or abandoned pages; no .mxl produced
+- [2026-11-25 21:43:10] OMR_QUARANTINED: pdf_inbox/English/Hubert_Parry/IMSLP139875-PMLP265075-Parry_Elegy.pdf -> Audiveris exit 1; Audiveris reported errors or abandoned pages; no .mxl produced
+- [2026-11-25 21:45:30] OMR_QUARANTINED: pdf_inbox/English/Hubert_Parry/IMSLP140867-PMLP266426-Parry_Fantasia_and_Fugue.pdf -> Audiveris reported errors or abandoned pages
+- [2026-11-25 21:47:36] OMR_QUARANTINED: pdf_inbox/French/César_Franck/IMSLP03799-CantabileFranck.pdf -> 18/86 measures rhythmically incomplete or overfull
+- [2026-11-25 22:02:38] OMR_QUARANTINED: pdf_inbox/French/César_Franck/IMSLP03800-FantasiaAmajorFranck.pdf -> Audiveris exit -1; no .mxl produced
+- [2026-11-25 22:16:53] OMR_QUARANTINED: pdf_inbox/French/Louis_Vierne/IMSLP04007-VierneOrganSymphonieNo3.pdf -> Audiveris reported errors or abandoned pages
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV528_SonataIV/BachJS_BWV528_SonataIV.ly -> REASON: LilyPond tablet failed for BachJS_BWV528_SonataIV.ly: S_BWV528_SonataIV_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV542.ly -> REASON: LilyPond tablet failed for BachJS_BWV542.ly: es b d
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV544.ly -> REASON: LilyPond tablet failed for BachJS_BWV544.ly: di'...
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV582.ly -> REASON: LilyPond tablet failed for BachJS_BWV582.ly: emUp h
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV605.ly -> REASON: LilyPond tablet failed for BachJS_BWV605.ly: ems...
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV616.ly -> REASON: LilyPond tablet failed for BachJS_BWV616.ly: 32 fis
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV617.ly -> REASON: LilyPond tablet failed for BachJS_BWV617.ly: rest e
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV618.ly -> REASON: LilyPond tablet failed for BachJS_BWV618.ly: ems...
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV624.ly -> REASON: LilyPond tablet failed for BachJS_BWV624.ly: ems...
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV625_ChristlagMut.ly -> REASON: LilyPond tablet failed for BachJS_BWV625_ChristlagMut.ly: ore {
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV635.ly -> REASON: LilyPond tablet failed for BachJS_BWV635.ly: ems...
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV638.ly -> REASON: LilyPond tablet failed for BachJS_BWV638.ly: ems...
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV639_Ich_ruf_zu_dir2.ly -> REASON: LilyPond tablet failed for BachJS_BWV639_Ich_ruf_zu_dir2.ly: ir2_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV641.ly -> REASON: LilyPond tablet failed for BachJS_BWV641.ly: ems...
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV642.ly -> REASON: LilyPond tablet failed for BachJS_BWV642.ly:  c32 d
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV652.ly -> REASON: LilyPond tablet failed for BachJS_BWV652.ly:  g h g
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV654.ly -> REASON: LilyPond tablet failed for BachJS_BWV654.ly: d\rest
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV659.ly -> REASON: LilyPond tablet failed for BachJS_BWV659.ly: g c a4
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV660.ly -> REASON: LilyPond tablet failed for BachJS_BWV660.ly: ems...
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV662.ly -> REASON: LilyPond tablet failed for BachJS_BWV662.ly: is d8~
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV675.ly -> REASON: LilyPond tablet failed for BachJS_BWV675.ly: ems...
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV678.ly -> REASON: LilyPond tablet failed for BachJS_BWV678.ly: ( es!)
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV680.ly -> REASON: LilyPond tablet failed for BachJS_BWV680.ly: 4\rest
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV681.ly -> REASON: LilyPond tablet failed for BachJS_BWV681.ly: 4\rest
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV682.ly -> REASON: LilyPond tablet failed for BachJS_BWV682.ly: ems...
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV687.ly -> REASON: LilyPond tablet failed for BachJS_BWV687.ly: 2\rest
+- QUARANTINED: Mutopia_Organ/BachJS/BachJS_BWV769/BachJS_BWV769.ly -> REASON: LilyPond tablet failed for BachJS_BWV769.ly: est e4
+- QUARANTINED: Mutopia_Organ/Mendelssohn-BartholdyF/Mendelssohn-BartholdyF_O37_nr3.ly -> REASON: LilyPond tablet failed for Mendelssohn-BartholdyF_O37_nr3.ly: 3_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/RitterC/RitterC_CRson.ly -> REASON: LilyPond tablet failed for RitterC_CRson.ly: ems...
+- QUARANTINED: Mutopia_Organ/ScheidemannH/ScheidemannH_HSpre13.ly -> REASON: LilyPond tablet failed for ScheidemannH_HSpre13.ly: `ScheidemannH_HSpre13_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/ScheidemannH/ScheidemannH_HSpre3.ly -> REASON: LilyPond tablet failed for ScheidemannH_HSpre3.ly: to `ScheidemannH_HSpre3_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/ScheidemannH/ScheidemannH_HSpre4.ly -> REASON: LilyPond tablet failed for ScheidemannH_HSpre4.ly: to `ScheidemannH_HSpre4_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/ScheidemannH/ScheidemannH_HSpre5.ly -> REASON: LilyPond tablet failed for ScheidemannH_HSpre5.ly: to `ScheidemannH_HSpre5_tablet_out.pdf'...
+- QUARANTINED: Mutopia_Organ/TitelouzeJ/TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset.ly -> REASON: LilyPond tablet failed for TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset.ly: : "build_workspace/ly_TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset/TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset_tablet.ly"
+- QUARANTINED: Mutopia_Organ/WeckmannM/WeckmannM_MWfan.ly -> REASON: LilyPond tablet failed for WeckmannM_MWfan.ly: 
+- `needs_review.csv`: 1634 rows
 
-| Decision | Result |
-|---|---|
-| Delete hymns with 2001–2012 texts | 34 Open Hymnal entries removed (including the 2011 Pachelbel "Kanon" setting) |
-| Delete Humdrum "Copyright 1994" files | 44 removed: WTC fugues, Inventions, and CCARH chorales BWV 277, 281, 366 |
-| Delete non-organ pieces | Inventions, 15 Sinfonias, WTC fugues, Brahms Op. 118 No. 2, Op. 39 No. 10, Op. 49 No. 4, and Op. 94 No. 4 *Sapphische Ode* (it had been mislabelled as the organ prelude Op. 122 No. 1), and Tárrega *Alhambra* ×3 |
-| Keep CC BY 4.0 files | C. J. Brown *Wedding Music* kept (also all CC BY-SA Mutopia files) |
-| Fix mangled composer names | 12 entries: Crger→Crüger, George→Georg Rhau, Redhead, Vaughan Williams (Kingsfold), Klug's Geistliche Lieder (1543); a truncated "from" → Traditional / Hymnal |
-| Accept 2-staff chorales | no change |
-| Delete entries pointing to missing files | none in the live catalog (every entry has both PDFs and a source file). The one stale entry (`Bach_BWV846`) was only in the pipeline catalog; the patched agent now drops entries whose source is missing |
+## Sources that blocked automated downloads
 
-Total removed: 100 entries (the categories overlap). Everything can be restored from tag `pre-ingest-2026-11-24`.
+See `IMSLP_BLOCKED` / `CPDL_BLOCKED` / `GITHUB_BLOCKED` lines above. Manual shopping list: `imslp_candidates.csv` → download in a browser into `pdf_inbox/_manual/`, then `python3 harvest_imslp.py intake`.
 
-**Making it stick:** `catalog_exclusions.json` (100 ids, 101 source paths) stops the patched agent from rebuilding or
-re-publishing any of these. `run_ingest.py` now starts each run from the published catalog, so the removals and composer
-fixes aren't overwritten by the older pipeline catalog in Google Drive. The merge also matches entries by source path,
-not just id.
+## Verification
 
-## Pipeline code (in `code/`; nothing installed over the originals)
+- ✅ all new scores have multi-page tablet + print PDFs; no existing score changed; catalog validates
 
-- `dual_target_agent.py` is built from the original by `patches/patch_dual_target_agent.py`
-  (diff in `patches/dual_target_agent.diff`):
-  - Refuses to run when `~/Desktop/organists` is on `main`.
-  - Commits only the catalog and scores, pushes the current branch, never force-pushes, and never
-    overwrites a published PDF.
-  - Merges the catalog instead of rewriting it. Entries that weren't rebuilt are kept, and new ids
-    get `ingest_method`.
-  - Writes composer, opus and `pdftitle`/`pdfauthor`/`pdfsubject` into the LilyPond headers.
-  - Writes work, movement, composer and rights into the MusicXML working copies, without overwriting
-    an encoder's existing rights.
-  - Appends to `build_audit.log` instead of overwriting it.
-  - **Bug fixed:** `main()` used to overwrite `master_catalog.json` from scratch on every run. That
-    dropped quarantined entries and any field the agent didn't write, which is likely why metadata
-    has been eroding.
-- `harvest_imslp.py` replaces `harvest_imslp_pdfs.py`. The old harvester scraped HTML with a fake
-  Chrome User-Agent, and `patch_imslp_cookie.py` forged the disclaimer cookie. The new one uses only
-  the MediaWiki API and works in three modes: `probe`, `candidates` (writes `imslp_candidates.csv`)
-  and `intake` (reads from `pdf_inbox/_manual/`). It checks that the imprint year is ≤ 1930, rejects
-  reprints after 1930, NC/ND licenses, covers and parts, and logs rejections to `needs_review.csv`.
-- `harvest_open_symbolic.py` covers CPDL (organ-only, license-checked) and Humdrum/GitHub (checks the
-  LICENSE, converts `.krn` with music21, keeps `!!!COM/OTL/OPS`). **It hasn't been tested against the
-  live sites.** Run it with `--dry-run` first.
-- `pdf_to_mxl_bridge.py` is new; there was no such file before. It requires a sidecar, runs
-  Audiveris in batches of 5 with a per-file timeout, and applies the quality gate: Audiveris errors,
-  measures per page, staff count 2 or 3, and more than 10 % of measures incomplete or overfull.
-  After that it injects the metadata.
-- `polite_http.py`: an honest User-Agent built from `ORGAN_INGEST_CONTACT`, 1 request per 3 s per
-  host, `robots.txt`, `Retry-After`, exponential back-off, and an on-disk cache.
-- `composer_registry.json` + `organ_registry.py`: one lookup table (95 composers, including the
-  Mutopia slugs) shared by every script.
-- `run_ingest.py` is the single command. It was tested end-to-end against a scratch git repo:
-  tag → backup → branch → commits per tradition → catalog commit → verification (an edited existing
-  PDF is caught) → report. `main` stayed untouched.
+## Review / merge / roll back
 
-## To run it on your Mac
+- Review: `git -C ~/Desktop/organists diff pre-ingest-2026-11-29..ingest/2026-11-29 --stat` and `/Users/michaelday/Desktop/organ_library_test/ingest_reports/2026-11-29/catalog_diff_report.md`
+- Merge: through the pull request on GitHub (no direct pushes to main).
+- Abandon: `git switch main && git branch -D ingest/2026-11-29` (main was never changed).
+- Roll back main after a merge: `git switch main && git reset --hard pre-ingest-2026-11-29` (then push with care), or restore `backups/master_catalog.2026-11-29.json`.
 
-```bash
-cd ~/Desktop/organ_library_test
-cp ingest_staging/2026-11-24/code/*.py ingest_staging/2026-11-24/code/*.json \
-   ingest_staging/2026-11-24/code/frontend_schema_keys.txt .      # replaces dual_target_agent.py (backups exist)
-export ORGAN_INGEST_CONTACT="you@example.com"                      # or ingest_config.local.json (keep out of git)
-python3 harvest_imslp.py probe                                     # decides download vs metadata-only
-python3 harvest_open_symbolic.py all --dry-run                     # sanity-check CPDL/Humdrum matching
-python3 run_ingest.py --no-push                                    # full run, commits on ingest/<date> only
-git -C ~/Desktop/organists push -u origin ingest/$(date +%F)       # after reviewing
-gh pr create --base main --head ingest/$(date +%F) --body-file ingest_reports/$(date +%F)/INGEST_REPORT.md
-```
+## Next run
 
-Roll back: `git switch main && git branch -D ingest/<date>`. Main isn't touched until you merge the PR.
-After a merge, `git reset --hard pre-ingest-<date>` or restore `backups/master_catalog.<date>.json`.
-
-## Notes
-
-- `dual_target_agent.py` hardcodes a Google Drive path that contains your Gmail address. Keep the
-  pipeline code out of the public `organists` repo. Use a separate private repo
-  (`git init` in `organ_library_test`).
-- The *Long and Winding Road* files in `organ_library_test` are copyrighted. They aren't referenced by
-  the catalog, so the patched agent won't publish them. Don't add them to any repo.
-- `index.html` (which uses keys like `s.bwv`, `s.title`, `s.english`, `s.use`) wasn't available.
-  `frontend_schema_keys.txt` treats every existing key as required until you've checked its mapping.
+`python3 run_ingest.py`
