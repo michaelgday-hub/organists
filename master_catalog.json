@@ -1086,6 +1086,35 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV14_5_bwv14_5_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv14 5 Bwv14 5 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV14_5_bwv14_5_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV14_5_bwv14_5_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV14_5_bwv14_5_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 14/5",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 14/5",
+    "key_signature": "G minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "Bach_BWV151_5_bwv151_5_mxl",
     "catalog_num": "",
     "composer": "J. S. Bach",
@@ -3718,6 +3747,35 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV25_6_bwv25_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv25 6 Bwv25 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV25_6_bwv25_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV25_6_bwv25_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV25_6_bwv25_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 25/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 25/6",
+    "key_signature": "C major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "Bach_BWV260_bwv260_mxl",
     "catalog_num": "",
     "composer": "J. S. Bach",
@@ -3999,6 +4057,35 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV26_6_bwv26_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv26 6 Bwv26 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV26_6_bwv26_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV26_6_bwv26_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV26_6_bwv26_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 26/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 26/6",
+    "key_signature": "A minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "BWV_270",
     "catalog_num": "BWV 270",
     "composer": "J. S. Bach",
@@ -4266,6 +4353,35 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV27_6_bwv27_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv27 6 Bwv27 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV27_6_bwv27_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV27_6_bwv27_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV27_6_bwv27_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 27/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 27/6",
+    "key_signature": "B♭ major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "Bach_BWV280_bwv280_mxl",
     "catalog_num": "",
     "composer": "J. S. Bach",
@@ -4522,6 +4638,35 @@
     "era": "Baroque",
     "catalog_number": "BWV 289",
     "key_signature": "E minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV28_6_bwv28_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv28 6 Bwv28 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV28_6_bwv28_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV28_6_bwv28_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV28_6_bwv28_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 28/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 28/6",
+    "key_signature": "A minor",
     "time_signature": "4/4",
     "staves": 3,
     "source_repository": "Local Corpus",
@@ -5139,6 +5284,35 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV30_6_bwv30_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv30 6 Bwv30 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV30_6_bwv30_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV30_6_bwv30_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV30_6_bwv30_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 30/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 30/6",
+    "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "BWV_310",
     "catalog_num": "BWV 310",
     "composer": "J. S. Bach",
@@ -5420,6 +5594,35 @@
     "era": "Baroque",
     "catalog_number": "BWV 319",
     "key_signature": "E minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV31_9_bwv31_9_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv31 9 Bwv31 9 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV31_9_bwv31_9_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV31_9_bwv31_9_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV31_9_bwv31_9_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 31/9",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 31/9",
+    "key_signature": "C major",
     "time_signature": "4/4",
     "staves": 3,
     "source_repository": "Local Corpus",
@@ -5717,6 +5920,35 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV32_6_bwv32_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv32 6 Bwv32 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV32_6_bwv32_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV32_6_bwv32_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV32_6_bwv32_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 32/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 32/6",
+    "key_signature": "G major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "Bach_BWV330_bwv330_mxl",
     "catalog_num": "",
     "composer": "J. S. Bach",
@@ -5991,6 +6223,35 @@
     "era": "Baroque",
     "catalog_number": "BWV 339",
     "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV33_6_bwv33_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv33 6 Bwv33 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV33_6_bwv33_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV33_6_bwv33_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV33_6_bwv33_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 33/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 33/6",
+    "key_signature": "C major",
     "time_signature": "4/4",
     "staves": 3,
     "source_repository": "Local Corpus",
@@ -6852,6 +7113,64 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV36_4_bwv36_4-2_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv36 4 Bwv36 4-2 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV36_4_bwv36_4-2_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV36_4_bwv36_4-2_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV36_4_bwv36_4-2_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 36/4",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 36/4",
+    "key_signature": "D major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV36_8_bwv36_8-2_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv36 8 Bwv36 8-2 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV36_8_bwv36_8-2_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV36_8_bwv36_8-2_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV36_8_bwv36_8-2_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 36/8",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 36/8",
+    "key_signature": "B minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "Bach_BWV370_bwv370_mxl",
     "catalog_num": "",
     "composer": "J. S. Bach",
@@ -7126,6 +7445,35 @@
     "era": "Baroque",
     "catalog_number": "BWV 379",
     "key_signature": "G major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV37_6_bwv37_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv37 6 Bwv37 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV37_6_bwv37_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV37_6_bwv37_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV37_6_bwv37_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 37/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 37/6",
+    "key_signature": "A major",
     "time_signature": "4/4",
     "staves": 3,
     "source_repository": "Local Corpus",
@@ -7419,6 +7767,35 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV38_6_bwv38_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv38 6 Bwv38 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV38_6_bwv38_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV38_6_bwv38_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV38_6_bwv38_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 38/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 38/6",
+    "key_signature": "A minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "Bach_BWV390_bwv390_mxl",
     "catalog_num": "",
     "composer": "J. S. Bach",
@@ -7695,6 +8072,35 @@
     "era": "Baroque",
     "catalog_number": "BWV 399",
     "key_signature": "E minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV39_7_bwv39_7_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv39 7 Bwv39 7 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV39_7_bwv39_7_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV39_7_bwv39_7_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV39_7_bwv39_7_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 39/7",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 39/7",
+    "key_signature": "B♭ major",
     "time_signature": "4/4",
     "staves": 3,
     "source_repository": "Local Corpus",
@@ -8003,6 +8409,93 @@
     "era": "Baroque",
     "catalog_number": "BWV 409",
     "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV40_3_bwv40_3_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv40 3 Bwv40 3 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV40_3_bwv40_3_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV40_3_bwv40_3_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV40_3_bwv40_3_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 40/3",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 40/3",
+    "key_signature": "D minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV40_6_bwv40_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv40 6 Bwv40 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV40_6_bwv40_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV40_6_bwv40_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV40_6_bwv40_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 40/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 40/6",
+    "key_signature": "D minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV40_8_bwv40_8_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv40 8 Bwv40 8 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV40_8_bwv40_8_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV40_8_bwv40_8_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV40_8_bwv40_8_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 40/8",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 40/8",
+    "key_signature": "C minor",
     "time_signature": "4/4",
     "staves": 3,
     "source_repository": "Local Corpus",
@@ -8563,6 +9056,35 @@
     "era": "Baroque",
     "catalog_number": "BWV 429",
     "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV42_7_bwv42_7_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv42 7 Bwv42 7 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV42_7_bwv42_7_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV42_7_bwv42_7_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV42_7_bwv42_7_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 42/7",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 42/7",
+    "key_signature": "F♯ minor",
     "time_signature": "4/4",
     "staves": 3,
     "source_repository": "Local Corpus",
@@ -22265,6 +22787,41 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1624"
   },
   {
+    "id": "BachJS_BWV565_ToccataFugue",
+    "catalog_num": "BWV 565",
+    "composer": "J. S. Bach",
+    "title_de": "Toccata and Fugue in D Minor",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV565_ToccataFugue.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV565_ToccataFugue_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV565_ToccataFugue_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Toccata and Fugue in D Minor",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 565",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Gesellschaft Ausgabe, 1867",
+    "key_signature": "D minor",
+    "time_signature": "4/4",
+    "staves": 2,
+    "tags": [
+      "Fugue",
+      "Toccata"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1780"
+  },
+  {
     "id": "BachJS_BWV568_bwv-568",
     "catalog_num": "BWV 568",
     "composer": "J. S. Bach",
@@ -22536,6 +23093,43 @@
     ],
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=772"
+  },
+  {
+    "id": "BWV_605",
+    "catalog_num": "BWV 605",
+    "composer": "J. S. Bach",
+    "title_de": "Der Tag, der ist so freudenreich",
+    "title_en": "O Hail the Day So Rich in Cheer",
+    "season": "Christmas",
+    "service_use": [
+      "Postlude",
+      "Festival"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV605.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_605_Tablet.pdf",
+      "print_pdf": "Bach_BWV_605_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Der Tag, der ist so freudenreich",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 605",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Peters 8660 & Autograph",
+    "key_signature": "G major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas",
+      "Postlude"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=773"
   },
   {
     "id": "BWV_606",
@@ -23234,6 +23828,41 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=718"
   },
   {
+    "id": "BWV_626",
+    "catalog_num": "BWV 626",
+    "composer": "J. S. Bach",
+    "title_de": "Jesus Christus, unser Heiland",
+    "title_en": "Jesus Christ, Our Savior, Who Overcame",
+    "season": "Easter",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV626.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_626_Tablet.pdf",
+      "print_pdf": "Bach_BWV_626_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Jesus Christus, unser Heiland",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 626",
+    "publisher": "Autograph",
+    "key_signature": "A minor",
+    "time_signature": "12/8",
+    "staves": 3,
+    "liturgical_season": "Easter",
+    "tags": [
+      "Easter"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1134"
+  },
+  {
     "id": "BWV_627",
     "catalog_num": "BWV 627",
     "composer": "J. S. Bach",
@@ -23746,6 +24375,38 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1174"
   },
   {
+    "id": "BWV_642",
+    "catalog_num": "BWV 642",
+    "composer": "J. S. Bach",
+    "title_de": "Wer nur den lieben Gott lässt walten",
+    "title_en": "Who Suffers God Alone to Guide Him",
+    "season": "Trinity / Providence",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV642.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_642_Tablet.pdf",
+      "print_pdf": "Bach_BWV_642_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Wer nur den lieben Gott lässt walten",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 642",
+    "publisher": "Autograph",
+    "key_signature": "A minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Trinity / Providence",
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1183"
+  },
+  {
     "id": "BWV_643",
     "catalog_num": "BWV 643",
     "composer": "J. S. Bach",
@@ -23780,6 +24441,38 @@
     ],
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=710"
+  },
+  {
+    "id": "BWV_644",
+    "catalog_num": "BWV 644",
+    "composer": "J. S. Bach",
+    "title_de": "Ach wie nichtig, ach wie flüchtig",
+    "title_en": "Ah How Vain, Ah How Fleeting",
+    "season": "Eternity / Transience of Life",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff (Pedal Running Scale)",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV644.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_644_Tablet.pdf",
+      "print_pdf": "Bach_BWV_644_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Ach wie nichtig, ach wie flüchtig",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 644",
+    "publisher": "Edition Peters 8660",
+    "key_signature": "D minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Eternity / Transience of Life",
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1184"
   },
   {
     "id": "BachJS_BWV645",
@@ -23877,6 +24570,37 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=728"
   },
   {
+    "id": "BachJS_BWV648",
+    "catalog_num": "BWV 648",
+    "composer": "J. S. Bach",
+    "title_de": "Meine Seele erhebt den Herren",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV648.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV648_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV648_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Meine Seele erhebt den Herren",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 648",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "D minor",
+    "time_signature": "6/8",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=742"
+  },
+  {
     "id": "BachJS_BWV649",
     "catalog_num": "BWV 649",
     "composer": "J. S. Bach",
@@ -23972,6 +24696,40 @@
     ],
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=633"
+  },
+  {
+    "id": "BachJS_BWV652",
+    "catalog_num": "BWV 652",
+    "composer": "J. S. Bach",
+    "title_de": "Komm, heiliger Geist, Herre Gott",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV652.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV652_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV652_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Komm, heiliger Geist, Herre Gott",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 652",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "G major",
+    "time_signature": "3/4",
+    "staves": 3,
+    "liturgical_season": "Pentecost",
+    "tags": [
+      "Pentecost"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1325"
   },
   {
     "id": "BachJS_BWV653",
@@ -24130,6 +24888,37 @@
     ],
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1188"
+  },
+  {
+    "id": "BachJS_BWV657",
+    "catalog_num": "BWV 657",
+    "composer": "J. S. Bach",
+    "title_de": "Nun danket alle Gott",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV657.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV657_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV657_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Nun danket alle Gott",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 657",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "G major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=754"
   },
   {
     "id": "BachJS_BWV658_Von_Gott_will_ich_nicht_lassen",
@@ -24386,6 +25175,36 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1269"
   },
   {
+    "id": "BachJS_BWV666",
+    "catalog_num": "BWV 666",
+    "composer": "J. S. Bach",
+    "title_de": "Jesus Christus, unser Heiland",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV666.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV666_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV666_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Jesus Christus, unser Heiland",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 666",
+    "publisher": "Edition Peters 8661",
+    "key_signature": "E minor",
+    "time_signature": "12/8",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1270"
+  },
+  {
     "id": "BachJS_BWV667",
     "catalog_num": "BWV 667",
     "composer": "J. S. Bach",
@@ -24599,6 +25418,36 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1280"
   },
   {
+    "id": "BachJS_BWV674",
+    "catalog_num": "BWV 674",
+    "composer": "J. S. Bach",
+    "title_de": "Kyrie, Gott heiliger Geist",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV674.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV674_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV674_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Kyrie, Gott heiliger Geist",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 674",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "A minor",
+    "time_signature": "9/8",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1281"
+  },
+  {
     "id": "BachJS_BWV675",
     "catalog_num": "BWV 675",
     "composer": "J. S. Bach",
@@ -24659,6 +25508,36 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1327"
   },
   {
+    "id": "BachJS_BWV677",
+    "catalog_num": "BWV 677",
+    "composer": "J. S. Bach",
+    "title_de": "Allein Gott in der Höh' sei Ehr'",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV677.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV677_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV677_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Allein Gott in der Höh' sei Ehr'",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 677",
+    "publisher": "Edition Peters 8661",
+    "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1372"
+  },
+  {
     "id": "BachJS_BWV678",
     "catalog_num": "BWV 678",
     "composer": "J. S. Bach",
@@ -24717,6 +25596,36 @@
     "staves": 2,
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1374"
+  },
+  {
+    "id": "BachJS_BWV680",
+    "catalog_num": "BWV 680",
+    "composer": "J. S. Bach",
+    "title_de": "Wir glauben all an einen Gott",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV680.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV680_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV680_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Wir glauben all an einen Gott",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 680",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "A minor",
+    "time_signature": "2/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1376"
   },
   {
     "id": "BachJS_BWV681",
@@ -25057,6 +25966,37 @@
     "staves": 3,
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=717"
+  },
+  {
+    "id": "BachJS_BWV735",
+    "catalog_num": "BWV 735",
+    "composer": "J. S. Bach",
+    "title_de": "Valet will ich dir geben",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV735.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV735_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV735_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Valet will ich dir geben",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 735",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "B major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=724"
   },
   {
     "id": "BachJS_BWV751",
