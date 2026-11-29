@@ -1086,6 +1086,35 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV14_5_bwv14_5_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv14 5 Bwv14 5 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV14_5_bwv14_5_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV14_5_bwv14_5_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV14_5_bwv14_5_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 14/5",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 14/5",
+    "key_signature": "G minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "Bach_BWV151_5_bwv151_5_mxl",
     "catalog_num": "",
     "composer": "J. S. Bach",
@@ -3718,6 +3747,35 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV25_6_bwv25_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv25 6 Bwv25 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV25_6_bwv25_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV25_6_bwv25_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV25_6_bwv25_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 25/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 25/6",
+    "key_signature": "C major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "Bach_BWV260_bwv260_mxl",
     "catalog_num": "",
     "composer": "J. S. Bach",
@@ -3999,6 +4057,35 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV26_6_bwv26_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv26 6 Bwv26 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV26_6_bwv26_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV26_6_bwv26_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV26_6_bwv26_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 26/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 26/6",
+    "key_signature": "A minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "BWV_270",
     "catalog_num": "BWV 270",
     "composer": "J. S. Bach",
@@ -4266,6 +4353,35 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV27_6_bwv27_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv27 6 Bwv27 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV27_6_bwv27_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV27_6_bwv27_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV27_6_bwv27_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 27/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 27/6",
+    "key_signature": "B♭ major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "Bach_BWV280_bwv280_mxl",
     "catalog_num": "",
     "composer": "J. S. Bach",
@@ -4522,6 +4638,35 @@
     "era": "Baroque",
     "catalog_number": "BWV 289",
     "key_signature": "E minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV28_6_bwv28_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv28 6 Bwv28 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV28_6_bwv28_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV28_6_bwv28_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV28_6_bwv28_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 28/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 28/6",
+    "key_signature": "A minor",
     "time_signature": "4/4",
     "staves": 3,
     "source_repository": "Local Corpus",
@@ -5139,6 +5284,35 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV30_6_bwv30_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv30 6 Bwv30 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV30_6_bwv30_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV30_6_bwv30_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV30_6_bwv30_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 30/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 30/6",
+    "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "BWV_310",
     "catalog_num": "BWV 310",
     "composer": "J. S. Bach",
@@ -5420,6 +5594,35 @@
     "era": "Baroque",
     "catalog_number": "BWV 319",
     "key_signature": "E minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV31_9_bwv31_9_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv31 9 Bwv31 9 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV31_9_bwv31_9_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV31_9_bwv31_9_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV31_9_bwv31_9_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 31/9",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 31/9",
+    "key_signature": "C major",
     "time_signature": "4/4",
     "staves": 3,
     "source_repository": "Local Corpus",
@@ -5717,6 +5920,35 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV32_6_bwv32_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv32 6 Bwv32 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV32_6_bwv32_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV32_6_bwv32_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV32_6_bwv32_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 32/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 32/6",
+    "key_signature": "G major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "Bach_BWV330_bwv330_mxl",
     "catalog_num": "",
     "composer": "J. S. Bach",
@@ -5991,6 +6223,35 @@
     "era": "Baroque",
     "catalog_number": "BWV 339",
     "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV33_6_bwv33_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv33 6 Bwv33 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV33_6_bwv33_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV33_6_bwv33_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV33_6_bwv33_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 33/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 33/6",
+    "key_signature": "C major",
     "time_signature": "4/4",
     "staves": 3,
     "source_repository": "Local Corpus",
@@ -6852,6 +7113,64 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV36_4_bwv36_4-2_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv36 4 Bwv36 4-2 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV36_4_bwv36_4-2_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV36_4_bwv36_4-2_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV36_4_bwv36_4-2_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 36/4",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 36/4",
+    "key_signature": "D major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV36_8_bwv36_8-2_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv36 8 Bwv36 8-2 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV36_8_bwv36_8-2_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV36_8_bwv36_8-2_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV36_8_bwv36_8-2_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 36/8",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 36/8",
+    "key_signature": "B minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "Bach_BWV370_bwv370_mxl",
     "catalog_num": "",
     "composer": "J. S. Bach",
@@ -7126,6 +7445,35 @@
     "era": "Baroque",
     "catalog_number": "BWV 379",
     "key_signature": "G major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV37_6_bwv37_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv37 6 Bwv37 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV37_6_bwv37_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV37_6_bwv37_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV37_6_bwv37_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 37/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 37/6",
+    "key_signature": "A major",
     "time_signature": "4/4",
     "staves": 3,
     "source_repository": "Local Corpus",
@@ -7419,6 +7767,35 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
   },
   {
+    "id": "Bach_BWV38_6_bwv38_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv38 6 Bwv38 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV38_6_bwv38_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV38_6_bwv38_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV38_6_bwv38_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 38/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 38/6",
+    "key_signature": "A minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
     "id": "Bach_BWV390_bwv390_mxl",
     "catalog_num": "",
     "composer": "J. S. Bach",
@@ -7695,6 +8072,35 @@
     "era": "Baroque",
     "catalog_number": "BWV 399",
     "key_signature": "E minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV39_7_bwv39_7_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv39 7 Bwv39 7 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV39_7_bwv39_7_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV39_7_bwv39_7_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV39_7_bwv39_7_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 39/7",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 39/7",
+    "key_signature": "B♭ major",
     "time_signature": "4/4",
     "staves": 3,
     "source_repository": "Local Corpus",
@@ -8003,6 +8409,93 @@
     "era": "Baroque",
     "catalog_number": "BWV 409",
     "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV40_3_bwv40_3_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv40 3 Bwv40 3 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV40_3_bwv40_3_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV40_3_bwv40_3_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV40_3_bwv40_3_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 40/3",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 40/3",
+    "key_signature": "D minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV40_6_bwv40_6_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv40 6 Bwv40 6 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV40_6_bwv40_6_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV40_6_bwv40_6_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV40_6_bwv40_6_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 40/6",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 40/6",
+    "key_signature": "D minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV40_8_bwv40_8_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv40 8 Bwv40 8 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV40_8_bwv40_8_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV40_8_bwv40_8_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV40_8_bwv40_8_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 40/8",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 40/8",
+    "key_signature": "C minor",
     "time_signature": "4/4",
     "staves": 3,
     "source_repository": "Local Corpus",
@@ -8563,6 +9056,35 @@
     "era": "Baroque",
     "catalog_number": "BWV 429",
     "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Local Corpus",
+    "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach"
+  },
+  {
+    "id": "Bach_BWV42_7_bwv42_7_mxl",
+    "catalog_num": "",
+    "composer": "J. S. Bach",
+    "title_de": "Bach Bwv42 7 Bwv42 7 Mxl",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Bach/Chorales/Bach_BWV42_7_bwv42_7_mxl.musicxml",
+    "files": {
+      "tablet_pdf": "Bach_Bach_BWV42_7_bwv42_7_mxl_Tablet.pdf",
+      "print_pdf": "Bach_Bach_BWV42_7_bwv42_7_mxl_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Chorale, BWV 42/7",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 42/7",
+    "key_signature": "F♯ minor",
     "time_signature": "4/4",
     "staves": 3,
     "source_repository": "Local Corpus",
@@ -21943,6 +22465,42 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1043"
   },
   {
+    "id": "nr1",
+    "catalog_num": "Op. 37",
+    "composer": "Felix Mendelssohn",
+    "title_de": "Praeludium und Fuge c-Moll",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mendelssohn-BartholdyF/Praeludium_und_Fuge_c-Moll/nr1.ly",
+    "files": {
+      "tablet_pdf": "Mendelssohn_nr1_Tablet.pdf",
+      "print_pdf": "Mendelssohn_nr1_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Praeludium und Fuge c-Moll",
+    "composer_dates": "1809–1847",
+    "tradition": "German",
+    "era": "Romantic",
+    "catalog_number": "Op. 37",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "C. F. Peters, ca. 1880",
+    "key_signature": "C minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "tags": [
+      "Prelude & Fugue",
+      "Fugue"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1042",
+    "license": "Public Domain"
+  },
+  {
     "id": "Sommernachtstraum-wedding-march",
     "catalog_num": "O 61",
     "composer": "Felix Mendelssohn",
@@ -22035,6 +22593,3589 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=303"
   },
   {
+    "id": "BachJS_BWV528_SonataIV",
+    "catalog_num": "BWV 528",
+    "composer": "J. S. Bach",
+    "title_de": "Trio Sonata IV in e minor",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV528_SonataIV/BachJS_BWV528_SonataIV.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV528_SonataIV_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV528_SonataIV_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Trio Sonata IV in e minor",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 528",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Neue Bach-Ausgabe BA 5057",
+    "key_signature": "E minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "tags": [
+      "Sonata"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=780",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV529",
+    "catalog_num": "BWV 529",
+    "composer": "J. S. Bach",
+    "title_de": "Trio Sonata V in C major BWV 529",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV529.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV529_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV529_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Trio Sonata V in C major BWV 529",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 529",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Edition Peters, 8656",
+    "key_signature": "C major",
+    "time_signature": "3/4",
+    "staves": 3,
+    "tags": [
+      "Sonata"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=703",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV533",
+    "catalog_num": "BWV 533",
+    "composer": "J. S. Bach",
+    "title_de": "Prélude en mi mineur",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV533.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV533_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV533_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Prélude en mi mineur",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 533",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Gesellschaft Ausgabe IMSLP",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1843",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV536_Prelude-et-fugue-en-la-majeur",
+    "catalog_num": "BWV 536",
+    "composer": "J. S. Bach",
+    "title_de": "Prélude et fugue en la majeur",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV536_Prelude-et-fugue-en-la-majeur.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV536_Prelude-et-fugue-en-la-majeur_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV536_Prelude-et-fugue-en-la-majeur_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Prélude et fugue en la majeur",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 536",
+    "publisher": "Bach Gesellschaft",
+    "time_signature": "4/4",
+    "staves": 3,
+    "tags": [
+      "Fugue"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=954",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV542",
+    "catalog_num": "BWV 542",
+    "composer": "J. S. Bach",
+    "title_de": "Fantasia et Fuga in g",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV542.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV542_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV542_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Fantasia et Fuga in g",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 542",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "8657, C. F. Peters, Leipzig",
+    "key_signature": "G minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "tags": [
+      "Fugue"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=984",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV544",
+    "catalog_num": "BWV 544",
+    "composer": "J. S. Bach",
+    "title_de": "Praeludium et Fuga b minor",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV544.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV544_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV544_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Praeludium et Fuga b minor",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 544",
+    "publisher": "Edition Peters 8657",
+    "time_signature": "6/8",
+    "staves": 3,
+    "tags": [
+      "Fugue"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1624",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV565_ToccataFugue",
+    "catalog_num": "BWV 565",
+    "composer": "J. S. Bach",
+    "title_de": "Toccata and Fugue in D Minor",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV565_ToccataFugue.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV565_ToccataFugue_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV565_ToccataFugue_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Toccata and Fugue in D Minor",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 565",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Gesellschaft Ausgabe, 1867",
+    "key_signature": "D minor",
+    "time_signature": "4/4",
+    "staves": 2,
+    "tags": [
+      "Fugue",
+      "Toccata"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1780",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV568_bwv-568",
+    "catalog_num": "BWV 568",
+    "composer": "J. S. Bach",
+    "title_de": "BWV 568",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV568_bwv-568.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV568_bwv-568_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV568_bwv-568_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Präludium XII",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 568",
+    "publisher": "Leipzig: Breitkopf und Härtel B.W. XXXVIII",
+    "key_signature": "G major",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2197",
+    "license": "Creative Commons Attribution-ShareAlike 4.0"
+  },
+  {
+    "id": "BachJS_BWV582",
+    "catalog_num": "BWV 582",
+    "composer": "J. S. Bach",
+    "title_de": "Passacaglia",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV582.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV582_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV582_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Passacaglia",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 582",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "8656, C. F. Peters, Leipzig",
+    "key_signature": "C minor",
+    "time_signature": "3/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=741",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_599",
+    "catalog_num": "BWV 599",
+    "composer": "J. S. Bach",
+    "title_de": "Nun komm, der Heiden Heiland",
+    "title_en": "Now Come, Savior of the Gentiles",
+    "season": "Advent",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV599.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_599_Tablet.pdf",
+      "print_pdf": "Bach_BWV_599_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Nun komm, der Heiden Heiland",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 599",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Advent",
+    "tags": [
+      "Advent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=713",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_600",
+    "catalog_num": "BWV 600",
+    "composer": "J. S. Bach",
+    "title_de": "Gott, durch deine Güte",
+    "title_en": "God, Through Thy Goodness",
+    "season": "Advent",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV600.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_600_Tablet.pdf",
+      "print_pdf": "Bach_BWV_600_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Gott, durch deine Güte",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 600",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Autograph",
+    "key_signature": "F major",
+    "time_signature": "3/2",
+    "staves": 3,
+    "liturgical_season": "Advent",
+    "tags": [
+      "Advent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=769",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_601",
+    "catalog_num": "BWV 601",
+    "composer": "J. S. Bach",
+    "title_de": "Herr Christ, der einge Gottessohn",
+    "title_en": "Lord Christ, the Only Son of God",
+    "season": "Advent",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV601.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_601_Tablet.pdf",
+      "print_pdf": "Bach_BWV_601_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Herr Christ, der einge Gottessohn",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 601",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Autograph",
+    "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Advent",
+    "tags": [
+      "Advent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=770",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_602",
+    "catalog_num": "BWV 602",
+    "composer": "J. S. Bach",
+    "title_de": "Lob sei dem allmächtigen Gott",
+    "title_en": "Praise Be to Almighty God",
+    "season": "Advent",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV602.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_602_Tablet.pdf",
+      "print_pdf": "Bach_BWV_602_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Lob sei dem allmächtigen Gott",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 602",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Autograph",
+    "key_signature": "F major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Advent",
+    "tags": [
+      "Advent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=771",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_603",
+    "catalog_num": "BWV 603",
+    "composer": "J. S. Bach",
+    "title_de": "Puer natus in Bethlehem",
+    "title_en": "A Child Is Born in Bethlehem",
+    "season": "Christmas",
+    "service_use": [
+      "Prelude",
+      "Meditation"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV603_Puer_natus_est.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_603_Tablet.pdf",
+      "print_pdf": "Bach_BWV_603_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Puer natus in Bethlehem",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 603",
+    "publisher": "Bach-Gesellschaft Edition, OrgelWerke 1893",
+    "time_signature": "3/2",
+    "staves": 3,
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=725",
+    "license": "Creative Commons Attribution-ShareAlike 2.5"
+  },
+  {
+    "id": "BWV_604",
+    "catalog_num": "BWV 604",
+    "composer": "J. S. Bach",
+    "title_de": "Gelobet seist du, Jesu Christ",
+    "title_en": "Praise Be to Thee, Jesus Christ",
+    "season": "Christmas",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV604.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_604_Tablet.pdf",
+      "print_pdf": "Bach_BWV_604_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Gelobet seist du, Jesu Christ",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 604",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Autograph",
+    "key_signature": "C major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=772",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_605",
+    "catalog_num": "BWV 605",
+    "composer": "J. S. Bach",
+    "title_de": "Der Tag, der ist so freudenreich",
+    "title_en": "O Hail the Day So Rich in Cheer",
+    "season": "Christmas",
+    "service_use": [
+      "Postlude",
+      "Festival"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV605.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_605_Tablet.pdf",
+      "print_pdf": "Bach_BWV_605_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Der Tag, der ist so freudenreich",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 605",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Peters 8660 & Autograph",
+    "key_signature": "G major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas",
+      "Postlude"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=773",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_606",
+    "catalog_num": "BWV 606",
+    "composer": "J. S. Bach",
+    "title_de": "Vom Himmel hoch, da komm ich her",
+    "title_en": "From Heaven Above to Earth I Come",
+    "season": "Christmas",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff (Pedal Obligato)",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV606.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_606_Tablet.pdf",
+      "print_pdf": "Bach_BWV_606_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Vom Himmel hoch, da komm ich her",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 606",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "D major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=704",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_607",
+    "catalog_num": "BWV 607",
+    "composer": "J. S. Bach",
+    "title_de": "Vom Himmel kam der Engel Schar",
+    "title_en": "To Shepherds as They Watched by Night",
+    "season": "Christmas",
+    "service_use": [
+      "Postlude",
+      "Festival"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV607_Vom_Himmel_kam_der_Engel_Schaar.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_607_Tablet.pdf",
+      "print_pdf": "Bach_BWV_607_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Vom Himmel kam der Engel Schar",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 607",
+    "publisher": "J.S. Bach, 2e cahier de chorals variés, n° 9, Révision par Gabriel Fauré, Paris, 1920, A. Durand et fils. et Bach-Gesellschaft Edition, band 25, 1878",
+    "time_signature": "3/2",
+    "staves": 3,
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas",
+      "Postlude"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=850",
+    "license": "Creative Commons Attribution-ShareAlike 2.5"
+  },
+  {
+    "id": "BWV_608",
+    "catalog_num": "BWV 608",
+    "composer": "J. S. Bach",
+    "title_de": "In dulci jubilo",
+    "title_en": "Good Christian Men, Rejoice",
+    "season": "Christmas",
+    "service_use": [
+      "Postlude",
+      "Processional"
+    ],
+    "difficulty": 4,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV608_In_dulci_jubilo.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_608_Tablet.pdf",
+      "print_pdf": "Bach_BWV_608_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "In dulci jubilo",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 608",
+    "publisher": "Bach-Gesellschaft Edition, OrgelWerke 1893",
+    "time_signature": "3/2",
+    "staves": 3,
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas",
+      "Postlude"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=729",
+    "license": "Creative Commons Attribution-ShareAlike 2.5"
+  },
+  {
+    "id": "BWV_609",
+    "catalog_num": "BWV 609",
+    "composer": "J. S. Bach",
+    "title_de": "Lobt Gott, ihr Christen, allzugleich",
+    "title_en": "Praise God, Ye Christians, All Together",
+    "season": "Christmas",
+    "service_use": [
+      "Postlude",
+      "Festival"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV609_Lobt.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_609_Tablet.pdf",
+      "print_pdf": "Bach_BWV_609_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Lobt Gott, ihr Christen, allzugleich",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 609",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "University of Rochester - Fauré 1917",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas",
+      "Postlude"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=953",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_610",
+    "catalog_num": "BWV 610",
+    "composer": "J. S. Bach",
+    "title_de": "Jesu, meine Freude",
+    "title_en": "Jesus, My Joy",
+    "season": "Christmas / Epiphany",
+    "service_use": [
+      "Prelude",
+      "Meditation"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV610.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_610_Tablet.pdf",
+      "print_pdf": "Bach_BWV_610_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Jesu, meine Freude",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 610",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "C minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Christmas / Epiphany",
+    "tags": [
+      "Christmas",
+      "Epiphany"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=706",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_611",
+    "catalog_num": "BWV 611",
+    "composer": "J. S. Bach",
+    "title_de": "Christum wir sollen loben schon",
+    "title_en": "Now Praise We Christ, the Holy One",
+    "season": "Christmas",
+    "service_use": [
+      "Prelude",
+      "Communion"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV611.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_611_Tablet.pdf",
+      "print_pdf": "Bach_BWV_611_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Christum wir sollen loben schon",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 611",
+    "publisher": "Autograph",
+    "key_signature": "A minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas",
+      "Communion"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1081",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_612",
+    "catalog_num": "BWV 612",
+    "composer": "J. S. Bach",
+    "title_de": "Wir Christenleut",
+    "title_en": "We Christian People",
+    "season": "Christmas",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff (Pedal Obligato)",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV612.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_612_Tablet.pdf",
+      "print_pdf": "Bach_BWV_612_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Wir Christenleut",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 612",
+    "publisher": "Autograph and Edition Peters 8660",
+    "key_signature": "D minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1083",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_613",
+    "catalog_num": "BWV 613",
+    "composer": "J. S. Bach",
+    "title_de": "Helft mir Gotts Güte preisen",
+    "title_en": "Help Me to Praise God's Goodness",
+    "season": "New Year / Circumcision",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff (Pedal Obligato)",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV613.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_613_Tablet.pdf",
+      "print_pdf": "Bach_BWV_613_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Helft mir Gotts Güte preisen",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 613",
+    "publisher": "Autograph",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "New Year / Circumcision",
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1084",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_614",
+    "catalog_num": "BWV 614",
+    "composer": "J. S. Bach",
+    "title_de": "Das alte Jahr vergangen ist",
+    "title_en": "The Old Year Now Hath Passed Away",
+    "season": "New Year / End of Year",
+    "service_use": [
+      "Prelude",
+      "Meditation"
+    ],
+    "difficulty": 4,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV614_Das_alte_Jahr.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_614_Tablet.pdf",
+      "print_pdf": "Bach_BWV_614_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Das alte Jahr vergangen ist",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 614",
+    "publisher": ".S. Bach, 2e cahier de chorals variés, n° 16, Révision par Gabriel Fauré, Paris, 1920, A. Durand et fils. et Bach-Gesellschaft Edition, band 25, 1878",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "New Year / End of Year",
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=849",
+    "license": "Creative Commons Attribution-ShareAlike 2.5"
+  },
+  {
+    "id": "BWV_615",
+    "catalog_num": "BWV 615",
+    "composer": "J. S. Bach",
+    "title_de": "In dir ist Freude",
+    "title_en": "In Thee Is Gladness",
+    "season": "New Year / Festival",
+    "service_use": [
+      "Postlude",
+      "Festival"
+    ],
+    "difficulty": 4,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV615.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_615_Tablet.pdf",
+      "print_pdf": "Bach_BWV_615_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "In dir ist Freude",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 615",
+    "publisher": "Edition Peters 8660",
+    "key_signature": "G major",
+    "time_signature": "3/2",
+    "staves": 3,
+    "liturgical_season": "New Year / Festival",
+    "tags": [
+      "Postlude"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1088",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_616",
+    "catalog_num": "BWV 616",
+    "composer": "J. S. Bach",
+    "title_de": "Mit Fried und Freud ich fahr dahin",
+    "title_en": "In Peace and Joy I Now Depart",
+    "season": "Purification / Presentation",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV616.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_616_Tablet.pdf",
+      "print_pdf": "Bach_BWV_616_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Mit Fried und Freud ich fahr dahin",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 616",
+    "publisher": "Edition Peters 8660",
+    "key_signature": "A minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Purification / Presentation",
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1089",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_617",
+    "catalog_num": "BWV 617",
+    "composer": "J. S. Bach",
+    "title_de": "Herr Gott, nun schleuss den Himmel auf",
+    "title_en": "Lord God, Now Open Heaven's Door",
+    "season": "Purification / Epiphany",
+    "service_use": [
+      "Prelude",
+      "Meditation"
+    ],
+    "difficulty": 4,
+    "voicing": "3-Staff (Pedal Syncopated)",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV617.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_617_Tablet.pdf",
+      "print_pdf": "Bach_BWV_617_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Herr Gott, nun schleuss den Himmel auf",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 617",
+    "publisher": "Autograph",
+    "key_signature": "A minor",
+    "time_signature": "6/4",
+    "staves": 3,
+    "liturgical_season": "Purification / Epiphany",
+    "tags": [
+      "Epiphany"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1100",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_618",
+    "catalog_num": "BWV 618",
+    "composer": "J. S. Bach",
+    "title_de": "O Lamm Gottes, unschuldig",
+    "title_en": "O Lamb of God, All Stainless",
+    "season": "Lent / Holy Week",
+    "service_use": [
+      "Offertory",
+      "Meditation"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV618.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_618_Tablet.pdf",
+      "print_pdf": "Bach_BWV_618_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "O Lamm Gottes, unschuldig",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 618",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "F major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Lent / Holy Week",
+    "tags": [
+      "Lent",
+      "Offertory"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=723",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_619",
+    "catalog_num": "BWV 619",
+    "composer": "J. S. Bach",
+    "title_de": "Christe, du Lamm Gottes",
+    "title_en": "Christ, Thou Lamb of God",
+    "season": "Lent / Holy Week",
+    "service_use": [
+      "Communion",
+      "Elevation"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff (Pedal Canonic)",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV619.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_619_Tablet.pdf",
+      "print_pdf": "Bach_BWV_619_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Christe, du Lamm Gottes",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 619",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "F major",
+    "time_signature": "3/2",
+    "staves": 3,
+    "liturgical_season": "Lent / Holy Week",
+    "tags": [
+      "Lent",
+      "Communion"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=697",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_620",
+    "catalog_num": "BWV 620",
+    "composer": "J. S. Bach",
+    "title_de": "Christus, der uns selig macht",
+    "title_en": "Christ, Who Makes Us Holy",
+    "season": "Lent / Passiontide",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 4,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV620.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_620_Tablet.pdf",
+      "print_pdf": "Bach_BWV_620_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Christus, der uns selig macht",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 620",
+    "publisher": "Edition Peters 8660",
+    "key_signature": "A minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Lent / Passiontide",
+    "tags": [
+      "Lent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1131",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_621",
+    "catalog_num": "BWV 621",
+    "composer": "J. S. Bach",
+    "title_de": "Da Jesus an dem Kreuze stund",
+    "title_en": "When Jesus on the Cross Was Bound",
+    "season": "Good Friday / Passiontide",
+    "service_use": [
+      "Prelude",
+      "Meditation"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV621_Da_Jesus_an_dem_Kreuze_stund.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_621_Tablet.pdf",
+      "print_pdf": "Bach_BWV_621_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Da Jesus an dem Kreuze stund",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 621",
+    "publisher": "Bach-Gesellschaft Edition, OrgelWerke 1893",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Good Friday / Passiontide",
+    "tags": [
+      "Lent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=735",
+    "license": "Creative Commons Attribution-ShareAlike 2.5"
+  },
+  {
+    "id": "BWV_622",
+    "catalog_num": "BWV 622",
+    "composer": "J. S. Bach",
+    "title_de": "O Mensch, bewein dein Sünde gross",
+    "title_en": "O Man, Bewail Thy Grievous Sin",
+    "season": "Lent / Passiontide",
+    "service_use": [
+      "Prelude",
+      "Meditation"
+    ],
+    "difficulty": 4,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV622_OMenschMut.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_622_Tablet.pdf",
+      "print_pdf": "Bach_BWV_622_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "O Mensch, bewein dein Sünde gross",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 622",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "University of Rochester - Fauré 1917",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Lent / Passiontide",
+    "tags": [
+      "Lent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1000",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_623",
+    "catalog_num": "BWV 623",
+    "composer": "J. S. Bach",
+    "title_de": "Wir danken dir, Herr Jesu Christ",
+    "title_en": "We Thank Thee, Lord Jesus Christ",
+    "season": "Passiontide / Holy Week",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV623.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_623_Tablet.pdf",
+      "print_pdf": "Bach_BWV_623_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Wir danken dir, Herr Jesu Christ",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 623",
+    "publisher": "Edition Peters 8660",
+    "key_signature": "G major",
+    "time_signature": "3/4",
+    "staves": 3,
+    "liturgical_season": "Passiontide / Holy Week",
+    "tags": [
+      "Lent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1132",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_624",
+    "catalog_num": "BWV 624",
+    "composer": "J. S. Bach",
+    "title_de": "Hilf, Gott, dass mir's gelinge",
+    "title_en": "Help, God, That I May Prosper",
+    "season": "Passiontide / Penitential",
+    "service_use": [
+      "Prelude",
+      "Meditation"
+    ],
+    "difficulty": 4,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV624.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_624_Tablet.pdf",
+      "print_pdf": "Bach_BWV_624_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Hilf, Gott, dass mir's gelinge",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 624",
+    "publisher": "Edition Peters 8660",
+    "key_signature": "G minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Passiontide / Penitential",
+    "tags": [
+      "Lent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1133",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_625",
+    "catalog_num": "BWV 625",
+    "composer": "J. S. Bach",
+    "title_de": "Christ lag in Todesbanden",
+    "title_en": "Christ Jesus Lay in Death's Strong Bands",
+    "season": "Easter",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV625_Christ_lag_in_Todesbanden.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_625_Tablet.pdf",
+      "print_pdf": "Bach_BWV_625_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Christ lag in Todesbanden",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 625",
+    "publisher": "Bach-Gesellschaft Edition, OrgelWerke 1893",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Easter",
+    "tags": [
+      "Easter"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=718",
+    "license": "Creative Commons Attribution-ShareAlike 2.5"
+  },
+  {
+    "id": "BWV_626",
+    "catalog_num": "BWV 626",
+    "composer": "J. S. Bach",
+    "title_de": "Jesus Christus, unser Heiland",
+    "title_en": "Jesus Christ, Our Savior, Who Overcame",
+    "season": "Easter",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV626.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_626_Tablet.pdf",
+      "print_pdf": "Bach_BWV_626_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Jesus Christus, unser Heiland",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 626",
+    "publisher": "Autograph",
+    "key_signature": "A minor",
+    "time_signature": "12/8",
+    "staves": 3,
+    "liturgical_season": "Easter",
+    "tags": [
+      "Easter"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1134",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_627",
+    "catalog_num": "BWV 627",
+    "composer": "J. S. Bach",
+    "title_de": "Christ ist erstanden",
+    "title_en": "Christ Is Arisen",
+    "season": "Easter",
+    "service_use": [
+      "Postlude",
+      "Festival"
+    ],
+    "difficulty": 4,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV627.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_627_Tablet.pdf",
+      "print_pdf": "Bach_BWV_627_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Christ ist erstanden",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 627",
+    "publisher": "Autograph",
+    "key_signature": "A minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Easter",
+    "tags": [
+      "Easter",
+      "Postlude"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1158",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_628",
+    "catalog_num": "BWV 628",
+    "composer": "J. S. Bach",
+    "title_de": "Erstanden ist der heilig Christ",
+    "title_en": "The Holy Christ Is Risen",
+    "season": "Easter",
+    "service_use": [
+      "Postlude",
+      "Processional"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV628.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_628_Tablet.pdf",
+      "print_pdf": "Bach_BWV_628_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Erstanden ist der heilig Christ",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 628",
+    "publisher": "Edition Peters 8660",
+    "key_signature": "D major",
+    "time_signature": "3/2",
+    "staves": 3,
+    "liturgical_season": "Easter",
+    "tags": [
+      "Easter",
+      "Postlude"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1159",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_629",
+    "catalog_num": "BWV 629",
+    "composer": "J. S. Bach",
+    "title_de": "Erschienen ist der herrliche Tag",
+    "title_en": "The Day Hath Dawned with Glorious Light",
+    "season": "Easter",
+    "service_use": [
+      "Postlude",
+      "Festival"
+    ],
+    "difficulty": 4,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV629.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_629_Tablet.pdf",
+      "print_pdf": "Bach_BWV_629_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Erschienen ist der herrliche Tag",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 629",
+    "publisher": "Autograph",
+    "key_signature": "D dorian",
+    "time_signature": "3/2",
+    "staves": 3,
+    "liturgical_season": "Easter",
+    "tags": [
+      "Easter",
+      "Postlude"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=698",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_630",
+    "catalog_num": "BWV 630",
+    "composer": "J. S. Bach",
+    "title_de": "Heut triumphieret Gottes Sohn",
+    "title_en": "Today God's Son Triumphs",
+    "season": "Easter",
+    "service_use": [
+      "Postlude",
+      "Festival"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV630.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_630_Tablet.pdf",
+      "print_pdf": "Bach_BWV_630_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Heut triumphieret Gottes Sohn",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 630",
+    "publisher": "Autograph",
+    "key_signature": "D minor",
+    "time_signature": "3/2",
+    "staves": 3,
+    "liturgical_season": "Easter",
+    "tags": [
+      "Easter",
+      "Postlude"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1163",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_631",
+    "catalog_num": "BWV 631",
+    "composer": "J. S. Bach",
+    "title_de": "Gen Himmel aufgefahren ist",
+    "title_en": "To Heaven Hath Gone Our Lord",
+    "season": "Ascension",
+    "service_use": [
+      "Postlude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff (Pedal Obligato)",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV631a.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_631_Tablet.pdf",
+      "print_pdf": "Bach_BWV_631_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Gen Himmel aufgefahren ist",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 631",
+    "publisher": "Autograph",
+    "key_signature": "C major",
+    "time_signature": "12/8",
+    "staves": 3,
+    "liturgical_season": "Ascension",
+    "tags": [
+      "Postlude"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1164",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_632",
+    "catalog_num": "BWV 632",
+    "composer": "J. S. Bach",
+    "title_de": "Komm, Heiliger Geist, Herre Gott",
+    "title_en": "Come, Holy Ghost, God and Lord",
+    "season": "Pentecost",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV632.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_632_Tablet.pdf",
+      "print_pdf": "Bach_BWV_632_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Komm, Heiliger Geist, Herre Gott",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 632",
+    "publisher": "Autograph",
+    "key_signature": "F major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Pentecost",
+    "tags": [
+      "Pentecost"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=707",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_633",
+    "catalog_num": "BWV 633",
+    "composer": "J. S. Bach",
+    "title_de": "Liebster Jesu, wir sind hier",
+    "title_en": "Blessed Jesus, We Are Here",
+    "season": "Pentecost / Worship",
+    "service_use": [
+      "Prelude",
+      "Meditation"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV633.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_633_Tablet.pdf",
+      "print_pdf": "Bach_BWV_633_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Liebster Jesu, wir sind hier",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 633",
+    "publisher": "Autograph",
+    "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Pentecost / Worship",
+    "tags": [
+      "Pentecost"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=708",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_634",
+    "catalog_num": "BWV 634",
+    "composer": "J. S. Bach",
+    "title_de": "Liebster Jesu, wir sind hier (Var.)",
+    "title_en": "Blessed Jesus, We Are Here (Distinct)",
+    "season": "Pentecost / Worship",
+    "service_use": [
+      "Prelude",
+      "Meditation"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff (Pedal Canonic)",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV634.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_634_Tablet.pdf",
+      "print_pdf": "Bach_BWV_634_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Liebster Jesu, wir sind hier (Var.)",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 634",
+    "publisher": "Autograph",
+    "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Pentecost / Worship",
+    "tags": [
+      "Pentecost"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1172",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_635",
+    "catalog_num": "BWV 635",
+    "composer": "J. S. Bach",
+    "title_de": "Dies sind die heilgen zehn Gebot",
+    "title_en": "These Are the Holy Ten Commands",
+    "season": "Trinity / Law & Grace",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff (Pedal Obligato)",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV635.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_635_Tablet.pdf",
+      "print_pdf": "Bach_BWV_635_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Dies sind die heilgen zehn Gebot",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 635",
+    "publisher": "Edition Peters 8660",
+    "key_signature": "C major",
+    "time_signature": "2/2",
+    "staves": 3,
+    "liturgical_season": "Trinity / Law & Grace",
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1173",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_636",
+    "catalog_num": "BWV 636",
+    "composer": "J. S. Bach",
+    "title_de": "Vater unser im Himmelreich",
+    "title_en": "Our Father, Thou in Heaven Above",
+    "season": "Trinity / Lord's Prayer",
+    "service_use": [
+      "Prelude",
+      "Communion"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV636.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_636_Tablet.pdf",
+      "print_pdf": "Bach_BWV_636_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Vater unser im Himmelreich",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 636",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "A minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Trinity / Lord's Prayer",
+    "tags": [
+      "Communion"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=714",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_637",
+    "catalog_num": "BWV 637",
+    "composer": "J. S. Bach",
+    "title_de": "Durch Adams Fall ist ganz verderbt",
+    "title_en": "Through Adam's Fall Is All Corrupt",
+    "season": "Trinity / Fall & Redemption",
+    "service_use": [
+      "Prelude",
+      "Meditation"
+    ],
+    "difficulty": 4,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV637_Durch_Adams_fall.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_637_Tablet.pdf",
+      "print_pdf": "Bach_BWV_637_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Durch Adams Fall ist ganz verderbt",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 637",
+    "publisher": "Bach-Gesellschaft Edition, OrgelWerke 1893",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Trinity / Fall & Redemption",
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=775",
+    "license": "Creative Commons Attribution-ShareAlike 2.5"
+  },
+  {
+    "id": "BWV_638",
+    "catalog_num": "BWV 638",
+    "composer": "J. S. Bach",
+    "title_de": "Es ist das Heil uns kommen her",
+    "title_en": "Salvation unto Us Has Come",
+    "season": "Trinity / Grace Alone",
+    "service_use": [
+      "Postlude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV638.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_638_Tablet.pdf",
+      "print_pdf": "Bach_BWV_638_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Es ist das Heil uns kommen her",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 638",
+    "publisher": "Autograph",
+    "key_signature": "D major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Trinity / Grace Alone",
+    "tags": [
+      "Postlude"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=709",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_639",
+    "catalog_num": "BWV 639",
+    "composer": "J. S. Bach",
+    "title_de": "Ich ruf zu dir, Herr Jesu Christ",
+    "title_en": "Lord, Hear the Voice of My Complaint",
+    "season": "Trinity / Faith & Prayer",
+    "service_use": [
+      "Prelude",
+      "Meditation"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV639_Ich_ruf_zu_dir.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_639_Tablet.pdf",
+      "print_pdf": "Bach_BWV_639_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Ich ruf zu dir, Herr Jesu Christ",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 639",
+    "publisher": "Bach-Gesellschaft Edition, OrgelWerke 1893",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Trinity / Faith & Prayer",
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=756",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_640",
+    "catalog_num": "BWV 640",
+    "composer": "J. S. Bach",
+    "title_de": "In dich hab ich gehoffet, Herr",
+    "title_en": "In Thee, Lord, Have I Put My Trust",
+    "season": "Trinity / Trust in Trouble",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV640_In_dich_habe_ich_gehoffet.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_640_Tablet.pdf",
+      "print_pdf": "Bach_BWV_640_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "In dich hab ich gehoffet, Herr",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 640",
+    "publisher": "Bach-Gesellschaft Edition, OrgelWerke 1893",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Trinity / Trust in Trouble",
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=774",
+    "license": "Creative Commons Attribution-ShareAlike 2.5"
+  },
+  {
+    "id": "BWV_641",
+    "catalog_num": "BWV 641",
+    "composer": "J. S. Bach",
+    "title_de": "Wenn wir in höchsten Nöten sein",
+    "title_en": "When We Are in Deepest Need",
+    "season": "Trinity / Prayer in Trial",
+    "service_use": [
+      "Prelude",
+      "Meditation"
+    ],
+    "difficulty": 4,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV641.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_641_Tablet.pdf",
+      "print_pdf": "Bach_BWV_641_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Wenn wir in höchsten Nöten sein",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 641",
+    "publisher": "Autograph",
+    "key_signature": "G major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Trinity / Prayer in Trial",
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1174",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_642",
+    "catalog_num": "BWV 642",
+    "composer": "J. S. Bach",
+    "title_de": "Wer nur den lieben Gott lässt walten",
+    "title_en": "Who Suffers God Alone to Guide Him",
+    "season": "Trinity / Providence",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV642.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_642_Tablet.pdf",
+      "print_pdf": "Bach_BWV_642_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Wer nur den lieben Gott lässt walten",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 642",
+    "publisher": "Autograph",
+    "key_signature": "A minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Trinity / Providence",
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1183",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BWV_643",
+    "catalog_num": "BWV 643",
+    "composer": "J. S. Bach",
+    "title_de": "Alle Menschen müssen sterben",
+    "title_en": "All Mankind Must Perish",
+    "season": "Eternity / Dying & Eternal Life",
+    "service_use": [
+      "Prelude",
+      "Communion"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff (Pedal Joyful Arpeggios)",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV643.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_643_Tablet.pdf",
+      "print_pdf": "Bach_BWV_643_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Alle Menschen müssen sterben",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 643",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "G major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Eternity / Dying & Eternal Life",
+    "tags": [
+      "Communion"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=710",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BWV_644",
+    "catalog_num": "BWV 644",
+    "composer": "J. S. Bach",
+    "title_de": "Ach wie nichtig, ach wie flüchtig",
+    "title_en": "Ah How Vain, Ah How Fleeting",
+    "season": "Eternity / Transience of Life",
+    "service_use": [
+      "Prelude",
+      "Voluntary"
+    ],
+    "difficulty": 3,
+    "voicing": "3-Staff (Pedal Running Scale)",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV644.ly",
+    "files": {
+      "tablet_pdf": "Bach_BWV_644_Tablet.pdf",
+      "print_pdf": "Bach_BWV_644_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Ach wie nichtig, ach wie flüchtig",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 644",
+    "publisher": "Edition Peters 8660",
+    "key_signature": "D minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Eternity / Transience of Life",
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1184",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV645",
+    "catalog_num": "BWV 645",
+    "composer": "J. S. Bach",
+    "title_de": "Wachet auf, ruft uns die Stimme",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV645.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV645_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV645_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Wachet auf, ruft uns die Stimme",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 645",
+    "publisher": "Bach-Gesellschaft, Leipzig",
+    "key_signature": "E♭ major",
+    "time_signature": "4/4",
+    "staves": 2,
+    "liturgical_season": "Advent",
+    "tags": [
+      "Advent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=601",
+    "license": "Creative Commons Attribution-ShareAlike 2.5"
+  },
+  {
+    "id": "BachJS_BWV646_Womut",
+    "catalog_num": "BWV 646",
+    "composer": "J. S. Bach",
+    "title_de": "Wo soll ich fliehen hin ?",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV646_Womut.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV646_Womut_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV646_Womut_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Wo soll ich fliehen hin ?",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 646",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "University of Rochester - Fauré 1917",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=925",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV647",
+    "catalog_num": "BWV 647",
+    "composer": "J. S. Bach",
+    "title_de": "Wer nur den lieben Gott lässt walten",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV647.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV647_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV647_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Wer nur den lieben Gott lässt walten",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 647",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "C minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=728",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV648",
+    "catalog_num": "BWV 648",
+    "composer": "J. S. Bach",
+    "title_de": "Meine Seele erhebt den Herren",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV648.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV648_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV648_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Meine Seele erhebt den Herren",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 648",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "D minor",
+    "time_signature": "6/8",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=742",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV649",
+    "catalog_num": "BWV 649",
+    "composer": "J. S. Bach",
+    "title_de": "Ach bleib bei uns, Herr Jesu Christ",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV649.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV649_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV649_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Ach bleib bei uns, Herr Jesu Christ",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 649",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Edition Peters 8661",
+    "key_signature": "B major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1185",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV650",
+    "catalog_num": "BWV 650",
+    "composer": "J. S. Bach",
+    "title_de": "Kommst du nun, Jesu, vom Himmel herunter",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV650.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV650_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV650_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Kommst du nun, Jesu, vom Himmel herunter",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 650",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "G major",
+    "time_signature": "9/8",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=726",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV651",
+    "catalog_num": "BWV 651",
+    "composer": "J. S. Bach",
+    "title_de": "Fantasia super: Komm Heiliger Geist, Herre Gott",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV651.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV651_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV651_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Fantasia super: Komm Heiliger Geist, Herre Gott",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 651",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Autograph",
+    "key_signature": "F major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Pentecost",
+    "tags": [
+      "Pentecost"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=633",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV652",
+    "catalog_num": "BWV 652",
+    "composer": "J. S. Bach",
+    "title_de": "Komm, heiliger Geist, Herre Gott",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV652.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV652_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV652_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Komm, heiliger Geist, Herre Gott",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 652",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "G major",
+    "time_signature": "3/4",
+    "staves": 3,
+    "liturgical_season": "Pentecost",
+    "tags": [
+      "Pentecost"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1325",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV653",
+    "catalog_num": "BWV 653",
+    "composer": "J. S. Bach",
+    "title_de": "An Wasserflüssen Babylon",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV653.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV653_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV653_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "An Wasserflüssen Babylon",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 653",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "G major",
+    "time_signature": "3/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=747",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV653b",
+    "catalog_num": "BWV 653b",
+    "composer": "J. S. Bach",
+    "title_de": "An Wasserflüssen Babylon",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV653b.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV653b_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV653b_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "An Wasserflüssen Babylon",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 653b",
+    "publisher": "J.S. Bach, 5e cahier de chorals variés, n° 30, Révision par Gabriel Fauré, Paris, 1920, A. Durand et fils.",
+    "time_signature": "3/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=451",
+    "license": "Creative Commons Attribution-ShareAlike 2.5"
+  },
+  {
+    "id": "BachJS_BWV654",
+    "catalog_num": "BWV 654",
+    "composer": "J. S. Bach",
+    "title_de": "Schmücke dich, o liebe Seele",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV654.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV654_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV654_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Schmücke dich, o liebe Seele",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 654",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "E♭ major",
+    "time_signature": "3/4",
+    "staves": 3,
+    "tags": [
+      "Communion"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=753",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV655",
+    "catalog_num": "BWV 655",
+    "composer": "J. S. Bach",
+    "title_de": "Herr Jesu Christ, dich zu uns wend'",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV655.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV655_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV655_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Herr Jesu Christ, dich zu uns wend'",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 655",
+    "publisher": "Edition Peters 8660",
+    "key_signature": "G major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1187",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV656",
+    "catalog_num": "BWV 656",
+    "composer": "J. S. Bach",
+    "title_de": "O Lamm Gottes unschuldig",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV656/BachJS_BWV656.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV656_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV656_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "O Lamm Gottes unschuldig",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 656",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "A major",
+    "time_signature": "3/2",
+    "staves": 3,
+    "liturgical_season": "Lent",
+    "tags": [
+      "Lent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1188",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV657",
+    "catalog_num": "BWV 657",
+    "composer": "J. S. Bach",
+    "title_de": "Nun danket alle Gott",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV657.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV657_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV657_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Nun danket alle Gott",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 657",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "G major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=754",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV658_Von_Gott_will_ich_nicht_lassen",
+    "catalog_num": "BWV 658",
+    "composer": "J. S. Bach",
+    "title_de": "Von Gott will ich nicht lassen",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV658_Von_Gott_will_ich_nicht_lassen.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV658_Von_Gott_will_ich_nicht_lassen_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV658_Von_Gott_will_ich_nicht_lassen_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Von Gott will ich nicht lassen",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 658",
+    "publisher": "Bach-Gesellschaft Edition, OrgelWerke 1893",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=755",
+    "license": "Creative Commons Attribution-ShareAlike 2.5"
+  },
+  {
+    "id": "BachJS_BWV659",
+    "catalog_num": "BWV 659",
+    "composer": "J. S. Bach",
+    "title_de": "Nun komm, der Heiden Heiland",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV659.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV659_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV659_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Nun komm, der Heiden Heiland",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 659",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "G minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Advent",
+    "tags": [
+      "Advent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1189",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV660",
+    "catalog_num": "BWV 660",
+    "composer": "J. S. Bach",
+    "title_de": "Nun komm, der Heiden Heiland",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV660.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV660_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV660_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Nun komm, der Heiden Heiland",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 660",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "G minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "liturgical_season": "Advent",
+    "tags": [
+      "Advent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1190",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV661",
+    "catalog_num": "BWV 661",
+    "composer": "J. S. Bach",
+    "title_de": "Nun komm, der Heiden Heiland",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV661.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV661_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV661_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Nun komm, der Heiden Heiland",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 661",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "G minor",
+    "time_signature": "2/2",
+    "staves": 3,
+    "liturgical_season": "Advent",
+    "tags": [
+      "Advent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1191",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV662",
+    "catalog_num": "BWV 662",
+    "composer": "J. S. Bach",
+    "title_de": "Allein Gott in der Höh' sei Ehr'",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV662.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV662_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV662_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Allein Gott in der Höh' sei Ehr'",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 662",
+    "publisher": "Edition Peters 8661",
+    "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1210",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV663",
+    "catalog_num": "BWV 663",
+    "composer": "J. S. Bach",
+    "title_de": "Allein Gott in der Höh' sei Ehr'",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV663/BachJS_BWV663.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV663_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV663_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Allein Gott in der Höh' sei Ehr'",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 663",
+    "publisher": "Edition Peters 8661",
+    "key_signature": "G major",
+    "time_signature": "3/2",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1212",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV664",
+    "catalog_num": "BWV 664",
+    "composer": "J. S. Bach",
+    "title_de": "Allein Gott in der Höh' sei Ehr'",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV664.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV664_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV664_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Allein Gott in der Höh' sei Ehr'",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 664",
+    "publisher": "Autograph",
+    "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1268",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV665",
+    "catalog_num": "BWV 665",
+    "composer": "J. S. Bach",
+    "title_de": "Jesus Christus, unser Heiland",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV665.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV665_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV665_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Jesus Christus, unser Heiland",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 665",
+    "publisher": "Edition Peters 8661",
+    "key_signature": "E minor",
+    "time_signature": "4/4",
+    "staves": 3,
+    "tags": [
+      "Communion"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1269",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV666",
+    "catalog_num": "BWV 666",
+    "composer": "J. S. Bach",
+    "title_de": "Jesus Christus, unser Heiland",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV666.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV666_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV666_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Jesus Christus, unser Heiland",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 666",
+    "publisher": "Edition Peters 8661",
+    "key_signature": "E minor",
+    "time_signature": "12/8",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1270",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV667",
+    "catalog_num": "BWV 667",
+    "composer": "J. S. Bach",
+    "title_de": "Komm Gott Schöpfer, Heiliger Geist",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV667.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV667_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV667_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Komm Gott Schöpfer, Heiliger Geist",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 667",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "C major",
+    "time_signature": "12/8",
+    "staves": 3,
+    "liturgical_season": "Pentecost",
+    "tags": [
+      "Pentecost"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1273",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV668_vordeinenT",
+    "catalog_num": "BWV 668",
+    "composer": "J. S. Bach",
+    "title_de": "Vor deinen Thron tret' ich",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV668_vordeinenT.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV668_vordeinenT_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV668_vordeinenT_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Vor deinen Thron tret' ich",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 668",
+    "publisher": "Bach-Gesellschaft Edition, OrgelWerke 1893",
+    "time_signature": "4/4",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=712",
+    "license": "Creative Commons Attribution-ShareAlike 2.5"
+  },
+  {
+    "id": "BachJS_BWV669",
+    "catalog_num": "BWV 669",
+    "composer": "J. S. Bach",
+    "title_de": "Kyrie, Gott Vater in Ewigkeit",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV669.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV669_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV669_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Kyrie, Gott Vater in Ewigkeit",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 669",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "C minor",
+    "time_signature": "4/2",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1274",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV670",
+    "catalog_num": "BWV 670",
+    "composer": "J. S. Bach",
+    "title_de": "Christe, aller Welt Trost",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV670.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV670_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV670_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Christe, aller Welt Trost",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 670",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "C minor",
+    "time_signature": "4/2",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1275",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV671",
+    "catalog_num": "BWV 671",
+    "composer": "J. S. Bach",
+    "title_de": "Kyrie, Gott heiliger Geist",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV671.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV671_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV671_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Kyrie, Gott heiliger Geist",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 671",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "C minor",
+    "time_signature": "4/2",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1278",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV672",
+    "catalog_num": "BWV 672",
+    "composer": "J. S. Bach",
+    "title_de": "Kyrie, Gott Vater in Ewigkeit",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV672.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV672_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV672_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Kyrie, Gott Vater in Ewigkeit",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 672",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "C major",
+    "time_signature": "3/4",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1279",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV673",
+    "catalog_num": "BWV 673",
+    "composer": "J. S. Bach",
+    "title_de": "Christe, aller Welt Trost",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV673.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV673_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV673_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Christe, aller Welt Trost",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 673",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "C major",
+    "time_signature": "6/8",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1280",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV674",
+    "catalog_num": "BWV 674",
+    "composer": "J. S. Bach",
+    "title_de": "Kyrie, Gott heiliger Geist",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV674.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV674_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV674_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Kyrie, Gott heiliger Geist",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 674",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "A minor",
+    "time_signature": "9/8",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1281",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV675",
+    "catalog_num": "BWV 675",
+    "composer": "J. S. Bach",
+    "title_de": "Allein Gott in der Höh sei Ehr",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV675.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV675_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV675_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Allein Gott in der Höh sei Ehr",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 675",
+    "publisher": "Edition Peters 8661",
+    "key_signature": "F major",
+    "time_signature": "3/4",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1326",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV676",
+    "catalog_num": "BWV 676",
+    "composer": "J. S. Bach",
+    "title_de": "Allein Gott in der Höh' sei Ehr'",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV676.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV676_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV676_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Allein Gott in der Höh' sei Ehr'",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 676",
+    "publisher": "Peters 8661",
+    "key_signature": "G major",
+    "time_signature": "6/8",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1327",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV677",
+    "catalog_num": "BWV 677",
+    "composer": "J. S. Bach",
+    "title_de": "Allein Gott in der Höh' sei Ehr'",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV677.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV677_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV677_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Allein Gott in der Höh' sei Ehr'",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 677",
+    "publisher": "Edition Peters 8661",
+    "key_signature": "A major",
+    "time_signature": "4/4",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1372",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV678",
+    "catalog_num": "BWV 678",
+    "composer": "J. S. Bach",
+    "title_de": "Dies sind die heil'gen zehn Gebot'",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV678.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV678_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV678_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Dies sind die heil'gen zehn Gebot'",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 678",
+    "publisher": "Edition Peters 8661",
+    "key_signature": "C major",
+    "time_signature": "6/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1373",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV679",
+    "catalog_num": "BWV 679",
+    "composer": "J. S. Bach",
+    "title_de": "Dies sind die heil'gen zehn Gebot'",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV679.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV679_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV679_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Dies sind die heil'gen zehn Gebot'",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 679",
+    "publisher": "Edition Peters 8661",
+    "key_signature": "C major",
+    "time_signature": "12/8",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1374",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV680",
+    "catalog_num": "BWV 680",
+    "composer": "J. S. Bach",
+    "title_de": "Wir glauben all an einen Gott",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV680.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV680_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV680_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Wir glauben all an einen Gott",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 680",
+    "publisher": "Edition Peters 8662",
+    "key_signature": "A minor",
+    "time_signature": "2/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1376",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV681",
+    "catalog_num": "BWV 681",
+    "composer": "J. S. Bach",
+    "title_de": "Wir glauben all an einen Gott",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV681.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV681_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV681_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Wir glauben all an einen Gott",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 681",
+    "publisher": "Edition Peters 8662",
+    "time_signature": "4/4",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1377",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV682",
+    "catalog_num": "BWV 682",
+    "composer": "J. S. Bach",
+    "title_de": "Vater unser im Himmelreich",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV682.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV682_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV682_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Vater unser im Himmelreich",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 682",
+    "publisher": "Edition Peters 8662",
+    "time_signature": "3/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1625",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
+  },
+  {
+    "id": "BachJS_BWV683",
+    "catalog_num": "BWV 683",
+    "composer": "J. S. Bach",
+    "title_de": "Vater unser im Himmelreich",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV683.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV683_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV683_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Vater unser im Himmelreich",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 683",
+    "publisher": "Edition Peters 8660",
+    "key_signature": "D dorian",
+    "time_signature": "6/8",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1626",
+    "license": "Creative Commons Attribution-ShareAlike 4.0"
+  },
+  {
+    "id": "BachJS_BWV687",
+    "catalog_num": "BWV 687",
+    "composer": "J. S. Bach",
+    "title_de": "Aus tiefer Noth schrei' ich zu dir.",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV687.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV687_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV687_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Aus tiefer Noth schrei' ich zu dir.",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 687",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram(editor), C. F. Peters, Leipzig",
+    "time_signature": "2/4",
+    "staves": 2,
+    "liturgical_season": "Lent",
+    "tags": [
+      "Lent"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=694",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV693",
+    "catalog_num": "BWV 693",
+    "composer": "J. S. Bach",
+    "title_de": "Ach Gott und Herr",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV693.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV693_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV693_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Ach Gott und Herr",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 693",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "C major",
+    "time_signature": "4/4",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=699",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV720",
+    "catalog_num": "BWV 720",
+    "composer": "J. S. Bach",
+    "title_de": "Ein' feste Burg ist unser Gott",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV720.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV720_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV720_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Ein' feste Burg ist unser Gott",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 720",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "D major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=716",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV721",
+    "catalog_num": "BWV 721",
+    "composer": "J. S. Bach",
+    "title_de": "Erbarm dich mein, o Herre Gott",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV721.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV721_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV721_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Erbarm dich mein, o Herre Gott",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 721",
+    "publisher": "Bach-Gesellschaft Edition OrgelWerke Bd 4. 1893",
+    "time_signature": "2/2",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=689",
+    "license": "Creative Commons Attribution-ShareAlike 2.5"
+  },
+  {
+    "id": "BachJS_BWV723",
+    "catalog_num": "BWV 723",
+    "composer": "J. S. Bach",
+    "title_de": "Gelobet seist du, Jesu Christ",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV723.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV723_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV723_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Gelobet seist du, Jesu Christ",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 723",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "G mixolydian",
+    "time_signature": "4/4",
+    "staves": 2,
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=700",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV724",
+    "catalog_num": "BWV 724",
+    "composer": "J. S. Bach",
+    "title_de": "Gottes Sohn ist kommen",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV724.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV724_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV724_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Gottes Sohn ist kommen",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 724",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "G major",
+    "time_signature": "3/4",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=701",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV727",
+    "catalog_num": "BWV 727",
+    "composer": "J. S. Bach",
+    "title_de": "Herzlich thut mich verlangen",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV727.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV727_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV727_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Herzlich thut mich verlangen",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 727",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=715",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV734",
+    "catalog_num": "BWV 734",
+    "composer": "J. S. Bach",
+    "title_de": "Nun freut euch, lieben Christen g'mein",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV734.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV734_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV734_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Nun freut euch, lieben Christen g'mein",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 734",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "G major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=717",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV735",
+    "catalog_num": "BWV 735",
+    "composer": "J. S. Bach",
+    "title_de": "Valet will ich dir geben",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV735.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV735_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV735_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Valet will ich dir geben",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 735",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig",
+    "key_signature": "B major",
+    "time_signature": "4/4",
+    "staves": 3,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=724",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV751",
+    "catalog_num": "BWV 751",
+    "composer": "J. S. Bach",
+    "title_de": "In Dulci Jubilo",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV751.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV751_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV751_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "In Dulci Jubilo",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 751",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Edition Peters, 6421",
+    "key_signature": "C major",
+    "time_signature": "3/2",
+    "staves": 2,
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=884",
+    "license": "Public Domain"
+  },
+  {
+    "id": "BachJS_BWV769",
+    "catalog_num": "BWV 769",
+    "composer": "J. S. Bach",
+    "title_de": "Vom Himmel hoch, da komm ich her",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/BachJS/BachJS_BWV769/BachJS_BWV769.ly",
+    "files": {
+      "tablet_pdf": "Bach_BachJS_BWV769_Tablet.pdf",
+      "print_pdf": "Bach_BachJS_BWV769_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Vom Himmel hoch, da komm ich her",
+    "composer_dates": "1685–1750",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "BWV 769",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "C. F. Peters, Leipzig",
+    "key_signature": "C major",
+    "time_signature": "12/8",
+    "staves": 3,
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=768",
+    "license": "Public Domain"
+  },
+  {
     "id": "Dietrich_Buxtehude_Wv209_buxtehude_Wv209_nun_bitten_wir",
     "catalog_num": "BuxWV 209",
     "composer": "Dietrich Buxtehude",
@@ -22090,6 +26231,42 @@
     "staves": 3,
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1898"
+  },
+  {
+    "id": "Mendelssohn-BartholdyF_O37_nr3",
+    "catalog_num": "Op. 37",
+    "composer": "Felix Mendelssohn",
+    "title_de": "Praeludium und Fuge d-Moll",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/Mendelssohn-BartholdyF/Mendelssohn-BartholdyF_O37_nr3.ly",
+    "files": {
+      "tablet_pdf": "Mendelssohn_Mendelssohn-BartholdyF_O37_nr3_Tablet.pdf",
+      "print_pdf": "Mendelssohn_Mendelssohn-BartholdyF_O37_nr3_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Praeludium und Fuge d-Moll",
+    "composer_dates": "1809–1847",
+    "tradition": "German",
+    "era": "Romantic",
+    "catalog_number": "Op. 37",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "C. F. Peters, ca. 1880",
+    "key_signature": "D minor",
+    "time_signature": "2/2",
+    "staves": 3,
+    "tags": [
+      "Prelude & Fugue",
+      "Fugue"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1044",
+    "license": "Public Domain"
   },
   {
     "id": "PergolesiGB_glorytogod_glorytogod",
@@ -22148,6 +26325,40 @@
     "staves": 3,
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1686"
+  },
+  {
+    "id": "RitterC_CRson",
+    "catalog_num": "",
+    "composer": "RitterC",
+    "title_de": "Sonatina d moll",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/RitterC/RitterC_CRson.ly",
+    "files": {
+      "tablet_pdf": "RitterC_RitterC_CRson_Tablet.pdf",
+      "print_pdf": "RitterC_RitterC_CRson_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Sonatina d moll",
+    "composer_dates": "c. 1645–after 1717",
+    "tradition": "German",
+    "era": "Baroque",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Breitkopf",
+    "key_signature": "D minor",
+    "time_signature": "4/4",
+    "staves": 2,
+    "tags": [
+      "Sonata"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=130",
+    "license": "Public Domain"
   },
   {
     "id": "RoberdayF_Roberday-fugue-1_Roberday-fugue-1",
@@ -22238,6 +26449,130 @@
     ],
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=643"
+  },
+  {
+    "id": "ScheidemannH_HSpre13",
+    "catalog_num": "WV 73",
+    "composer": "ScheidemannH",
+    "title_de": "Praeambulum no. 13 in G",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/ScheidemannH/ScheidemannH_HSpre13.ly",
+    "files": {
+      "tablet_pdf": "ScheidemannH_ScheidemannH_HSpre13_Tablet.pdf",
+      "print_pdf": "ScheidemannH_ScheidemannH_HSpre13_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Praeambulum no. 13 in G",
+    "composer_dates": "c. 1595–1663",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "WV 73",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Baerenreiter",
+    "time_signature": "4/4",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=134",
+    "license": "Public Domain"
+  },
+  {
+    "id": "ScheidemannH_HSpre3",
+    "catalog_num": "WV 31",
+    "composer": "ScheidemannH",
+    "title_de": "Praeambulum no.3 in d",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/ScheidemannH/ScheidemannH_HSpre3.ly",
+    "files": {
+      "tablet_pdf": "ScheidemannH_ScheidemannH_HSpre3_Tablet.pdf",
+      "print_pdf": "ScheidemannH_ScheidemannH_HSpre3_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Praeambulum no.3 in d",
+    "composer_dates": "c. 1595–1663",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "WV 31",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Baerenreiter",
+    "time_signature": "4/4",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=132",
+    "license": "Public Domain"
+  },
+  {
+    "id": "ScheidemannH_HSpre4",
+    "catalog_num": "WV 32",
+    "composer": "ScheidemannH",
+    "title_de": "Praeambulum no. 4 in d",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/ScheidemannH/ScheidemannH_HSpre4.ly",
+    "files": {
+      "tablet_pdf": "ScheidemannH_ScheidemannH_HSpre4_Tablet.pdf",
+      "print_pdf": "ScheidemannH_ScheidemannH_HSpre4_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Praeambulum no. 4 in d",
+    "composer_dates": "c. 1595–1663",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "WV 32",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Baerenreiter",
+    "time_signature": "4/4",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=133",
+    "license": "Public Domain"
+  },
+  {
+    "id": "ScheidemannH_HSpre5",
+    "catalog_num": "WV 33",
+    "composer": "ScheidemannH",
+    "title_de": "Praeambulum no.5 in d",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/ScheidemannH/ScheidemannH_HSpre5.ly",
+    "files": {
+      "tablet_pdf": "ScheidemannH_ScheidemannH_HSpre5_Tablet.pdf",
+      "print_pdf": "ScheidemannH_ScheidemannH_HSpre5_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Praeambulum no.5 in d",
+    "composer_dates": "c. 1595–1663",
+    "tradition": "German",
+    "era": "Baroque",
+    "catalog_number": "WV 33",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Baerenreiter",
+    "time_signature": "4/4",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=112",
+    "license": "Public Domain"
   },
   {
     "id": "SchulzJAP_mond_mond",
@@ -22597,6 +26932,38 @@
     ],
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=908"
+  },
+  {
+    "id": "TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset",
+    "catalog_num": "",
+    "composer": "Jehan Titelouze",
+    "title_de": "Conditor alme siderum (1er verset)",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "3-Staff Organ",
+    "source_rel_path": "Mutopia_Organ/TitelouzeJ/TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset.ly",
+    "files": {
+      "tablet_pdf": "TitelouzeJ_TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset_Tablet.pdf",
+      "print_pdf": "TitelouzeJ_TitelouzeJ_Titelouze-Conditor_alme_siderum-1er_verset_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Conditor alme siderum (1er verset)",
+    "composer_dates": "c. 1562–1633",
+    "tradition": "French",
+    "era": "Renaissance",
+    "publisher": "Archives des maîtres de l'orgue, vol.1, 1897, Alexandre Guilmant",
+    "time_signature": "3/1",
+    "staves": 3,
+    "tags": [
+      "Verset"
+    ],
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1378",
+    "license": "Creative Commons Attribution-ShareAlike 3.0"
   },
   {
     "id": "TitelouzeJ_Titelouze-Sanctorum_meritis_Titelouze-Sanctorum_meritis",
@@ -23025,6 +27392,37 @@
     "staves": 2,
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=305"
+  },
+  {
+    "id": "WeckmannM_MWfan",
+    "catalog_num": "",
+    "composer": "Matthias Weckmann",
+    "title_de": "Fantasia d moll",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": 2,
+    "voicing": "2-Staff Organ/Manualiter",
+    "source_rel_path": "Mutopia_Organ/WeckmannM/WeckmannM_MWfan.ly",
+    "files": {
+      "tablet_pdf": "WeckmannM_WeckmannM_MWfan_Tablet.pdf",
+      "print_pdf": "WeckmannM_WeckmannM_MWfan_Print.pdf"
+    },
+    "ingest_method": "symbolic",
+    "title": "Fantasia d moll",
+    "composer_dates": "c. 1616–1674",
+    "tradition": "German",
+    "era": "Baroque",
+    "publication_year": "Public Domain Symbolic",
+    "publisher": "Breitkopf",
+    "key_signature": "D minor",
+    "time_signature": "4/4",
+    "staves": 2,
+    "source_repository": "Mutopia",
+    "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=131",
+    "license": "Public Domain"
   },
   {
     "id": "WidorC_O42_5-adagio",
@@ -38544,6 +42942,9 @@
         "year": "1878",
         "url": "https://imslp.org/wiki/File:Grandpiece.pdf"
       }
+    ],
+    "tags": [
+      "Symphony"
     ]
   },
   {
@@ -38781,6 +43182,9 @@
         "year": "1910",
         "url": "https://imslp.org/wiki/File:Franck_pr%C3%A9lude_du_PFV_doigt%C3%A9.pdf"
       }
+    ],
+    "tags": [
+      "Fugue"
     ]
   },
   {
@@ -38908,6 +43312,9 @@
         "year": "1908",
         "url": "https://imslp.org/wiki/File:Vierne_communion.pdf"
       }
+    ],
+    "tags": [
+      "Communion"
     ]
   },
   {
@@ -38995,6 +43402,9 @@
         "year": "1899",
         "url": "https://imslp.org/wiki/File:VierneOrganSymphonieNo1.pdf"
       }
+    ],
+    "tags": [
+      "Symphony"
     ]
   },
   {
@@ -39035,6 +43445,9 @@
         "year": "1912",
         "url": "https://imslp.org/wiki/File:VierneOrganSymphonieNo3.pdf"
       }
+    ],
+    "tags": [
+      "Symphony"
     ]
   },
   {
@@ -39082,6 +43495,9 @@
         "year": "1929",
         "url": "https://imslp.org/wiki/File:PMLP09834-Vierne_-_Menuet.pdf"
       }
+    ],
+    "tags": [
+      "Symphony"
     ]
   },
   {
@@ -39122,6 +43538,9 @@
         "year": "1925",
         "url": "https://imslp.org/wiki/File:Vierne-Symphonie_No5_op47.pdf"
       }
+    ],
+    "tags": [
+      "Symphony"
     ]
   },
   {
@@ -39362,6 +43781,9 @@
         "year": "1894",
         "url": "https://imslp.org/wiki/File:PMLP491337-Vierne_Verset_Fugu%C3%A9_sur_In_exitu_Isra%C3%ABl.pdf"
       }
+    ],
+    "tags": [
+      "Verset"
     ]
   },
   {
@@ -39402,6 +43824,9 @@
         "year": "1872",
         "url": "https://imslp.org/wiki/File:PMLP10109-widor1.pdf"
       }
+    ],
+    "tags": [
+      "Symphony"
     ]
   },
   {
@@ -39456,6 +43881,9 @@
         "year": "1929",
         "url": "https://imslp.org/wiki/File:PMLP10111-Widor_-_Scherzo_La_Chasse.pdf"
       }
+    ],
+    "tags": [
+      "Symphony"
     ]
   },
   {
@@ -39510,6 +43938,9 @@
         "year": "1903",
         "url": "https://imslp.org/wiki/File:PMLP10113-Widor_march_from_3rd_Symphony_in_G_Clean.pdf"
       }
+    ],
+    "tags": [
+      "Symphony"
     ]
   },
   {
@@ -39564,6 +43995,9 @@
         "year": "1920",
         "url": "https://imslp.org/wiki/File:SIBLEY1802.30517.bb4c-39087012454957score.pdf"
       }
+    ],
+    "tags": [
+      "Symphony"
     ]
   },
   {
@@ -39625,6 +44059,9 @@
         "year": "1879",
         "url": "https://imslp.org/wiki/File:PMLP10117-widor-5-v3--300dpi-letter.pdf"
       }
+    ],
+    "tags": [
+      "Symphony"
     ]
   },
   {
@@ -39665,6 +44102,9 @@
         "year": "1879",
         "url": "https://imslp.org/wiki/File:SIBLEY1802.26396.6758-39087012466886sym6_score.pdf"
       }
+    ],
+    "tags": [
+      "Symphony"
     ]
   },
   {
@@ -39712,6 +44152,9 @@
         "year": "1887",
         "url": "https://imslp.org/wiki/File:SIBLEY1802.5304.894f-39087012454981.pdf"
       }
+    ],
+    "tags": [
+      "Symphony"
     ]
   },
   {
@@ -39752,6 +44195,9 @@
         "year": "1895",
         "url": "https://imslp.org/wiki/File:WidorSymphonie9GothiqueOp70.pdf"
       }
+    ],
+    "tags": [
+      "Symphony"
     ]
   },
   {
@@ -39792,6 +44238,9 @@
         "year": "1900",
         "url": "https://imslp.org/wiki/File:SIBLEY1802.30509.139d-39087013559788.pdf"
       }
+    ],
+    "tags": [
+      "Symphony"
     ]
   },
   {
@@ -40039,6 +44488,10 @@
         "year": "1909",
         "url": "https://imslp.org/wiki/File:PMLP291246-Alex._Guilmant,_Opus_93.pdf"
       }
+    ],
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas"
     ]
   },
   {
@@ -40281,6 +44734,10 @@
         "year": "1929",
         "url": "https://imslp.org/wiki/File:PMLP09670-Guilmant_-_Deux_Variations_sur_Puer_nobis_nascitur_from_Op.60.pdf"
       }
+    ],
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas"
     ]
   },
   {
@@ -40521,6 +44978,9 @@
         "year": "1910",
         "url": "https://imslp.org/wiki/File:PMLP352362-Guillmant,_Alexandre,_Offertoire_sur_Adoro,_EdGau%C3%9F.pdf"
       }
+    ],
+    "tags": [
+      "Offertory"
     ]
   },
   {
@@ -40615,6 +45075,9 @@
         "year": "1912",
         "url": "https://imslp.org/wiki/File:GuilmantOrganSonataNo1.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -40662,6 +45125,9 @@
         "year": "1912",
         "url": "https://imslp.org/wiki/File:GuilmantOrganSonataNo2.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -40709,6 +45175,9 @@
         "year": "1912",
         "url": "https://imslp.org/wiki/File:GuilmantOrganSonataNo3.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -40749,6 +45218,9 @@
         "year": "1912",
         "url": "https://imslp.org/wiki/File:GuilmantOrganSonataNo4.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -40796,6 +45268,9 @@
         "year": "1913",
         "url": "https://imslp.org/wiki/File:GuilmantOrganSonataNo5.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -40843,6 +45318,9 @@
         "year": "1912",
         "url": "https://imslp.org/wiki/File:PMLP414911-Guilmant_-_Organ_Sonata_No.6_in_B_minor,_Op.86_(Schott_1912).pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -40883,6 +45361,9 @@
         "year": "1902",
         "url": "https://imslp.org/wiki/File:PMLP473670-Guilmant_7e_Sonate_(Suite_pour_Orgue),_Op89.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -40923,6 +45404,9 @@
         "year": "1907",
         "url": "https://imslp.org/wiki/File:SIBLEY1802.11911.dfd9-39087012463073organ.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -41303,6 +45787,9 @@
         "year": "1887",
         "url": "https://imslp.org/wiki/File:PMLP473659-39087012432250triomphale-2.pdf"
       }
+    ],
+    "tags": [
+      "Postlude"
     ]
   },
   {
@@ -41550,6 +46037,11 @@
         "year": "1898",
         "url": "https://imslp.org/wiki/File:SIBLEY1802.19028.7d75-39087012461606offertoire.pdf"
       }
+    ],
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas",
+      "Offertory"
     ]
   },
   {
@@ -42630,6 +47122,9 @@
         "year": "1901",
         "url": "https://imslp.org/wiki/File:PMLP156529-Dubois_-_Cantilene_nuptiale.pdf"
       }
+    ],
+    "tags": [
+      "Wedding"
     ]
   },
   {
@@ -43025,6 +47520,9 @@
         "year": "1915",
         "url": "https://imslp.org/wiki/File:PMLP987759--Sortie_-pour_orgue_par_The-odore_-...-Dubois.pdf"
       }
+    ],
+    "tags": [
+      "Postlude"
     ]
   },
   {
@@ -43072,6 +47570,9 @@
         "year": "1878",
         "url": "https://imslp.org/wiki/File:BenedictionNuptialeSaintSaens.pdf"
       }
+    ],
+    "tags": [
+      "Wedding"
     ]
   },
   {
@@ -43119,6 +47620,9 @@
         "year": "1876",
         "url": "https://imslp.org/wiki/File:PMLP09648-CSaint-Saens_%C3%89l%C3%A9vation_ou_Communion,_Op.13_SPWarren.pdf"
       }
+    ],
+    "tags": [
+      "Communion"
     ]
   },
   {
@@ -43603,6 +48107,9 @@
         "year": "1912",
         "url": "https://imslp.org/wiki/File:PMLP142758-pierne_fugue_op3.pdf"
       }
+    ],
+    "tags": [
+      "Fugue"
     ]
   },
   {
@@ -43723,6 +48230,9 @@
         "year": "1913",
         "url": "https://imslp.org/wiki/File:PMLP266426-Parry_Fantasia_and_Fugue.pdf"
       }
+    ],
+    "tags": [
+      "Fugue"
     ]
   },
   {
@@ -43843,6 +48353,9 @@
         "year": "1924",
         "url": "https://imslp.org/wiki/File:PMLP619385-Stanford_Chorale_Prelude_on_Song,_%27Why_Does_Azure_Deck_the_Sky%27.pdf"
       }
+    ],
+    "tags": [
+      "Chorale Prelude"
     ]
   },
   {
@@ -43883,6 +48396,9 @@
         "year": "1907",
         "url": "https://imslp.org/wiki/File:PMLP619451-Stanford_Fantasia_and_Fugue,_Op.103.pdf"
       }
+    ],
+    "tags": [
+      "Fugue"
     ]
   },
   {
@@ -43923,6 +48439,9 @@
         "year": "1917",
         "url": "https://imslp.org/wiki/File:SIBLEY1802.22780.fd87-39087013820255score.pdf"
       }
+    ],
+    "tags": [
+      "Toccata"
     ]
   },
   {
@@ -44104,6 +48623,9 @@
         "year": "1917",
         "url": "https://imslp.org/wiki/File:PMLP50866-Villiers_Stanford_Organ_Sonata1_op149.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -44144,6 +48666,9 @@
         "year": "1917",
         "url": "https://imslp.org/wiki/File:PMLP50871-Villiers_Stanford_Organ_Sonata2_op151.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -44184,6 +48709,9 @@
         "year": "1918",
         "url": "https://imslp.org/wiki/File:Stanford_-_Op.152.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -44224,6 +48752,9 @@
         "year": "1920",
         "url": "https://imslp.org/wiki/File:PMLP50868-Villiers_Stanford_Organ_Sonata4_op153.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -44264,6 +48795,9 @@
         "year": "1921",
         "url": "https://imslp.org/wiki/File:PMLP619453-Stanford_Organ_Sonata_No.5_in_A,_Op.159.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -44304,6 +48838,10 @@
         "year": "1875",
         "url": "https://imslp.org/wiki/File:PMLP619588-Stanford_Prelude_and_Fugue_in_E_minor.pdf"
       }
+    ],
+    "tags": [
+      "Prelude & Fugue",
+      "Fugue"
     ]
   },
   {
@@ -44522,6 +49060,9 @@
         "year": "1907",
         "url": "https://imslp.org/wiki/File:PMLP37474-Six_Short_Preludes_set_1_opus_101.pdf"
       }
+    ],
+    "tags": [
+      "Postlude"
     ]
   },
   {
@@ -44569,6 +49110,9 @@
         "year": "1908",
         "url": "https://imslp.org/wiki/File:PMLP19254-Six_Short_Preludes_set_2_opus_105.pdf"
       }
+    ],
+    "tags": [
+      "Postlude"
     ]
   },
   {
@@ -44623,6 +49167,9 @@
         "year": "1896",
         "url": "https://imslp.org/wiki/File:PMLP205930-28-Sonate-Gdur--A4-600.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -44823,6 +49370,9 @@
         "year": "1815",
         "url": "https://imslp.org/wiki/File:PMLP341876-Wesley,_Samuel_-_Fugue_in_D_major_(Clementi).pdf"
       }
+    ],
+    "tags": [
+      "Fugue"
     ]
   },
   {
@@ -45383,6 +49933,10 @@
         "year": "1920",
         "url": "https://imslp.org/wiki/File:PMLP655892-Harwood_Christmastide,_Op.34.pdf"
       }
+    ],
+    "liturgical_season": "Christmas",
+    "tags": [
+      "Christmas"
     ]
   },
   {
@@ -45590,6 +50144,9 @@
         "year": "1929",
         "url": "https://imslp.org/wiki/File:PMLP77957-Harwood_-_Andante_in_D_major.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -45630,6 +50187,9 @@
         "year": "1912",
         "url": "https://imslp.org/wiki/File:PMLP655875-Harwood_Organ_Sonata_No.2,_Op.26.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -45931,6 +50491,9 @@
         "year": "1924",
         "url": "https://imslp.org/wiki/File:PMLP656013-Harwood_Wedding_March,_Op.40.pdf"
       }
+    ],
+    "tags": [
+      "Wedding"
     ]
   },
   {
@@ -45971,6 +50534,9 @@
         "year": "1926",
         "url": "https://imslp.org/wiki/File:PMLP898416-Willan_Chorale-Prelude_No.1_-_Puer_nobis_nascitur.pdf"
       }
+    ],
+    "tags": [
+      "Chorale Prelude"
     ]
   },
   {
@@ -46011,6 +50577,9 @@
         "year": "1928",
         "url": "https://imslp.org/wiki/File:PMLP898419-Willan_Chorale-Prelude_No.2_%E2%80%93_Andernach.pdf"
       }
+    ],
+    "tags": [
+      "Chorale Prelude"
     ]
   },
   {
@@ -46138,6 +50707,9 @@
         "year": "1919",
         "url": "https://imslp.org/wiki/File:SIBLEY1802.17315.dd51-39087012457505score.pdf"
       }
+    ],
+    "tags": [
+      "Fugue"
     ]
   },
   {
@@ -46218,6 +50790,10 @@
         "year": "1909",
         "url": "https://imslp.org/wiki/File:PMLP630720-PMLUS00024-HWillan_Prelude_and_Fugue_in_B_minor.pdf"
       }
+    ],
+    "tags": [
+      "Prelude & Fugue",
+      "Fugue"
     ]
   },
   {
@@ -46258,6 +50834,9 @@
         "year": "1914",
         "url": "https://imslp.org/wiki/File:PMLP950972-E300737_89-SIBLEY1802.4424.70b8-Joubert_-_Maitre_-_vol_5_pt_1.pdf"
       }
+    ],
+    "tags": [
+      "Communion"
     ]
   },
   {
@@ -46505,6 +51084,9 @@
         "year": "1896",
         "url": "https://imslp.org/wiki/File:PMLP191192-AFoote_Postlude_in_G_major.pdf"
       }
+    ],
+    "tags": [
+      "Postlude"
     ]
   },
   {
@@ -46963,6 +51545,9 @@
         "year": "1908",
         "url": "https://imslp.org/wiki/File:PMLP1043968-parker,_organ_sonata.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -47205,6 +51790,9 @@
         "year": "1868",
         "url": "https://imslp.org/wiki/File:SIBLEY1802.26276.0d19-39087012431922op22.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -47332,6 +51920,9 @@
         "year": "1877",
         "url": "https://imslp.org/wiki/File:SIBLEY1802.26267.54bd-39087012431930op77.pdf"
       }
+    ],
+    "tags": [
+      "Sonata"
     ]
   },
   {
@@ -47741,6 +52332,9 @@
         "year": "1871",
         "url": "https://imslp.org/wiki/File:SIBLEY1802.26269.a646-39087012431930op44.pdf"
       }
+    ],
+    "tags": [
+      "Wedding"
     ]
   },
   {
