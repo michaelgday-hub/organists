@@ -747,6 +747,7 @@
           linkOnly: item.ingest_method === "link-only",
           externalUrl: item.external_url || item.source_url || "",
           editionsUrl: item.source_url || "",
+          repo: item.source_repository || "",
           edition: [item.source_repository, item.publication_year].filter(Boolean).join(", "),
           tablet_pdf: resolvePdfPath(files.tablet_pdf || item.tablet_pdf, "scores_tablet", stem + "_Tablet.pdf"),
           print_pdf: resolvePdfPath(files.print_pdf || item.print_pdf, "scores_print", stem + "_Print.pdf")
@@ -878,10 +879,10 @@
         const editionNote = s.linkOnly && s.edition ? ' &middot; ' + esc(s.edition) : '';
         const actions = s.linkOnly
           ? '<a class="btn-pdf btn-tablet" href="' + safeUrl(s.externalUrl) + '" target="_blank" rel="noopener">' +
-              'Scan on IMSLP <span class="lock-icon">↗</span>' +
+              'Scan on ' + esc(s.repo || 'IMSLP') + ' <span class="lock-icon">↗</span>' +
             '</a>' +
             '<a class="btn-pdf btn-print" href="' + safeUrl(s.editionsUrl) + '" target="_blank" rel="noopener">' +
-              'All editions <span class="lock-icon">↗</span>' +
+              (s.repo === 'Gallica' ? 'BnF record' : 'All editions') + ' <span class="lock-icon">↗</span>' +
             '</a>'
           : '<a class="btn-pdf btn-tablet" href="' + s.tablet_pdf + '" onclick="return handleScoreDownload(event, \'' + s.tablet_pdf + '\')">' +
               '<span class="lock-icon">' + icon + '</span> Tablet PDF' +
