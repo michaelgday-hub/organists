@@ -2,38 +2,33 @@
 
 Branch `ingest/2026-11-29` · baseline tag `pre-ingest-2026-11-29`
 
-**Live scores:** 1652 before → 1683 after merge
+**Live scores:** 1683 before → 1714 after merge
 
 ## New scores
 
 | Tradition | Composer | Symbolic | OMR |
 |---|---|---:|---:|
-| French | Jehan Titelouze | 1 | 0 |
-| German | Felix Mendelssohn | 1 | 0 |
-| German | J. S. Bach | 23 | 0 |
-| German | Matthias Weckmann | 1 | 0 |
-| German | RitterC | 1 | 0 |
-| German | ScheidemannH | 4 | 0 |
+| German | J. S. Bach | 31 | 0 |
 
 ## Metadata completeness (non-empty %)
 
 | Field | Before | After |
 |---|---:|---:|
 | `composer` | 100.0 | 100.0 |
-| `catalog_num` | 16.0 | 16.0 |
+| `catalog_num` | 16.5 | 16.5 |
 | `title` | 100.0 | 100.0 |
-| `movement` | 0.7 | 0.7 |
-| `composer_dates` | 70.8 | 70.8 |
-| `tradition` | 70.8 | 70.8 |
-| `era` | 70.8 | 70.8 |
-| `catalog_number` | 59.2 | 59.2 |
+| `movement` | 0.6 | 0.6 |
+| `composer_dates` | 71.4 | 71.4 |
+| `tradition` | 71.4 | 71.4 |
+| `era` | 71.4 | 71.4 |
+| `catalog_number` | 60.0 | 60.0 |
 | `publication_year` | 17.2 | 17.2 |
-| `publisher` | 22.1 | 22.1 |
-| `key_signature` | 83.4 | 83.4 |
-| `time_signature` | 84.9 | 84.9 |
-| `staves` | 87.4 | 87.4 |
-| `liturgical_season` | 6.9 | 6.9 |
-| `tags` | 44.5 | 44.5 |
+| `publisher` | 22.5 | 22.5 |
+| `key_signature` | 83.7 | 83.7 |
+| `time_signature` | 85.2 | 85.2 |
+| `staves` | 87.6 | 87.6 |
+| `liturgical_season` | 7.1 | 7.1 |
+| `tags` | 43.9 | 43.9 |
 | `source_repository` | 100.0 | 100.0 |
 | `source_url` | 100.0 | 100.0 |
 
