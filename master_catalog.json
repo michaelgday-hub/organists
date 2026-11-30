@@ -23150,33 +23150,6 @@
     "source_url": "https://github.com/mzealey/openhymnal"
   },
   {
-    "id": "Words_Martin_Janus_1661_translated_probably_b_Jesus_Joy_of_Man_s_Desiring",
-    "catalog_num": "",
-    "composer": "Traditional / Hymnal",
-    "title_de": "Jesus, Joy of Man's Desiring",
-    "title_en": "",
-    "season": "General / Ordinary Time",
-    "service_use": [
-      "Voluntary"
-    ],
-    "difficulty": 2,
-    "voicing": "2-Staff Organ/Manualiter",
-    "source_rel_path": "Service_Hymns/Words_Martin_Janus_1661_translated_probably_b/Words_Martin_Janus_1661_translated_probably_b_Jesus_Joy_of_Man_s_Desiring.musicxml",
-    "files": {
-      "tablet_pdf": "Hymns_Words_Martin_Janus_1661_translated_probably_b_Jesus_Joy_of_Man_s_Desiring_Tablet.pdf",
-      "print_pdf": "Hymns_Words_Martin_Janus_1661_translated_probably_b_Jesus_Joy_of_Man_s_Desiring_Print.pdf"
-    },
-    "title": "Jesus, Joy of Man's Desiring",
-    "key_signature": "G major",
-    "time_signature": "9/4",
-    "staves": 2,
-    "tags": [
-      "Hymn"
-    ],
-    "source_repository": "Open Hymnal",
-    "source_url": "https://github.com/mzealey/openhymnal"
-  },
-  {
     "id": "Words_Martin_Luther_1523_Translated_by_Richar_Dear_Christians_One_and_All_Rejoice",
     "catalog_num": "",
     "composer": "Traditional / Hymnal",
