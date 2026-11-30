@@ -175,7 +175,11 @@
       color: var(--ink-muted);
       pointer-events: none;
     }
+    .filter-row { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 0.6rem; }
     .select-filter {
+      flex: 1 1 170px;
+      min-width: 0;
+      max-width: 100%;
       padding: 0.7rem 0.85rem;
       font-family: inherit;
       font-size: 0.875rem;
@@ -194,6 +198,16 @@
       scrollbar-width: none;
     }
     .chips-row::-webkit-scrollbar { display: none; }
+    /* Fade the right edge of rows that scroll sideways, so it is clear there is more. */
+    @media (max-width: 760px) {
+      .chips-row, nav.tabs {
+        -webkit-mask-image: linear-gradient(to right, #000 85%, transparent);
+        mask-image: linear-gradient(to right, #000 85%, transparent);
+        padding-right: 1.5rem;
+      }
+      .search-input-wrap { flex-basis: 100%; }
+      .select-filter { flex-basis: calc(50% - 0.3rem); }
+    }
     .chip {
       border: 1px solid var(--border-came);
       background: var(--bg-parchment);
@@ -268,6 +282,20 @@
       background: var(--accent-sapphire-soft);
       color: var(--accent-sapphire);
     }
+    .badge-voicing {
+      background: var(--bg-subtle);
+      color: var(--ink-secondary);
+      border: 1px solid var(--border-came);
+    }
+    .badge-format-scan {
+      background: #FFFFFF;
+      color: var(--accent-sapphire);
+      border: 1px solid rgba(29, 78, 137, 0.35);
+    }
+    .badge-format-engraved {
+      background: var(--accent-amber-soft);
+      color: var(--accent-amber);
+    }
     .score-title {
       font-family: 'Cormorant Garamond', Georgia, serif;
       font-size: 1.32rem;
@@ -280,7 +308,8 @@
       color: var(--ink-secondary);
       margin-top: 0.15rem;
     }
-    .score-actions { display: flex; gap: 0.55rem; flex-shrink: 0; }
+    .score-actions { display: flex; gap: 0.55rem; flex-shrink: 0; flex-wrap: wrap; }
+    @media (min-width: 680px) { .score-actions { max-width: 46%; justify-content: flex-end; } }
     .btn-pdf {
       display: inline-flex;
       align-items: center;
@@ -458,7 +487,7 @@
 
       <nav class="tabs" role="tablist">
         <button class="tab-btn active" data-view="catalog">Score Catalog</button>
-        <button class="tab-btn" data-view="guide">Tablet &amp; Print Guide</button>
+        <button class="tab-btn" data-view="guide">About the Scores</button>
         <button class="tab-btn" data-view="membership">Membership &amp; Contribute</button>
       </nav>
     </div>
@@ -473,18 +502,41 @@
               <circle cx="11" cy="11" r="8"></circle>
               <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
-            <input type="search" id="searchInput" class="search-input" placeholder="Search BWV, German/English title, or composer..." aria-label="Search scores" />
+            <input type="search" id="searchInput" class="search-input" placeholder="Search composer, title, BWV or opus…" aria-label="Search scores" />
           </div>
           <select id="composerFilter" class="select-filter" aria-label="Filter by Composer">
             <option value="ALL">All Composers</option>
           </select>
           <select id="useFilter" class="select-filter" aria-label="Filter by Service Use">
-            <option value="ALL">All Service Uses</option>
+            <option value="ALL">All service uses</option>
             <option value="Prelude">Prelude</option>
             <option value="Postlude">Postlude</option>
             <option value="Offertory">Offertory</option>
             <option value="Communion">Communion</option>
             <option value="Voluntary">Voluntary</option>
+          </select>
+        </div>
+
+        <div class="filter-row">
+          <select id="formatFilter" class="select-filter" aria-label="Filter by format">
+            <option value="ALL">All formats</option>
+            <option value="engraved">Engraved PDFs</option>
+            <option value="scan">Free library scans</option>
+          </select>
+          <select id="voicingFilter" class="select-filter" aria-label="Filter by pedal or manuals">
+            <option value="ALL">Pedal: any</option>
+            <option value="manuals">Manuals only</option>
+            <option value="pedal">With pedal</option>
+            <option value="harmonium">Harmonium</option>
+          </select>
+          <select id="sourceFilter" class="select-filter" aria-label="Filter by source">
+            <option value="ALL">All sources</option>
+          </select>
+          <select id="sortSelect" class="select-filter" aria-label="Sort scores">
+            <option value="composer">Sort: Composer</option>
+            <option value="title">Sort: Title</option>
+            <option value="oldest">Sort: Oldest first</option>
+            <option value="newest">Sort: Recently added</option>
           </select>
         </div>
 
@@ -512,20 +564,39 @@
 
     <section id="view-guide" class="hidden">
       <div class="info-card">
-        <h2>Dual-Target Engraving Architecture</h2>
-        <p>Every score in the Public Organ Library is engraved from verified public-domain MusicXML sources using LilyPond 2.26.0 and compiled simultaneously into two purpose-built PDF formats:</p>
+        <h2>Two kinds of score</h2>
+        <p>The library contains two kinds of public-domain score, marked on each card.</p>
         <ul>
-          <li><strong>Tablet Edition (6mm Symmetric Margins):</strong> Optimized for 12.9-inch iPad Pro displays and <em>forScore</em>. Maximizes staff size and note readability on the music rack with single-sided page turns.</li>
-          <li><strong>Print Edition (12mm Inner Binding Gutter):</strong> Formatted for two-sided duplex printing and spiral or comb binding, ensuring inner margins never clip measures near the spine.</li>
+          <li><strong>Engraved PDF</strong>: newly engraved here from public-domain sources (LilyPond), each in two layouts:
+            <ul>
+              <li><strong>Tablet</strong>: narrow 6&nbsp;mm margins and large staves for a 12.9-inch iPad and <em>forScore</em>, with single-sided page turns.</li>
+              <li><strong>Print</strong>: a 12&nbsp;mm inner gutter for double-sided printing and spiral or comb binding, so no bar is lost near the spine.</li>
+            </ul>
+            Downloads are for chapter members, patrons and .edu students and faculty.</li>
+          <li><strong>Free scan</strong>: a link to a scan of a historical printed edition (mostly 1650–1930) held by a library: IMSLP, Gallica (Bibliothèque nationale de France), HathiTrust, the Internet Archive, or European libraries via Europeana. These open on the library's own site and are free for everyone.</li>
+        </ul>
+        <p>Every score is public domain in the United States. A few free scans are modern typesettings that their editors released under an open licence; those cards say so.</p>
+      </div>
+      <div class="info-card" style="margin-top:0.85rem;">
+        <h2>Finding music</h2>
+        <ul>
+          <li>Search by composer, title, BWV or opus number, in any order and without accents: <em>dupre</em>, <em>toccata widor</em> and <em>bwv565</em> all work.</li>
+          <li><strong>Manuals only</strong>, <strong>With pedal</strong> and <strong>Harmonium</strong> are known for the engraved scores and some scans.</li>
+          <li>Use <strong>Free library scans</strong> to see only music that is open to everyone.</li>
         </ul>
       </div>
     </section>
 
     <section id="view-membership" class="hidden">
       <div class="info-card">
-        <h2>Access &amp; Chapter Support</h2>
-        <p>The Public Organ Library provides complimentary access to active members of the <strong>Chambersburg Chapter of the American Guild of Organists (AGO)</strong> as well as organ students and faculty holding verified <strong>.edu</strong> academic addresses.</p>
-        <p>Sustaining Patrons and visiting church musicians are welcome to browse our open-access catalog and submit clean, 3-staff MusicXML (<code>.mxl</code>) transcriptions for archival engraving.</p>
+        <h2>Access</h2>
+        <p>The free scans are open to everyone. Downloads of the engraved Tablet and Print PDFs are included for active members of the <strong>Chambersburg Chapter of the American Guild of Organists (AGO)</strong> and for organ students and faculty with an <strong>.edu</strong> address.</p>
+        <p>Chapter members receive the access code from the chapter. Students and faculty can unlock downloads with their .edu address using the <strong>Member / .edu Unlock</strong> button at the top of the page.</p>
+      </div>
+      <div class="info-card" style="margin-top:0.85rem;">
+        <h2>Contribute</h2>
+        <p>Corrections, suggestions and transcriptions are welcome: a wrong title or composer, a broken link, a public-domain piece you would like added, or a clean three-staff MusicXML (<code>.mxl</code>) transcription for engraving.</p>
+        <p><a href="https://github.com/michaelgday-hub/organists/issues" target="_blank" rel="noopener">Report a problem or suggest a score ↗</a></p>
       </div>
     </section>
   </main>
@@ -567,9 +638,9 @@
         </div>
 
         <div class="gate-group">
-          <label class="gate-label">3. Visiting Organists &amp; Church Musicians</label>
-          <a id="subscribeLink" class="gate-sub-btn" href="#membership" onclick="goToMembership(event)">
-            Become a Sustaining Subscriber &rarr;
+          <label class="gate-label">3. Everyone else</label>
+          <a id="subscribeLink" class="gate-sub-btn" href="#" onclick="showFreeScans(event)">
+            Browse the free library scans &rarr;
           </a>
         </div>
 
@@ -593,6 +664,10 @@
     let selectedSeason = "ALL";
     let selectedUse = "ALL";
     let searchQuery = "";
+    let selectedFormat = "ALL";
+    let selectedVoicing = "ALL";
+    let selectedSource = "ALL";
+    let sortMode = "composer";
     let pendingPdfUrl = null;
 
     function getAccessState() {
@@ -619,6 +694,7 @@
         const subBtn = document.getElementById("subscribeLink");
         if (subBtn) {
           subBtn.href = SUBSCRIPTION_URL;
+          subBtn.innerHTML = "Become a Sustaining Subscriber &rarr;";
           subBtn.target = "_blank";
           subBtn.rel = "noopener";
           subBtn.onclick = null;
@@ -696,6 +772,16 @@
       updateAccessUI();
     }
 
+    function showFreeScans(e) {
+      e.preventDefault();
+      closeAccessModal();
+      document.querySelector('[data-view="catalog"]').click();
+      selectedFormat = "scan";
+      document.getElementById("formatFilter").value = "scan";
+      window.visibleLimit = 60;
+      renderScores();
+    }
+
     function goToMembership(e) {
       e.preventDefault();
       closeAccessModal();
@@ -727,6 +813,33 @@
       return p.includes("/") ? p : (folder + "/" + p);
     }
 
+    // Search text: lower-case, accents removed (Dupré = Dupre), punctuation as spaces, and a space
+    // between letters and digits so "bwv565" matches "BWV 565" and "op.59" matches "Op. 59".
+    function fold(v) {
+      return String(v == null ? "" : v)
+        .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase().replace(/ß/g, "ss").replace(/[æ]/g, "ae").replace(/[œ]/g, "oe")
+        .replace(/([a-z])(\d)/g, "$1 $2").replace(/(\d)([a-z])/g, "$1 $2")
+        .replace(/[^a-z0-9]+/g, " ").trim();
+    }
+
+    function voicingOf(v) {
+      v = (v || "").toLowerCase();
+      if (v.includes("harmonium")) return "harmonium";
+      if (v.includes("manualiter") || v.includes("2-staff")) return "manuals";
+      if (v.includes("3-staff") || v.includes("pedal")) return "pedal";
+      return "";
+    }
+
+    // Sort composers by surname; anonymous and collective entries go last.
+    function surnameKey(c) {
+      if (!c || /^(anonymous|traditional|various|public domain)/i.test(c)) return "~" + fold(c);
+      var main = c.split(" & ")[0].replace(/\s*\([^)]*\)\s*$/, "").replace(/\s+(jr|sr)\.?$/i, "");
+      var parts = main.trim().split(/\s+/).filter(function(w) { return /[a-z]/i.test(w); });
+      if (!parts.length || /'s\b/i.test(main)) return "~" + fold(c);  // collections such as "Klug's Geistliche Lieder"
+      return fold(parts[parts.length - 1] + " " + main);
+    }
+
     function normalizeCatalog(raw) {
       const list = Array.isArray(raw) ? raw : (raw.scores || raw.catalog || raw.items || []);
       return list.map(function(item, idx) {
@@ -752,6 +865,9 @@
           edition: [item.source_repository,
                     item.edition_type ? "modern edition (" + (item.license || "open licence") + ")" : item.publication_year
                    ].filter(Boolean).join(", "),
+          voicing: voicingOf(item.voicing),
+          year: parseInt(item.publication_year, 10) || 9999,
+          order: idx,
           tablet_pdf: resolvePdfPath(files.tablet_pdf || item.tablet_pdf, "scores_tablet", stem + "_Tablet.pdf"),
           print_pdf: resolvePdfPath(files.print_pdf || item.print_pdf, "scores_print", stem + "_Print.pdf")
         };
@@ -764,6 +880,11 @@
         if (!res.ok) throw new Error("HTTP " + res.status);
         const data = await res.json();
         scores = normalizeCatalog(data);
+        scores.forEach(function(s) {
+          s.hay = " " + fold([s.bwv, s.title, s.english, s.composer, s.season, s.use, s.tradition, s.repo].join(" ")) + " ";
+          s.sortComposer = surnameKey(s.composer);
+          s.sortTitle = fold(s.title);
+        });
         document.getElementById("scoreCountText").textContent = scores.length + " Scores Online";
         renderScores();
       } catch (err) {
@@ -785,7 +906,9 @@
 
     function renderScores() {
       const grid = document.getElementById("scoreGrid");
-      const q = searchQuery.trim().toLowerCase();
+      const q = searchQuery.trim();
+      // Every word must appear somewhere (word starts), in any order: "toccata widor" works.
+      const terms = fold(q).split(" ").filter(Boolean).map(function(t) { return " " + t; });
 
       if (!window._filtersInitialized && Array.isArray(scores) && scores.length > 0) {
         window._filtersInitialized = true;
@@ -823,7 +946,18 @@
         var compNames = Object.keys(compCounts).sort();
         compSel.innerHTML = '<option value="ALL">All Composers (' + compNames.length + ')</option>' +
           compNames.map(function(c) {
-            return '<option value="' + c.replace(/"/g, "&quot;") + '">' + c + ' (' + compCounts[c] + ')</option>';
+            return '<option value="' + esc(c) + '">' + esc(c) + ' (' + compCounts[c] + ')</option>';
+          }).join("");
+
+        var srcCounts = {};
+        scores.forEach(function(item) {
+          var src = item.linkOnly ? (item.via || item.repo || "Other") : "Engraved on organists.org";
+          item.sourceGroup = src;
+          srcCounts[src] = (srcCounts[src] || 0) + 1;
+        });
+        document.getElementById("sourceFilter").innerHTML = '<option value="ALL">All sources</option>' +
+          Object.keys(srcCounts).sort(function(a, b) { return srcCounts[b] - srcCounts[a]; }).map(function(src) {
+            return '<option value="' + esc(src) + '">' + esc(src) + ' (' + srcCounts[src] + ')</option>';
           }).join("");
 
         var tradOrder = ["ALL", "German", "French", "English", "American", "Italian", "Other"];
@@ -846,12 +980,23 @@
         const matchesComposer = selComp === "ALL" || (s.composer || "") === selComp;
         const matchesSeason = selectedSeason === "ALL" || (s.season || "").toLowerCase().includes(selectedSeason.toLowerCase());
         const matchesUse = selectedUse === "ALL" || (s.use || "").toLowerCase().includes(selectedUse.toLowerCase());
-        const matchesQuery = !q || [s.bwv, s.title, s.english, s.composer, s.season, s.use, s.tradition]
-          .some(function(field) { return (field || "").toLowerCase().includes(q); });
-        return matchesTradition && matchesComposer && matchesSeason && matchesUse && matchesQuery;
+        const matchesQuery = !terms.length || terms.every(function(t) { return s.hay.indexOf(t) !== -1; });
+        const matchesFormat = selectedFormat === "ALL" || (selectedFormat === "scan") === s.linkOnly;
+        const matchesVoicing = selectedVoicing === "ALL" || s.voicing === selectedVoicing;
+        const matchesSource = selectedSource === "ALL" || s.sourceGroup === selectedSource;
+        return matchesTradition && matchesComposer && matchesSeason && matchesUse && matchesQuery &&
+          matchesFormat && matchesVoicing && matchesSource;
       });
+      const cmp = {
+        composer: function(a, b) { return a.sortComposer < b.sortComposer ? -1 : a.sortComposer > b.sortComposer ? 1 : (a.sortTitle < b.sortTitle ? -1 : a.sortTitle > b.sortTitle ? 1 : 0); },
+        title: function(a, b) { return a.sortTitle < b.sortTitle ? -1 : a.sortTitle > b.sortTitle ? 1 : 0; },
+        oldest: function(a, b) { return a.year - b.year || (a.sortComposer < b.sortComposer ? -1 : 1); },
+        newest: function(a, b) { return b.order - a.order; }
+      }[sortMode];
+      filtered.sort(cmp);
 
-      const isFiltered = selTrad !== "ALL" || selComp !== "ALL" || selectedSeason !== "ALL" || selectedUse !== "ALL" || q.length > 0;
+      const isFiltered = selTrad !== "ALL" || selComp !== "ALL" || selectedSeason !== "ALL" || selectedUse !== "ALL" ||
+        selectedFormat !== "ALL" || selectedVoicing !== "ALL" || selectedSource !== "ALL" || q.length > 0;
       document.getElementById("resetBtn").classList.toggle("hidden", !isFiltered);
       var shownCount = Math.min(visLimit, filtered.length);
       document.getElementById("resultsSummary").textContent = "Showing " + shownCount + " of " + filtered.length + " matching scores (" + scores.length + " total)";
@@ -882,7 +1027,7 @@
         const editionNote = s.linkOnly && s.edition ? ' &middot; ' + esc(s.edition) : '';
         const actions = s.linkOnly
           ? '<a class="btn-pdf btn-tablet" href="' + safeUrl(s.externalUrl) + '" target="_blank" rel="noopener">' +
-              'Scan on ' + esc(s.repo || 'IMSLP') + ' <span class="lock-icon">↗</span>' +
+              'View scan <span class="lock-icon">↗</span>' +
             '</a>' +
             (s.editionsUrl && s.editionsUrl !== s.externalUrl
               ? '<a class="btn-pdf btn-print" href="' + safeUrl(s.editionsUrl) + '" target="_blank" rel="noopener">' +
@@ -901,6 +1046,8 @@
               bwvTag +
               '<span class="badge ' + seasonBadgeClass(s.season) + '">' + esc(s.season) + '</span>' +
               '<span class="badge badge-use">' + esc(s.use) + '</span>' +
+              (s.voicing ? '<span class="badge badge-voicing">' + { manuals: "Manuals only", pedal: "Pedal", harmonium: "Harmonium" }[s.voicing] + '</span>' : '') +
+              (s.linkOnly ? '<span class="badge badge-format-scan">Free scan</span>' : '<span class="badge badge-format-engraved">Engraved PDF</span>') +
             '</div>' +
             '<h2 class="score-title">' + esc(s.title) + '</h2>' +
             '<p class="score-subtitle">' + engPrefix + esc(s.composer) + editionNote + '</p>' +
@@ -920,6 +1067,15 @@
       window.selectedComposer = e.target.value;
       window.visibleLimit = 60;
       renderScores();
+    });
+
+    [["formatFilter", function(v) { selectedFormat = v; }], ["voicingFilter", function(v) { selectedVoicing = v; }],
+     ["sourceFilter", function(v) { selectedSource = v; }], ["sortSelect", function(v) { sortMode = v; }]].forEach(function(pair) {
+      document.getElementById(pair[0]).addEventListener("change", function(e) {
+        pair[1](e.target.value);
+        window.visibleLimit = 60;
+        renderScores();
+      });
     });
 
     document.getElementById("useFilter").addEventListener("change", function(e) {
@@ -957,6 +1113,10 @@
       searchQuery = "";
       selectedSeason = "ALL";
       selectedUse = "ALL";
+      selectedFormat = "ALL";
+      selectedVoicing = "ALL";
+      selectedSource = "ALL";
+      ["formatFilter", "voicingFilter", "sourceFilter"].forEach(function(id) { document.getElementById(id).value = "ALL"; });
       window.selectedTradition = "ALL";
       window.selectedComposer = "ALL";
       window.visibleLimit = 60;
