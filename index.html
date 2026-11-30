@@ -886,7 +886,7 @@
             '</a>' +
             (s.editionsUrl && s.editionsUrl !== s.externalUrl
               ? '<a class="btn-pdf btn-print" href="' + safeUrl(s.editionsUrl) + '" target="_blank" rel="noopener">' +
-                  (s.repo === 'Gallica' ? 'BnF record' : s.via === 'Europeana' ? 'Europeana record' : 'All editions') + ' <span class="lock-icon">↗</span>' +
+                  (s.repo === 'Gallica' ? 'BnF record' : s.via === 'Europeana' ? 'Europeana record' : s.repo === 'HathiTrust' ? 'Catalogue record' : 'All editions') + ' <span class="lock-icon">↗</span>' +
                 '</a>'
               : '')
           : '<a class="btn-pdf btn-tablet" href="' + s.tablet_pdf + '" onclick="return handleScoreDownload(event, \'' + s.tablet_pdf + '\')">' +
