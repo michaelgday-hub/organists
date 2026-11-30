@@ -509,11 +509,6 @@
           </select>
           <select id="useFilter" class="select-filter" aria-label="Filter by Service Use">
             <option value="ALL">All service uses</option>
-            <option value="Prelude">Prelude</option>
-            <option value="Postlude">Postlude</option>
-            <option value="Offertory">Offertory</option>
-            <option value="Communion">Communion</option>
-            <option value="Voluntary">Voluntary</option>
           </select>
         </div>
 
@@ -543,13 +538,7 @@
         <div class="chips-row" id="traditionChips" style="margin-bottom:0.5rem;"></div>
 
         <div class="chips-row" id="seasonChips">
-          <button class="chip active" data-season="ALL">All Seasons</button>
-          <button class="chip" data-season="Advent">Advent</button>
-          <button class="chip" data-season="Christmas">Christmas</button>
-          <button class="chip" data-season="Lent">Lent / Passiontide</button>
-          <button class="chip" data-season="Easter">Easter</button>
-          <button class="chip" data-season="Pentecost">Pentecost</button>
-          <button class="chip" data-season="General">General / Ordinary Time</button>
+          <button class="chip active" data-season="ALL">All seasons</button>
         </div>
       </div>
 
@@ -865,6 +854,7 @@
           edition: [item.source_repository,
                     item.edition_type ? "modern edition (" + (item.license || "open licence") + ")" : item.publication_year
                    ].filter(Boolean).join(", "),
+          uses: Array.isArray(item.service_use) ? item.service_use : (usesStr ? usesStr.split(/,\s*/) : []),
           voicing: voicingOf(item.voicing),
           year: parseInt(item.publication_year, 10) || 9999,
           order: idx,
@@ -960,6 +950,31 @@
             return '<option value="' + esc(src) + '">' + esc(src) + ' (' + srcCounts[src] + ')</option>';
           }).join("");
 
+        // Seasons in church-year order and service uses, with counts, from the catalog itself.
+        var seasonOrder = ["Advent", "Christmas", "Epiphany", "Lent / Holy Week", "Easter", "Ascension", "Pentecost",
+                           "Trinity", "All Saints", "Reformation", "Thanksgiving", "General / Ordinary Time"];
+        var seasonCounts = {}, useCounts = {};
+        scores.forEach(function(item) {
+          seasonCounts[item.season] = (seasonCounts[item.season] || 0) + 1;
+          (item.uses || []).forEach(function(u) { useCounts[u] = (useCounts[u] || 0) + 1; });
+        });
+        var seasons = seasonOrder.filter(function(x) { return seasonCounts[x]; })
+          .concat(Object.keys(seasonCounts).filter(function(x) { return seasonOrder.indexOf(x) === -1; }));
+        document.getElementById("seasonChips").innerHTML =
+          '<button type="button" class="chip active" data-season="ALL">All seasons</button>' +
+          seasons.map(function(x) {
+            var lbl = x === "General / Ordinary Time" ? "General" : x;
+            return '<button type="button" class="chip" data-season="' + esc(x) + '">' + esc(lbl) + ' (' + seasonCounts[x] + ')</button>';
+          }).join("");
+        var useOrder = ["Prelude", "Postlude", "Processional", "Offertory", "Communion", "Meditation", "Hymn", "Wedding", "Funeral", "Voluntary"];
+        var useList = useOrder.filter(function(x) { return useCounts[x]; })
+          .concat(Object.keys(useCounts).filter(function(x) { return useOrder.indexOf(x) === -1; }));
+        document.getElementById("useFilter").innerHTML = '<option value="ALL">All service uses</option>' +
+          useList.map(function(u) {
+            var lbl = u === "Voluntary" ? "Voluntary (general)" : u;
+            return '<option value="' + esc(u) + '">' + esc(lbl) + ' (' + useCounts[u] + ')</option>';
+          }).join("");
+
         var tradOrder = ["ALL", "German", "French", "English", "American", "Italian", "Other"];
         var tradRow = document.getElementById("traditionChips");
         tradRow.innerHTML = tradOrder
@@ -978,8 +993,8 @@
       const filtered = scores.filter(function(s) {
         const matchesTradition = selTrad === "ALL" || (s.tradition || "") === selTrad;
         const matchesComposer = selComp === "ALL" || (s.composer || "") === selComp;
-        const matchesSeason = selectedSeason === "ALL" || (s.season || "").toLowerCase().includes(selectedSeason.toLowerCase());
-        const matchesUse = selectedUse === "ALL" || (s.use || "").toLowerCase().includes(selectedUse.toLowerCase());
+        const matchesSeason = selectedSeason === "ALL" || s.season === selectedSeason;
+        const matchesUse = selectedUse === "ALL" || s.uses.indexOf(selectedUse) !== -1;
         const matchesQuery = !terms.length || terms.every(function(t) { return s.hay.indexOf(t) !== -1; });
         const matchesFormat = selectedFormat === "ALL" || (selectedFormat === "scan") === s.linkOnly;
         const matchesVoicing = selectedVoicing === "ALL" || s.voicing === selectedVoicing;
@@ -1044,7 +1059,7 @@
           '<div class="score-info">' +
             '<div class="score-badges">' +
               bwvTag +
-              '<span class="badge ' + seasonBadgeClass(s.season) + '">' + esc(s.season) + '</span>' +
+              (s.season && !/^general/i.test(s.season) ? '<span class="badge ' + seasonBadgeClass(s.season) + '">' + esc(s.season) + '</span>' : '') +
               '<span class="badge badge-use">' + esc(s.use) + '</span>' +
               (s.voicing ? '<span class="badge badge-voicing">' + { manuals: "Manuals only", pedal: "Pedal", harmonium: "Harmonium" }[s.voicing] + '</span>' : '') +
               (s.linkOnly ? '<span class="badge badge-format-scan">Free scan</span>' : '<span class="badge badge-format-engraved">Engraved PDF</span>') +
@@ -1094,14 +1109,14 @@
       renderScores();
     });
 
-    document.querySelectorAll("#seasonChips .chip").forEach(function(btn) {
-      btn.addEventListener("click", function() {
-        document.querySelectorAll("#seasonChips .chip").forEach(function(c) { c.classList.remove("active"); });
-        btn.classList.add("active");
-        selectedSeason = btn.dataset.season;
-        window.visibleLimit = 60;
-        renderScores();
-      });
+    document.getElementById("seasonChips").addEventListener("click", function(e) {
+      var btn = e.target.closest(".chip");
+      if (!btn) return;
+      document.querySelectorAll("#seasonChips .chip").forEach(function(c) { c.classList.remove("active"); });
+      btn.classList.add("active");
+      selectedSeason = btn.dataset.season;
+      window.visibleLimit = 60;
+      renderScores();
     });
 
     document.getElementById("loadMoreBtn").addEventListener("click", function() {
