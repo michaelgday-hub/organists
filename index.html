@@ -303,6 +303,14 @@
       color: var(--ink-primary);
       line-height: 1.25;
     }
+    .score-english {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--ink-secondary);
+      line-height: 1.25;
+      margin-top: 0.05rem;
+    }
     .score-subtitle {
       font-size: 0.875rem;
       color: var(--ink-secondary);
@@ -571,6 +579,7 @@
         <h2>Finding music</h2>
         <ul>
           <li>Search by composer, title, BWV or opus number, in any order and without accents: <em>dupre</em>, <em>toccata widor</em> and <em>bwv565</em> all work.</li>
+          <li>Titles in German, French, Italian and other languages have an English title underneath, and you can search in either language: <em>a mighty fortress</em> finds Bach's <em>Ein' feste Burg</em>. Hymn and chorale titles use their established English hymn titles where one exists.</li>
           <li><strong>Manuals only</strong>, <strong>With pedal</strong> and <strong>Harmonium</strong> are known for the engraved scores and some scans.</li>
           <li>Use <strong>Free library scans</strong> to see only music that is open to everyone.</li>
           <li><strong>Most popular</strong> puts well-known works first, estimated from how widely the composer and the piece are read about (Wikipedia readership) and how many editions exist.</li>
@@ -1046,7 +1055,7 @@
       const icon = unlocked ? "↓" : "🔒";
       grid.innerHTML = filtered.slice(0, visLimit).map(function(s) {
         const bwvTag = s.bwv ? '<span class="badge badge-bwv">' + esc(s.bwv) + '</span>' : '';
-        const engPrefix = s.english ? (esc(s.english) + ' &middot; ') : '';
+        const englishLine = s.english ? '<p class="score-english">' + esc(s.english) + '</p>' : '';
         const editionNote = s.linkOnly && s.edition ? ' &middot; ' + esc(s.edition) : '';
         const actions = s.linkOnly
           ? '<a class="btn-pdf btn-tablet" href="' + safeUrl(s.externalUrl) + '" target="_blank" rel="noopener">' +
@@ -1073,7 +1082,8 @@
               (s.linkOnly ? '<span class="badge badge-format-scan">Free scan</span>' : '<span class="badge badge-format-engraved">Engraved PDF</span>') +
             '</div>' +
             '<h2 class="score-title">' + esc(s.title) + '</h2>' +
-            '<p class="score-subtitle">' + engPrefix + esc(s.composer) + editionNote + '</p>' +
+            englishLine +
+            '<p class="score-subtitle">' + esc(s.composer) + editionNote + '</p>' +
           '</div>' +
           '<div class="score-actions">' + actions + '</div>' +
         '</article>';
