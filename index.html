@@ -528,6 +528,7 @@
             <option value="ALL">All sources</option>
           </select>
           <select id="sortSelect" class="select-filter" aria-label="Sort scores">
+            <option value="popular">Sort: Most popular</option>
             <option value="composer">Sort: Composer</option>
             <option value="title">Sort: Title</option>
             <option value="oldest">Sort: Oldest first</option>
@@ -572,7 +573,9 @@
           <li>Search by composer, title, BWV or opus number, in any order and without accents: <em>dupre</em>, <em>toccata widor</em> and <em>bwv565</em> all work.</li>
           <li><strong>Manuals only</strong>, <strong>With pedal</strong> and <strong>Harmonium</strong> are known for the engraved scores and some scans.</li>
           <li>Use <strong>Free library scans</strong> to see only music that is open to everyone.</li>
+          <li><strong>Most popular</strong> puts well-known works first, estimated from how widely the composer and the piece are read about (Wikipedia readership) and how many editions exist.</li>
         </ul>
+        <p id="privacyNote" class="hidden">This site counts page views and which scores are opened, anonymously, with GoatCounter: no cookies and no personal data. The counts help show the most-used music first.</p>
       </div>
     </section>
 
@@ -647,6 +650,9 @@
   <script>
     const VALID_MEMBER_CODES = ["AGO2026", "CHAMBERSBURG", "PATRON2026"];
     const SUBSCRIPTION_URL = "";
+    // Visitor counting (GoatCounter: no cookies, no personal data). Off while empty; to turn it on,
+    // put your GoatCounter site code here, e.g. "organists" for https://organists.goatcounter.com.
+    const GOATCOUNTER_CODE = "";
     const STORAGE_KEY = "organists_library_access_v1";
 
     let scores = [];
@@ -656,7 +662,7 @@
     let selectedFormat = "ALL";
     let selectedVoicing = "ALL";
     let selectedSource = "ALL";
-    let sortMode = "composer";
+    let sortMode = "popular";
     let pendingPdfUrl = null;
 
     function getAccessState() {
@@ -857,6 +863,7 @@
           uses: Array.isArray(item.service_use) ? item.service_use : (usesStr ? usesStr.split(/,\s*/) : []),
           voicing: voicingOf(item.voicing),
           year: parseInt(item.publication_year, 10) || 9999,
+          popularity: Number(item.popularity) || 0,
           order: idx,
           tablet_pdf: resolvePdfPath(files.tablet_pdf || item.tablet_pdf, "scores_tablet", stem + "_Tablet.pdf"),
           print_pdf: resolvePdfPath(files.print_pdf || item.print_pdf, "scores_print", stem + "_Print.pdf")
@@ -1003,6 +1010,7 @@
           matchesFormat && matchesVoicing && matchesSource;
       });
       const cmp = {
+        popular: function(a, b) { return b.popularity - a.popularity || (a.sortComposer < b.sortComposer ? -1 : a.sortComposer > b.sortComposer ? 1 : (a.sortTitle < b.sortTitle ? -1 : 1)); },
         composer: function(a, b) { return a.sortComposer < b.sortComposer ? -1 : a.sortComposer > b.sortComposer ? 1 : (a.sortTitle < b.sortTitle ? -1 : a.sortTitle > b.sortTitle ? 1 : 0); },
         title: function(a, b) { return a.sortTitle < b.sortTitle ? -1 : a.sortTitle > b.sortTitle ? 1 : 0; },
         oldest: function(a, b) { return a.year - b.year || (a.sortComposer < b.sortComposer ? -1 : 1); },
@@ -1055,7 +1063,7 @@
             '<a class="btn-pdf btn-print" href="' + s.print_pdf + '" onclick="return handleScoreDownload(event, \'' + s.print_pdf + '\')">' +
               '<span class="lock-icon">' + icon + '</span> Print PDF' +
             '</a>';
-        return '<article class="score-card">' +
+        return '<article class="score-card" data-id="' + esc(s.id) + '" data-title="' + esc(s.title) + '">' +
           '<div class="score-info">' +
             '<div class="score-badges">' +
               bwvTag +
@@ -1161,6 +1169,22 @@
     document.getElementById("accessModal").addEventListener("click", function(e) {
       if (e.target.id === "accessModal") closeAccessModal();
     });
+
+    // Count page views and which scores are opened, if GOATCOUNTER_CODE is set.
+    if (/^[a-z0-9-]+$/.test(GOATCOUNTER_CODE)) {
+      var gc = document.createElement("script");
+      gc.async = true;
+      gc.src = "https://gc.zgo.at/count.js";
+      gc.setAttribute("data-goatcounter", "https://" + GOATCOUNTER_CODE + ".goatcounter.com/count");
+      document.head.appendChild(gc);
+      document.getElementById("privacyNote").classList.remove("hidden");
+      document.getElementById("scoreGrid").addEventListener("click", function(e) {
+        var btn = e.target.closest(".btn-pdf");
+        var card = btn && btn.closest(".score-card");
+        if (!card || !window.goatcounter || !window.goatcounter.count) return;
+        window.goatcounter.count({ path: "score/" + card.dataset.id, title: card.dataset.title, event: true });
+      });
+    }
 
     updateAccessUI();
     loadCatalog();
