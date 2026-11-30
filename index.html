@@ -748,7 +748,9 @@
           externalUrl: item.external_url || item.source_url || "",
           editionsUrl: item.source_url || "",
           repo: item.source_repository || "",
-          edition: [item.source_repository, item.publication_year].filter(Boolean).join(", "),
+          edition: [item.source_repository,
+                    item.edition_type ? "modern edition (" + (item.license || "open licence") + ")" : item.publication_year
+                   ].filter(Boolean).join(", "),
           tablet_pdf: resolvePdfPath(files.tablet_pdf || item.tablet_pdf, "scores_tablet", stem + "_Tablet.pdf"),
           print_pdf: resolvePdfPath(files.print_pdf || item.print_pdf, "scores_print", stem + "_Print.pdf")
         };
