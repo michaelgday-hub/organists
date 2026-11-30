@@ -56233,7 +56233,7 @@
   {
     "id": "GALLICA_Lemmens_Berceuse_et_reverie_pour_orgue_harmonium",
     "catalog_num": "",
-    "composer": "Jaak Nicolaas Lemmens",
+    "composer": "Jacques-Nicolas Lemmens",
     "title_de": "Berceuse et rêverie pour orgue-harmonium",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -57320,46 +57320,6 @@
     ]
   },
   {
-    "id": "GALLICA_Vierne_6_Symphonie_pour_orgue_Louis_Vierne_op_59_Roquebrune_15_juillet_15_septem",
-    "catalog_num": "Op. 59",
-    "composer": "Louis Vierne",
-    "title_de": "6° Symphonie. pour orgue. Louis Vierne. op. 59. Roquebrune 15 juillet - 15 septembre 1930",
-    "title_en": "",
-    "season": "General / Ordinary Time",
-    "service_use": [
-      "Voluntary"
-    ],
-    "difficulty": null,
-    "voicing": "",
-    "source_rel_path": "",
-    "files": {
-      "tablet_pdf": "",
-      "print_pdf": ""
-    },
-    "title": "6° Symphonie. pour orgue. Louis Vierne. op. 59. Roquebrune 15 juillet - 15 septembre 1930",
-    "staves": null,
-    "source_repository": "Gallica",
-    "source_url": "https://catalogue.bnf.fr/ark:/12148/cb39582418s",
-    "composer_dates": "1870–1937",
-    "tradition": "French",
-    "era": "Early 20th Century",
-    "catalog_number": "Op. 59",
-    "publisher": "1930",
-    "publication_year": "1930",
-    "license": "Public domain (Gallica scan: free non-commercial reuse; linked, not hosted)",
-    "ingest_method": "link-only",
-    "external_url": "https://gallica.bnf.fr/ark:/12148/btv1b525122416",
-    "external_files": [
-      {
-        "file_name": "btv1b525122416",
-        "description": "Gallica scan",
-        "publisher": "1930",
-        "year": "1930",
-        "url": "https://gallica.bnf.fr/ark:/12148/btv1b525122416"
-      }
-    ]
-  },
-  {
     "id": "GALLICA_Salome_Trois_canons_pour_grand_orgue_op_21",
     "catalog_num": "Op. 21",
     "composer": "Théodore Salomé",
@@ -57517,7 +57477,7 @@
   {
     "id": "GALLICA_Bach_Fuga_fur_das_Clavicembal_von_S_Bach_2_fuga_fur_den_Orgel_von_Friedeman_Bach",
     "catalog_num": "",
-    "composer": "J. S. Bach & Johann Sebastian Bach",
+    "composer": "J. S. Bach",
     "title_de": "Füga. für das Clavicembal. von S. Bach. 2 füga. für den Orgel. von. Friedeman Bach",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -59952,7 +59912,7 @@
   {
     "id": "GALLICA_Boely_Messe_du_jour_de_Noel_pour_l_orgue_composee_sur_des_noels_Oeuvre_11",
     "catalog_num": "",
-    "composer": "Alexandre Pierre François Boëly",
+    "composer": "Alexandre-Pierre-François Boëly",
     "title_de": "Messe du jour de Noël, pour l'orgue, composée sur des noëls Oeuvre 11",
     "title_en": "",
     "season": "Christmas",
@@ -60472,7 +60432,7 @@
   {
     "id": "GALLICA_Boely_A_P_F_Boely_Messe_des_grands_solennels_pour_les_temps_de_Noel_suivie_d_un_",
     "catalog_num": "Op. 11",
-    "composer": "Alexandre Pierre François Boëly",
+    "composer": "Alexandre-Pierre-François Boëly",
     "title_de": "A. P. F. Boely. Messe des grands solennels, pour les temps de Noël, suivie d'un offertoire et d'une sortie [Op. 11. Pour orgue]",
     "title_en": "",
     "season": "Christmas",
@@ -63095,7 +63055,7 @@
   {
     "id": "GALLICA_Balbastre_Pieces_de_clavecin_avec_deux_fug_u_es_p_r_l_orgue_par_le_s_r_Balbastre",
     "catalog_num": "",
-    "composer": "Claude Balbastre",
+    "composer": "Claude-Bénigne Balbastre",
     "title_de": "Pieces. de clavecin. avec. deux fug.u.es p.r. l'orgue. par. le s.r. Balbastre. Organiste de la cathedral.e. de Dijon",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -63113,7 +63073,7 @@
     "staves": null,
     "source_repository": "Gallica",
     "source_url": "https://catalogue.bnf.fr/ark:/12148/cb39606811z",
-    "composer_dates": "",
+    "composer_dates": "1727–1799",
     "tradition": "",
     "era": "",
     "catalog_number": "",
@@ -63575,7 +63535,7 @@
   {
     "id": "GALLICA_Boely_Recueil_contenant_quatorze_morceaux_pour_l_orgue_qui_pourront_servir_penda",
     "catalog_num": "Op. 10",
-    "composer": "Alexandre Pierre François Boëly",
+    "composer": "Alexandre-Pierre-François Boëly",
     "title_de": "Recueil contenant quatorze morceaux pour l'orgue qui pourront servir pendant l'Office divin",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -63975,7 +63935,7 @@
   {
     "id": "GALLICA_Boely_14_preludes_ou_pieces_d_orgue_avec_pedale_obligee",
     "catalog_num": "Op. 15",
-    "composer": "Alexandre Pierre François Boëly",
+    "composer": "Alexandre-Pierre-François Boëly",
     "title_de": "14 préludes ou pièces d'orgue avec pédale obligée",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -65412,7 +65372,7 @@
   {
     "id": "GALLICA_Rousseau_Ave_Maria",
     "catalog_num": "",
-    "composer": "Samuel Rousseau",
+    "composer": "Samuel Alexandre Rousseau",
     "title_de": "Ave Maria",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -65833,7 +65793,7 @@
   {
     "id": "IA_Kerll_Modulatio_organica_super_Magnificat_octo_ecclesiasticis_tonis_respondens",
     "catalog_num": "",
-    "composer": "Johann Kaspar Kerll",
+    "composer": "Johann Caspar Kerll",
     "title_de": "Modulatio organica super Magnificat octo ecclesiasticis tonis respondens",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -65915,7 +65875,7 @@
   {
     "id": "IA_Truette_20_preludes_and_postludes_for_the_organ",
     "catalog_num": "",
-    "composer": "Everett E. Truette",
+    "composer": "Everett Ellsworth Truette",
     "title_de": "20 preludes and postludes for the organ",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -66134,7 +66094,7 @@
   {
     "id": "IA_Best_Fifteen_celebrated_marches_arr_from_the_scores_of_the_great_masters_for_the",
     "catalog_num": "",
-    "composer": "W. T. Best",
+    "composer": "William Thomas Best",
     "title_de": "Fifteen celebrated marches, arr. from the scores of the great masters for the organ",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -67798,7 +67758,7 @@
   {
     "id": "IA_Lemare_The_recital_series_of_transcriptions_for_the_organ",
     "catalog_num": "",
-    "composer": "Edwin H. Lemare",
+    "composer": "Edwin Henry Lemare",
     "title_de": "The recital series of transcriptions for the organ",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -68792,7 +68752,7 @@
   {
     "id": "IA_Dvorak_Humoreske_op_101_no_7_Transcribed_by_Edwin_H_Lemare",
     "catalog_num": "Op. 101, No. 7",
-    "composer": "Antonín Dvořak",
+    "composer": "Antonín Dvořák",
     "title_de": "Humoreske, op. 101, no. 7. Transcribed by Edwin H. Lemare",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -69783,7 +69743,7 @@
   {
     "id": "IA_Moline_Allegretto",
     "catalog_num": "",
-    "composer": "Lily Wadhams, composer Moline",
+    "composer": "Lily Wadhams Moline",
     "title_de": "Allegretto",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -69906,7 +69866,7 @@
   {
     "id": "IA_Lambert_Antiphonarium_Vesperale_organ_accompaniments_to_the_antiphons_of_the_Rom",
     "catalog_num": "",
-    "composer": "John, musician Lambert",
+    "composer": "John Lambert",
     "title_de": "Antiphonarium Vesperale: organ accompaniments to the antiphons of the Roman vesperal",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -70521,7 +70481,7 @@
   {
     "id": "IA_Read_Allegretto_in_Eb",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "Allegretto in Eb",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -70562,7 +70522,7 @@
   {
     "id": "IA_Read_Evening_prelude",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "Evening prelude",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -70603,7 +70563,7 @@
   {
     "id": "IA_Read_Festival_march",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "Festival march",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -70644,7 +70604,7 @@
   {
     "id": "IA_Read_Meditation",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "Meditation",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -70685,7 +70645,7 @@
   {
     "id": "IA_Read_Morning_prelude",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "Morning prelude",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -70726,7 +70686,7 @@
   {
     "id": "IA_Read_Offertoire_in_A",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "Offertoire in A♭",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -70767,7 +70727,7 @@
   {
     "id": "IA_Read_Offertoire_in_B",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "Offertoire in B♭",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -70808,7 +70768,7 @@
   {
     "id": "IA_Read_Offertoire_in_E_flat",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "Offertoire in E flat",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -70849,7 +70809,7 @@
   {
     "id": "IA_Read_Offertoire_in_F",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "Offertoire in F",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -70890,7 +70850,7 @@
   {
     "id": "IA_Read_Prayer",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "Prayer",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -70931,7 +70891,7 @@
   {
     "id": "IA_Read_Prelude_and_melody_in_F",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "Prelude and melody in F",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -70972,7 +70932,7 @@
   {
     "id": "IA_Read_Prelude_in_E",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "Prelude in E♭",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -71013,7 +70973,7 @@
   {
     "id": "IA_Read_Processional_march",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "Processional march",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -71054,7 +71014,7 @@
   {
     "id": "IA_Read_Supplication",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "Supplication",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -72284,7 +72244,7 @@
   {
     "id": "IA_Read_March_in_C",
     "catalog_num": "",
-    "composer": "Edward M. Read",
+    "composer": "Edward Mason Read",
     "title_de": "March in C",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -72366,7 +72326,7 @@
   {
     "id": "IA_Kroeger_Intermezzo_op_67_no_3",
     "catalog_num": "Op. 67, No. 3",
-    "composer": "Ernest R. Kroeger",
+    "composer": "Ernest Richard Kroeger",
     "title_de": "Intermezzo: op. 67, no. 3",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -72407,7 +72367,7 @@
   {
     "id": "IA_Kroeger_Festal_march_op_67_no_8",
     "catalog_num": "Op. 67, No. 8",
-    "composer": "Ernest R. Kroeger",
+    "composer": "Ernest Richard Kroeger",
     "title_de": "Festal march: op. 67, no. 8",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -72448,7 +72408,7 @@
   {
     "id": "IA_Kroeger_Meditation_op_67_no_7",
     "catalog_num": "Op. 67, No. 7",
-    "composer": "Ernest R. Kroeger",
+    "composer": "Ernest Richard Kroeger",
     "title_de": "Meditation: op. 67, no. 7",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -73309,7 +73269,7 @@
   {
     "id": "IA_Stainer_The_Village_organist_microform_a_series_of_pieces_for_church_and_general",
     "catalog_num": "",
-    "composer": "John, Sir Stainer",
+    "composer": "John Stainer",
     "title_de": "The Village organist [microform]: a series of pieces for church and general use",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -73446,7 +73406,7 @@
   {
     "id": "IA_Lemare_Concert_fantasia_on_the_tune_Hanover_for_the_organ_op_4",
     "catalog_num": "Op. 4",
-    "composer": "Edwin H. Lemare",
+    "composer": "Edwin Henry Lemare",
     "title_de": "Concert fantasia on the tune \"Hanover\": for the organ: op. 4",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -73617,7 +73577,7 @@
   {
     "id": "IA_Wolstenholme_Die_Frage_The_question_die_Antwort_The_answer_For_the_organ",
     "catalog_num": "",
-    "composer": "W. Wolstenholme",
+    "composer": "William Wolstenholme",
     "title_de": "Die Frage (The question) ... die Antwort (The answer). For the organ",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -73699,7 +73659,7 @@
   {
     "id": "IA_Stoughton_Egyptian_suite_for_organ",
     "catalog_num": "",
-    "composer": "R. Spaulding Stoughton",
+    "composer": "Roy Spaulding Stoughton",
     "title_de": "Egyptian suite: for organ",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -74321,7 +74281,7 @@
   {
     "id": "IA_Parker_Four_compositions_for_the_organ_op_17",
     "catalog_num": "Op. 17",
-    "composer": "Horatio W. Parker",
+    "composer": "Horatio Parker",
     "title_de": "Four compositions for the organ, op. 17",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -74485,7 +74445,7 @@
   {
     "id": "IA_Whiting_Grand_sonata_for_organ_Op_25",
     "catalog_num": "Op. 25",
-    "composer": "George E. Whiting",
+    "composer": "George Elbridge Whiting",
     "title_de": "Grand sonata for organ. Op.25",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -74813,7 +74773,7 @@
   {
     "id": "IA_Lemare_Intermezzo_in_B_flat_for_the_organ_op_39",
     "catalog_num": "Op. 39",
-    "composer": "Edwin H. Lemare",
+    "composer": "Edwin Henry Lemare",
     "title_de": "Intermezzo in B flat for the organ: op. 39",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -74854,7 +74814,7 @@
   {
     "id": "IA_Froberger_Zwolf_Toccaten_sechs_Fantasien_sechs_Canzonen_acht_Capriccios_sechs_Ri",
     "catalog_num": "",
-    "composer": "Johann-Jakob Froberger",
+    "composer": "Johann Jacob Froberger",
     "title_de": "Zwölf Toccaten, sechs Fantasien, sechs Canzonen, acht Capriccios, sechs Ricercare für Orgel und Clavier. Mit zwei Reproductionen der …",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -74977,7 +74937,7 @@
   {
     "id": "IA_Buck_Manuscripts",
     "catalog_num": "",
-    "composer": "Dudley Contains: Buck",
+    "composer": "Dudley Buck",
     "title_de": "Manuscripts",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -75141,7 +75101,7 @@
   {
     "id": "IA_Dunham_Modern_French_organist",
     "catalog_num": "",
-    "composer": "Henry M. Dunham",
+    "composer": "Henry Morton Dunham",
     "title_de": "Modern French organist",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -76166,7 +76126,7 @@
   {
     "id": "IA_Bridge_Organ_accompaniment_of_the_choral_service_practical_suggestions_to_organi",
     "catalog_num": "",
-    "composer": "Frederick, Sir Bridge",
+    "composer": "Frederick Bridge",
     "title_de": "Organ accompaniment of the choral service; practical suggestions to organists as to the selection and treatment of church music",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -76412,7 +76372,7 @@
   {
     "id": "IA_Stoughton_Persian_suite_for_organ",
     "catalog_num": "",
-    "composer": "R. Spaulding Stoughton",
+    "composer": "Roy Spaulding Stoughton",
     "title_de": "Persian suite for organ",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -76624,7 +76584,7 @@
   {
     "id": "IA_Tombelle_PieIces_d_orgue",
     "catalog_num": "",
-    "composer": "F. de La Tombelle",
+    "composer": "Fernand de La Tombelle",
     "title_de": "PieÌ€ces d'orgue",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -77246,7 +77206,7 @@
   {
     "id": "IA_Kitson_Choral_postlude",
     "catalog_num": "",
-    "composer": "C.H. Kitson",
+    "composer": "C. H. Kitson",
     "title_de": "Choral postlude",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -77287,7 +77247,7 @@
   {
     "id": "IA_Kitson_Prelude_on_Irish",
     "catalog_num": "",
-    "composer": "C.H. Kitson",
+    "composer": "C. H. Kitson",
     "title_de": "Prelude on \"Irish\"",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -77328,7 +77288,7 @@
   {
     "id": "IA_Kitson_Three_voluntaries",
     "catalog_num": "",
-    "composer": "C.H. Kitson",
+    "composer": "C. H. Kitson",
     "title_de": "Three voluntaries",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -77773,7 +77733,7 @@
   {
     "id": "IA_Fahrmann_Sinfonisches_Konzert_fuIr_Orgel_und_Orchester_B_moll_Op_52_Orgelstimme",
     "catalog_num": "Op. 52",
-    "composer": "Hans Fährmann",
+    "composer": "Hans Fährmann",
     "title_de": "Sinfonisches Konzert, fuÌˆr Orgel und Orchester, B moll. Op. 52. Orgelstimme",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -77814,7 +77774,7 @@
   {
     "id": "IA_Fahrmann_Sinfonisches_Konzert_fur_Orgel_und_Orchester_B_moll_Op_52_Orgelstimme",
     "catalog_num": "Op. 52",
-    "composer": "Hans Fährmann",
+    "composer": "Hans Fährmann",
     "title_de": "Sinfonisches Konzert, für Orgel und Orchester, B moll. Op. 52. Orgelstimme",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -78272,7 +78232,7 @@
   {
     "id": "IA_Shelley_Spring_song_and_Scherzo_Two_pieces_for_the_organ",
     "catalog_num": "",
-    "composer": "H. R. Shelley",
+    "composer": "Harry Rowe Shelley",
     "title_de": "Spring song and Scherzo: Two pieces for the organ",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -78290,7 +78250,7 @@
     "staves": null,
     "source_repository": "Internet Archive",
     "source_url": "https://archive.org/details/springsongscherz00shel",
-    "composer_dates": "",
+    "composer_dates": "1858–1947",
     "tradition": "American",
     "era": "",
     "catalog_number": "",
@@ -78354,7 +78314,7 @@
   {
     "id": "IA_Williams_The_story_of_organ_music_2",
     "catalog_num": "",
-    "composer": "C[harles] F[rancis] Abdy Williams",
+    "composer": "C. F. Abdy Williams",
     "title_de": "The story of organ music",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -78680,47 +78640,6 @@
     ]
   },
   {
-    "id": "IA_Boyd_Thirty_two_short_pieces_for_the_Hammond_or_pipe_organ_suitable_for_offertor",
-    "catalog_num": "",
-    "composer": "Charles N. Boyd",
-    "title_de": "Thirty-two short pieces for the Hammond or pipe organ, suitable for offertory or general use",
-    "title_en": "",
-    "season": "General / Ordinary Time",
-    "service_use": [
-      "Offertory"
-    ],
-    "difficulty": null,
-    "voicing": "",
-    "source_rel_path": "",
-    "files": {
-      "tablet_pdf": "",
-      "print_pdf": ""
-    },
-    "title": "Thirty-two short pieces for the Hammond or pipe organ, suitable for offertory or general use",
-    "staves": null,
-    "source_repository": "Internet Archive",
-    "source_url": "https://archive.org/details/thirtytwoshortpi00boyd",
-    "composer_dates": "1875–1937",
-    "tradition": "American",
-    "era": "",
-    "catalog_number": "",
-    "publisher": "N. Y. : Schirmer, 1921",
-    "publication_year": "1921",
-    "license": "Public domain (published 1930 or earlier; linked, not hosted)",
-    "arrangement": false,
-    "ingest_method": "link-only",
-    "external_url": "https://archive.org/details/thirtytwoshortpi00boyd",
-    "external_files": [
-      {
-        "file_name": "thirtytwoshortpi00boyd",
-        "description": "Internet Archive scan",
-        "publisher": "N. Y. : Schirmer",
-        "year": "1921",
-        "url": "https://archive.org/details/thirtytwoshortpi00boyd"
-      }
-    ]
-  },
-  {
     "id": "IA_Williams_Three_preludes_for_organ",
     "catalog_num": "",
     "composer": "Ralph Vaughan Williams",
@@ -78846,7 +78765,7 @@
   {
     "id": "IA_Goodwin_Twelve_voluntaries_for_the_organ_or_harpsichord",
     "catalog_num": "",
-    "composer": "William, - Goodwin",
+    "composer": "William Goodwin",
     "title_de": "Twelve voluntaries for the organ or harpsichord",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -79010,7 +78929,7 @@
   {
     "id": "IA_Merkel_Album_for_organ_ten_pieces",
     "catalog_num": "",
-    "composer": "Gustav Merkel",
+    "composer": "Gustav Adolf Merkel",
     "title_de": "Album for organ: ten pieces",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -79049,50 +78968,9 @@
     ]
   },
   {
-    "id": "IA_DeSylva_Varsity_Drag_44_Yamaha_Electone_Organ_Course",
-    "catalog_num": "",
-    "composer": "Lew Brown, and Ray Henderson B.G. DeSylva",
-    "title_de": "Varsity_Drag_44_Yamaha_Electone_Organ_Course_",
-    "title_en": "",
-    "season": "General / Ordinary Time",
-    "service_use": [
-      "Voluntary"
-    ],
-    "difficulty": null,
-    "voicing": "",
-    "source_rel_path": "",
-    "files": {
-      "tablet_pdf": "",
-      "print_pdf": ""
-    },
-    "title": "Varsity_Drag_44_Yamaha_Electone_Organ_Course_",
-    "staves": null,
-    "source_repository": "Internet Archive",
-    "source_url": "https://archive.org/details/Varsity_Drag_44_Yamaha_Electone_Organ_Course_",
-    "composer_dates": "",
-    "tradition": "",
-    "era": "",
-    "catalog_number": "",
-    "publisher": "Gerard Arthus, 1927",
-    "publication_year": "1927",
-    "license": "Public domain (published 1930 or earlier; linked, not hosted)",
-    "arrangement": false,
-    "ingest_method": "link-only",
-    "external_url": "https://archive.org/details/Varsity_Drag_44_Yamaha_Electone_Organ_Course_",
-    "external_files": [
-      {
-        "file_name": "Varsity_Drag_44_Yamaha_Electone_Organ_Course_",
-        "description": "Internet Archive scan",
-        "publisher": "Gerard Arthus",
-        "year": "1927",
-        "url": "https://archive.org/details/Varsity_Drag_44_Yamaha_Electone_Organ_Course_"
-      }
-    ]
-  },
-  {
     "id": "IA_Rinck_Vierzig_kleine_leichte_und_vermischte_Orgelpraludien_mit_und_ohne_Pedal_zu",
     "catalog_num": "",
-    "composer": "Christian H. Rinck",
+    "composer": "Christian Heinrich Rinck",
     "title_de": "Vierzig kleine, leichte und vermischte Orgelpräludien mit und ohne Pedal zu spielen ; 37tes Werk, 9te Sammlung der Orgelstücke",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -84252,7 +84130,7 @@
   {
     "id": "IMSLP_Rheinberger_Trio_in_G_minor",
     "catalog_num": "",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Trio in G minor",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -84270,7 +84148,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/Trio_in_G_minor_(Rheinberger,_Josef_Gabriel)",
-    "composer_dates": "",
+    "composer_dates": "1839–1901",
     "tradition": "German",
     "era": "",
     "catalog_number": "",
@@ -85410,7 +85288,7 @@
   {
     "id": "IMSLP_Rheinberger_12_Monologues_Op_162",
     "catalog_num": "Op.162",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "12 Monologues",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -85428,7 +85306,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/12_Monologues,_Op.162_(Rheinberger,_Josef_Gabriel)",
-    "composer_dates": "",
+    "composer_dates": "1839–1901",
     "tradition": "English",
     "era": "",
     "catalog_number": "Op.162",
@@ -87971,7 +87849,7 @@
   {
     "id": "IMSLP_Batiste_50_Pieces_d_Orgue_Opp_42_43",
     "catalog_num": "",
-    "composer": "Edouard Batiste",
+    "composer": "Édouard Batiste",
     "title_de": "50 Pièces d'Orgue, Opp.42, 43",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -87989,7 +87867,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/50_Pièces_d'Orgue,_Opp.42,_43_(Batiste,_Edouard)",
-    "composer_dates": "",
+    "composer_dates": "1820-1876",
     "tradition": "American",
     "era": "",
     "catalog_number": "",
@@ -88784,7 +88662,7 @@
   {
     "id": "IMSLP_Batiste_2_Pieces_Op_19",
     "catalog_num": "Op.19",
-    "composer": "Edouard Batiste",
+    "composer": "Édouard Batiste",
     "title_de": "2 Pieces",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -88802,7 +88680,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/2_Pieces,_Op.19_(Batiste,_Edouard)",
-    "composer_dates": "",
+    "composer_dates": "1820-1876",
     "tradition": "American",
     "era": "",
     "catalog_number": "Op.19",
@@ -90649,7 +90527,7 @@
   {
     "id": "IMSLP_Rheinberger_Organ_Sonata_No_11_Op_148",
     "catalog_num": "Op.148",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Organ Sonata No.11",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -90667,7 +90545,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/Organ_Sonata_No.11,_Op.148_(Rheinberger,_Josef_Gabriel)",
-    "composer_dates": "",
+    "composer_dates": "1839–1901",
     "tradition": "German",
     "era": "",
     "catalog_number": "Op.148",
@@ -90689,7 +90567,7 @@
   {
     "id": "IMSLP_Rheinberger_Organ_Sonata_No_12_Op_154",
     "catalog_num": "Op.154",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Organ Sonata No.12",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -90707,7 +90585,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/Organ_Sonata_No.12,_Op.154_(Rheinberger,_Josef_Gabriel)",
-    "composer_dates": "",
+    "composer_dates": "1839–1901",
     "tradition": "German",
     "era": "",
     "catalog_number": "Op.154",
@@ -90736,7 +90614,7 @@
   {
     "id": "IMSLP_Rheinberger_Organ_Sonata_No_15_Op_168",
     "catalog_num": "Op.168",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Organ Sonata No.15",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -90754,7 +90632,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/Organ_Sonata_No.15,_Op.168_(Rheinberger,_Josef_Gabriel)",
-    "composer_dates": "",
+    "composer_dates": "1839–1901",
     "tradition": "German",
     "era": "",
     "catalog_number": "Op.168",
@@ -90776,7 +90654,7 @@
   {
     "id": "IMSLP_Rheinberger_Organ_Sonata_No_16_Op_175",
     "catalog_num": "Op.175",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Organ Sonata No.16",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -90794,7 +90672,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/Organ_Sonata_No.16,_Op.175_(Rheinberger,_Josef_Gabriel)",
-    "composer_dates": "",
+    "composer_dates": "1839–1901",
     "tradition": "German",
     "era": "",
     "catalog_number": "Op.175",
@@ -90816,7 +90694,7 @@
   {
     "id": "IMSLP_Rheinberger_Organ_Sonata_No_17_Op_181",
     "catalog_num": "Op.181",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Organ Sonata No.17",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -90834,7 +90712,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/Organ_Sonata_No.17,_Op.181_(Rheinberger,_Josef_Gabriel)",
-    "composer_dates": "",
+    "composer_dates": "1839–1901",
     "tradition": "German",
     "era": "",
     "catalog_number": "Op.181",
@@ -90856,7 +90734,7 @@
   {
     "id": "IMSLP_Rheinberger_Organ_Sonata_No_18_Op_188",
     "catalog_num": "Op.188",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Organ Sonata No.18",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -90874,7 +90752,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/Organ_Sonata_No.18,_Op.188_(Rheinberger,_Josef_Gabriel)",
-    "composer_dates": "",
+    "composer_dates": "1839–1901",
     "tradition": "German",
     "era": "",
     "catalog_number": "Op.188",
@@ -91244,7 +91122,7 @@
   {
     "id": "IMSLP_Rheinberger_Organ_Sonata_No_2_Op_65",
     "catalog_num": "Op.65",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Organ Sonata No.2",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -91262,7 +91140,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/Organ_Sonata_No.2,_Op.65_(Rheinberger,_Josef_Gabriel)",
-    "composer_dates": "",
+    "composer_dates": "1839–1901",
     "tradition": "German",
     "era": "",
     "catalog_number": "Op.65",
@@ -91458,7 +91336,7 @@
   {
     "id": "IMSLP_Rheinberger_Organ_Sonata_No_3_Op_88",
     "catalog_num": "Op.88",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Organ Sonata No.3",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -91476,7 +91354,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/Organ_Sonata_No.3,_Op.88_(Rheinberger,_Josef_Gabriel)",
-    "composer_dates": "",
+    "composer_dates": "1839–1901",
     "tradition": "German",
     "era": "",
     "catalog_number": "Op.88",
@@ -94012,7 +93890,7 @@
   {
     "id": "IMSLP_Rheinberger_10_Organ_Trios_Op_49",
     "catalog_num": "Op.49",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "10 Organ Trios",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -94030,7 +93908,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/10_Organ_Trios,_Op.49_(Rheinberger,_Josef_Gabriel)",
-    "composer_dates": "",
+    "composer_dates": "1839–1901",
     "tradition": "American",
     "era": "",
     "catalog_number": "Op.49",
@@ -94092,7 +93970,7 @@
   {
     "id": "IMSLP_Rheinberger_12_Characteristic_Pieces_Op_156",
     "catalog_num": "Op.156",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "12 Characteristic Pieces",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -94110,7 +93988,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/12_Characteristic_Pieces,_Op.156_(Rheinberger,_Josef_Gabriel)",
-    "composer_dates": "",
+    "composer_dates": "1839–1901",
     "tradition": "English",
     "era": "",
     "catalog_number": "Op.156",
@@ -100196,7 +100074,7 @@
   {
     "id": "IMSLP_Rheinberger_Organ_Sonata_No_4_Op_98",
     "catalog_num": "Op.98",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Organ Sonata No.4",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -100214,7 +100092,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/Organ_Sonata_No.4,_Op.98_(Rheinberger,_Josef_Gabriel)",
-    "composer_dates": "",
+    "composer_dates": "1839–1901",
     "tradition": "German",
     "era": "",
     "catalog_number": "Op.98",
@@ -101755,7 +101633,7 @@
   {
     "id": "IMSLP_Rheinberger_Prelude_in_E_minor",
     "catalog_num": "",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Prelude in E minor",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -101773,7 +101651,7 @@
     "staves": null,
     "source_repository": "IMSLP",
     "source_url": "https://imslp.org/wiki/Prelude_in_E_minor_(Rheinberger,_Josef_Gabriel)",
-    "composer_dates": "",
+    "composer_dates": "1839–1901",
     "tradition": "German",
     "era": "",
     "catalog_number": "",
@@ -110422,7 +110300,7 @@
   {
     "id": "EU_Merkel_Concertsatz_in_Es_moll_fur_die_Orgel_op_141",
     "catalog_num": "Op. 141",
-    "composer": "Gustav Merkel",
+    "composer": "Gustav Adolf Merkel",
     "title_de": "Concertsatz (in Es moll) für die Orgel: op. 141",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -110441,7 +110319,7 @@
     "source_repository": "Bavarian State Library",
     "via": "Europeana",
     "source_url": "https://www.europeana.eu/item/1488/item_L7XGGQ6TQ5XGMZNHGLUFSVEC5W3RNLGI",
-    "composer_dates": "",
+    "composer_dates": "1827–1885",
     "tradition": "German",
     "era": "",
     "catalog_number": "Op. 141",
@@ -111502,7 +111380,7 @@
   {
     "id": "EU_Kohler_Ernst_Kohler_s_Orgel_Compositionen_1",
     "catalog_num": "",
-    "composer": "Ernst Köhler",
+    "composer": "Ernst Köhler",
     "title_de": "Ernst Köhler's Orgel-Compositionen, 1",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -111912,7 +111790,7 @@
   {
     "id": "EU_Cabanilles_Libro_de_obras_de_organo",
     "catalog_num": "",
-    "composer": "Joan Baptista Cabanilles",
+    "composer": "Juan Cabanilles",
     "title_de": "Libro de obras de organo",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -113067,7 +112945,7 @@
   {
     "id": "EU_Zubiaurre_Marcha_ofertorio_o_Entrada_de_procesion_para_organo_o_harmonium",
     "catalog_num": "",
-    "composer": "Valentín de Zubiaurre",
+    "composer": "Valentín María de Zubiaurre",
     "title_de": "Marcha ofertorio o Entrada de procesión para órgano o harmonium",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -113108,7 +112986,7 @@
   {
     "id": "EU_Zubiaurre_Andante_o_Sonatina_para_organo_o_armonium",
     "catalog_num": "",
-    "composer": "Valentin María de Zubiaurre",
+    "composer": "Valentín María de Zubiaurre",
     "title_de": "Andante ó Sonatina para órgano ó armonium",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -114550,7 +114428,7 @@
   {
     "id": "EU_Hesse_Orgel_Vorspiele_zum_Gebrauch_beim_offentlichen_Gottesdienste_33tes_Werk_no",
     "catalog_num": "",
-    "composer": "Adolph Friedrich Hesse",
+    "composer": "Adolf Friedrich Hesse",
     "title_de": "Orgel-Vorspiele zum Gebrauch beim öffentlichen Gottesdienste, 33tes Werk, no. 19 der Orgelsachen",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -115951,7 +115829,7 @@
   {
     "id": "HT_Rheinberger_Sonate_no_11_in_D_moll_fur_Orgel_Agitato_Intermezzo_Fuge_11th_sonata",
     "catalog_num": "Op. 148",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Sonate no. 11 in D-moll für Orgel (Agitato, Intermezzo, Fuge) (11th sonata for organ, D minor) Op. 148",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -115991,7 +115869,7 @@
   {
     "id": "HT_Rheinberger_Sonate_no_XII_in_Des_fur_Orgel_Op_154",
     "catalog_num": "Op. 154",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Sonate, no. XII, in Des. für Orgel. Op. 154",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -118411,7 +118289,7 @@
   {
     "id": "HT_Batiste_Grands_offertoires_de_Ste_Cecile_for_organ_op_7_8_9_10",
     "catalog_num": "Op. 7",
-    "composer": "Edouard Batiste",
+    "composer": "Édouard Batiste",
     "title_de": "Grands offertoires de Ste.-Cècile: for organ: op. 7, 8, 9, 10",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -119923,7 +119801,7 @@
   {
     "id": "HT_Rheinberger_Pastoral_sonata_Pastorale_intermezzo_fugue_in_G_for_the_organ",
     "catalog_num": "",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Pastoral sonata: (Pastorale, intermezzo, fugue): in G: for the organ",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -119963,7 +119841,7 @@
   {
     "id": "HT_Rheinberger_Sonata_in_A_min_op_98_tempo_moderato_intermezzo_fuga_cromatica_for_o",
     "catalog_num": "Op. 98",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Sonata in A min.: op. 98 (tempo moderato, intermezzo, fuga cromatica) for organ",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -120210,7 +120088,7 @@
   {
     "id": "HT_Moline_Suite_for_organ_Impressions_of_the_Philippine_islands",
     "catalog_num": "",
-    "composer": "Lily Wadhams, composer Moline",
+    "composer": "Lily Wadhams Moline",
     "title_de": "Suite for organ: Impressions of the Philippine islands",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -121118,7 +120996,7 @@
   {
     "id": "HT_Rheinberger_Sonate_fur_Orgel_No_19_in_G_moll_Op_193",
     "catalog_num": "Op. 193",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Sonate für Orgel (No. 19 in G moll) Op. 193",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -121158,7 +121036,7 @@
   {
     "id": "HT_Rheinberger_Sonate_No_16_in_Gis_moll_fur_Orgel",
     "catalog_num": "",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Sonate No. 16 in Gis-moll für Orgel",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -121198,7 +121076,7 @@
   {
     "id": "HT_Rheinberger_Sonate_No_15_in_D_dur_fur_Orgel_Op_168",
     "catalog_num": "Op. 168",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Sonate No. 15 in D dur für Orgel, Op. 168",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -121238,7 +121116,7 @@
   {
     "id": "HT_Rheinberger_Sonate_No_13_in_Es_dur_fur_Orgel",
     "catalog_num": "",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Sonate No. 13 in Es-dur für Orgel",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -121278,7 +121156,7 @@
   {
     "id": "HT_Rheinberger_Sonate_No_9_in_B_moll_fur_Orgel_Op_142",
     "catalog_num": "Op. 142",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Sonate No. 9 in B-moll für Orgel. Op. 142",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -122386,7 +122264,7 @@
   {
     "id": "HT_Rheinberger_Sonata_in_D_flat_Phantasie_Pastorale_Introduction_and_fugue_for_orga",
     "catalog_num": "",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Sonata in D flat (Phantasie, Pastorale, Introduction and fugue) for organ. Revised and ed. ... by Edwin H. LeMarc",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -124723,7 +124601,7 @@
   {
     "id": "HT_Rheinberger_Drei_Stucke_fur_Orgel_No_1_Andantino_No_2_Praludium_No_3_Trio_uber_d",
     "catalog_num": "",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Drei Stücke für Orgel: No.1. Andantino. No.2. Präludium. No.3. Trio über den Choral \"Wenn ich einmal soll scheiden.\"",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -124930,7 +124808,7 @@
   {
     "id": "HT_Batiste_Batiste_s_voluntaries_fifty_pieces_for_the_organ_not_difficult_and_caref",
     "catalog_num": "",
-    "composer": "Antoine Edouard Batiste",
+    "composer": "Édouard Batiste",
     "title_de": "Batiste's voluntaries: fifty pieces for the organ, not difficult and carefully fingered: consisting of offertoires, elevations, communions …",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -128781,7 +128659,7 @@
   {
     "id": "HT_Rheinberger_Fantasie_Sonate_fur_Orgel_Op_65",
     "catalog_num": "Op. 65",
-    "composer": "Josef Gabriel Rheinberger",
+    "composer": "Josef Rheinberger",
     "title_de": "Fantasie-Sonate: für Orgel, Op. 65",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -128861,7 +128739,7 @@
   {
     "id": "HT_Bassani_Sonata_per_organo",
     "catalog_num": "",
-    "composer": "Giovanni Battista, approximately Bassani",
+    "composer": "Giovanni Battista Bassani",
     "title_de": "Sonata per organo",
     "title_en": "",
     "season": "General / Ordinary Time",
@@ -129515,7 +129393,7 @@
   {
     "id": "HT_Rousseau_Fantasie_pour_orgue_ou_piano_pedalier",
     "catalog_num": "",
-    "composer": "Samuel Rousseau",
+    "composer": "Samuel Alexandre Rousseau",
     "title_de": "Fantasie pour orgue ou piano-pedalier",
     "title_en": "",
     "season": "General / Ordinary Time",
