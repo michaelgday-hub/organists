@@ -763,8 +763,10 @@
     const STORAGE_KEY = "organists_library_access_v1";
     // Accounts (Supabase). Off while empty. The URL and the "anon public" key from the Supabase
     // dashboard (Project Settings -> API) are meant to be public; never put the service_role key here.
-    const SUPABASE_URL = "";
-    const SUPABASE_ANON_KEY = "";
+    const ARRIVAL_HASH = location.hash;
+    const ARRIVAL_URL = location.search + location.hash;
+    const SUPABASE_URL = "https://uraelwsmzxzwjcqsgzhc.supabase.co";
+    const SUPABASE_ANON_KEY = "sb_publishable_aJNtNKwWlJyRAIpTzhiQIg_WlyIm02P";
     // Cloudflare Turnstile site key (public) for the sign-up form; optional.
     const TURNSTILE_SITE_KEY = "";
 
@@ -1330,15 +1332,33 @@
         accountSession = session;
         updateAccountButton();
         if (event === "PASSWORD_RECOVERY") { openAccountModal("newpw"); }
-        else if (event === "SIGNED_IN" && /type=signup|#account/.test(location.href)) {
-          history.replaceState(null, "", location.pathname);
-          openAccountModal("account");
-        }
+        else if (event === "SIGNED_IN" && cameFromEmailLink()) { showConfirmedAccount(); }
       });
       const res = await client.auth.getSession();
       accountSession = res.data ? res.data.session : null;
       updateAccountButton();
-      if (location.hash === "#signin") openAccountModal("signin");
+      if (accountSession && cameFromResetLink()) { history.replaceState(null, "", location.pathname); openAccountModal("newpw"); }
+      else if (accountSession && cameFromEmailLink()) showConfirmedAccount();
+      else if (ARRIVAL_HASH === "#signin") openAccountModal("signin");
+    }
+
+    // supabase-js removes the sign-in details from the address as soon as it reads them,
+    // so the address the page arrived with is kept in ARRIVAL_URL.
+    // The email links return to ?account=confirmed or ?account=reset: a "#" in the return address
+    // would collide with the "#access_token=..." that Supabase adds.
+    function cameFromEmailLink() {
+      return /type=signup|type=email|account=confirmed/.test(ARRIVAL_URL);
+    }
+
+    function cameFromResetLink() {
+      return /type=recovery|account=reset/.test(ARRIVAL_URL);
+    }
+
+    function showConfirmedAccount() {
+      if (showConfirmedAccount.done) return;
+      showConfirmedAccount.done = true;
+      history.replaceState(null, "", location.pathname);
+      openAccountModal("account");
     }
 
     function updateAccountButton() {
@@ -1423,7 +1443,7 @@
           b.style.cssText = "background:none;border:none;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;padding:0;margin-left:0.3rem;";
           b.onclick = async function() {
             const r = await accountClient.auth.resend({ type: "signup", email: email,
-              options: { emailRedirectTo: location.origin + location.pathname + "#account" } });
+              options: { emailRedirectTo: location.origin + location.pathname + "?account=confirmed" } });
             accountError(r.error ? friendlyAuthError(r.error) : "Sent. Please check your inbox.");
           };
           el.appendChild(b);
@@ -1445,7 +1465,7 @@
       if (TURNSTILE_SITE_KEY && !turnstileToken) { accountError("Please complete the human check."); return false; }
       busy(form, true);
       const res = await accountClient.auth.signUp({ email: email, password: pw, options: {
-        emailRedirectTo: location.origin + location.pathname + "#account",
+        emailRedirectTo: location.origin + location.pathname + "?account=confirmed",
         captchaToken: turnstileToken || undefined } });
       busy(form, false);
       if (window.turnstile && turnstileWidget !== null) { window.turnstile.reset(turnstileWidget); turnstileToken = null; }
@@ -1462,7 +1482,7 @@
       const form = ev.target;
       busy(form, true);
       const res = await accountClient.auth.resetPasswordForEmail(document.getElementById("forgotEmail").value.trim(),
-        { redirectTo: location.origin + location.pathname + "#reset" });
+        { redirectTo: location.origin + location.pathname + "?account=reset" });
       busy(form, false);
       if (res.error) { accountError(friendlyAuthError(res.error)); return false; }
       form.reset();
