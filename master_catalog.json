@@ -54,7 +54,7 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=579",
     "tag_basis": "chorale 'lobt gott ihr christen'; chorale prelude on 'lobt gott ihr christen'",
     "popularity": 37,
-    "popularity_basis": "Wikipedia: Lobt Gott, ihr Christen alle gleich",
+    "popularity_basis": "Wikipedia: Lobt Gott, ihr Christen alle gleich; Wikidata Q15832617: articles in 3 languages",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -117,8 +117,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q10718714: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -150,7 +150,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 43,
-    "popularity_basis": "Wikipedia: Ich hab in Gottes Herz und Sinn; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Ich hab in Gottes Herz und Sinn; Wikidata Q48835242: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -182,7 +182,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'allein gott in der hoh sei ehr'",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Allein Gott in der Höh sei Ehr; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Allein Gott in der Höh sei Ehr; Wikidata Q10405586: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -213,8 +213,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 32,
+    "popularity_basis": "Wikidata Q104641609: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -278,7 +278,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'wir christenleut'",
     "popularity": 41,
-    "popularity_basis": "Wikipedia: Wir Christenleut; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wir Christenleut; Wikidata Q3569426: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -341,7 +341,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 44,
-    "popularity_basis": "Wikipedia: Der Herr ist mein getreuer Hirt; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Der Herr ist mein getreuer Hirt; Wikidata Q125535250: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -373,7 +373,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 46,
-    "popularity_basis": "Wikipedia: Herr Jesu Christ, du höchstes Gut; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Herr Jesu Christ, du höchstes Gut; Wikidata Q55613669: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -437,7 +437,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 48,
-    "popularity_basis": "Wikipedia: Straf mich nicht in deinem Zorn; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Straf mich nicht in deinem Zorn; Wikidata Q26809179: articles in 1 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "Bach_BWV116_6_bwv116_6_mxl",
@@ -625,7 +625,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'christum wir sollen loben schon'",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Christum wir sollen loben schon, BWV 121; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Christum wir sollen loben schon, BWV 121; Wikidata Q1087167: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -815,7 +815,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 46,
-    "popularity_basis": "Wikipedia: Herr Jesu Christ, wahr Mensch und Gott; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Herr Jesu Christ, wahr Mensch und Gott; Wikidata Q104614592: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1004,7 +1004,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Nun ruhen alle Wälder; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun ruhen alle Wälder; Wikidata Q11618143: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1036,7 +1036,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'wachet auf ruft uns die stimme'",
     "popularity": 68,
-    "popularity_basis": "Wikipedia: Wachet auf, ruft uns die Stimme, BWV 140; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wachet auf, ruft uns die Stimme, BWV 140; Wikidata Q1968368: articles in 8 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1068,7 +1068,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Was Gott tut, das ist wohlgetan; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Was Gott tut, das ist wohlgetan; Wikidata Q5453989: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1100,7 +1100,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 49,
-    "popularity_basis": "Wikipedia: Was mein Gott will, das g'scheh allzeit; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Was mein Gott will, das g'scheh allzeit; Wikidata Q64759763: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1259,7 +1259,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 47,
-    "popularity_basis": "Wikipedia: Wär Gott nicht mit uns diese Zeit; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wär Gott nicht mit uns diese Zeit; Wikidata Q28561926: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1290,8 +1290,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'lobt gott ihr christen'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q15832617: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1323,7 +1323,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'ach gott vom himmel sieh darein'",
     "popularity": 54,
-    "popularity_basis": "Wikipedia: Ach Gott, vom Himmel sieh darein; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Ach Gott, vom Himmel sieh darein; Wikidata Q1786147: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1356,7 +1356,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'herzlich tut mich verlangen'",
     "popularity": 57,
-    "popularity_basis": "Wikipedia: Herzlich tut mich verlangen; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Herzlich tut mich verlangen; Wikidata Q26874384: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1388,7 +1388,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Ach Gott, wie manches Herzeleid, BWV 3; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Ach Gott, wie manches Herzeleid, BWV 3; Wikidata Q8184398: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1420,7 +1420,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Werde munter, mein Gemüte; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Werde munter, mein Gemüte; Wikidata Q30593009: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1484,7 +1484,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'es ist das heil uns kommen her'",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Es ist das Heil uns kommen her, BWV 9; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Es ist das Heil uns kommen her, BWV 9; Wikidata Q17050127: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1610,7 +1610,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'jesu leiden pein und tod'",
     "popularity": 45,
-    "popularity_basis": "Wikipedia: Jesu Leiden, Pein und Tod; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Jesu Leiden, Pein und Tod; Wikidata Q96384411: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1642,7 +1642,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'befiehl du deine wege'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Befiehl du deine Wege; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Befiehl du deine Wege; Wikidata Q814199: articles in 5 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1768,7 +1768,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 44,
-    "popularity_basis": "Wikipedia: Wer weiß, wie nahe mir mein Ende; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wer weiß, wie nahe mir mein Ende; Wikidata Q48723748: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1832,7 +1832,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'nun bitten wir den heiligen geist'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Nun bitten wir den Heiligen Geist; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun bitten wir den Heiligen Geist; Wikidata Q2005040: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1896,7 +1896,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'wie schon leuchtet der morgenstern'",
     "popularity": 63,
-    "popularity_basis": "Wikipedia: Wie schön leuchtet der Morgenstern; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wie schön leuchtet der Morgenstern; Wikidata Q287208: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1928,7 +1928,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'herzlich lieb hab ich dich'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Herzlich lieb hab ich dich, o Herr; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Herzlich lieb hab ich dich, o Herr; Wikidata Q3134688: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -1960,7 +1960,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'christ unser herr zum jordan kam'",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Christ unser Herr zum Jordan kam; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Christ unser Herr zum Jordan kam; Wikidata Q1077933: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -2087,7 +2087,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 56,
-    "popularity_basis": "Wikipedia: Wer nur den lieben Gott läßt walten; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wer nur den lieben Gott läßt walten; Wikidata Q951416: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -2119,7 +2119,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'nun lob mein seel den herren'",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Nun lob, mein Seel, den Herren; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun lob, mein Seel, den Herren; Wikidata Q17012749: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -2152,7 +2152,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "earlier tag 'Pentecost'",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Schmücke dich, o liebe Seele, BWV 180; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Schmücke dich, o liebe Seele, BWV 180; Wikidata Q2246860: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -2405,7 +2405,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 47,
-    "popularity_basis": "Wikipedia: Nun laßt uns Gott dem Herren; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun laßt uns Gott dem Herren; Wikidata Q47312739: articles in 5 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -2469,7 +2469,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 56,
-    "popularity_basis": "Wikipedia: Wer nur den lieben Gott läßt walten; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wer nur den lieben Gott läßt walten; Wikidata Q951416: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -2501,7 +2501,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'nun bitten wir den heiligen geist'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Nun bitten wir den Heiligen Geist; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun bitten wir den Heiligen Geist; Wikidata Q2005040: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -2595,7 +2595,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: O Ewigkeit, du Donnerwort, BWV 20; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: O Ewigkeit, du Donnerwort, BWV 20; Wikidata Q11261336: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -2627,7 +2627,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: O Ewigkeit, du Donnerwort, BWV 20; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: O Ewigkeit, du Donnerwort, BWV 20; Wikidata Q11261336: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -2658,8 +2658,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'komm heiliger geist'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q10547244: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -2691,7 +2691,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'jesu meine freude'",
     "popularity": 61,
-    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; Wikidata Q17050641: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -2723,7 +2723,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'jesu meine freude'",
     "popularity": 61,
-    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; Wikidata Q17050641: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -2786,7 +2786,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'jesu meine freude'",
     "popularity": 61,
-    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; Wikidata Q17050641: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -2849,7 +2849,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Nun ruhen alle Wälder; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun ruhen alle Wälder; Wikidata Q11618143: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -2880,8 +2880,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'o haupt voll blut'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 52,
+    "popularity_basis": "Wikidata Q1534665: articles in 11 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -3007,7 +3007,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 49,
-    "popularity_basis": "Wikipedia: In dich hab ich gehoffet, Herr; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: In dich hab ich gehoffet, Herr; Wikidata Q10647807: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -3102,7 +3102,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Werde munter, mein Gemüte; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Werde munter, mein Gemüte; Wikidata Q30593009: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -3133,8 +3133,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'o haupt voll blut'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 52,
+    "popularity_basis": "Wikidata Q1534665: articles in 11 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -3197,8 +3197,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'o haupt voll blut'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 52,
+    "popularity_basis": "Wikidata Q1534665: articles in 11 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -3229,8 +3229,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'o haupt voll blut'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 52,
+    "popularity_basis": "Wikidata Q1534665: articles in 11 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -3262,7 +3262,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Nun ruhen alle Wälder; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun ruhen alle Wälder; Wikidata Q11618143: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -3294,7 +3294,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'jesu leiden pein und tod'",
     "popularity": 45,
-    "popularity_basis": "Wikipedia: Jesu Leiden, Pein und Tod; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Jesu Leiden, Pein und Tod; Wikidata Q96384411: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -3422,8 +3422,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'valet will ich dir geben'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 36,
+    "popularity_basis": "Wikidata Q2508980: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -3455,7 +3455,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'jesu leiden pein und tod'",
     "popularity": 45,
-    "popularity_basis": "Wikipedia: Jesu Leiden, Pein und Tod; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Jesu Leiden, Pein und Tod; Wikidata Q96384411: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -3551,7 +3551,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'herzlich lieb hab ich dich'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Herzlich lieb hab ich dich, o Herr; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Herzlich lieb hab ich dich, o Herr; Wikidata Q3134688: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -3923,8 +3923,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'o haupt voll blut'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 52,
+    "popularity_basis": "Wikidata Q1534665: articles in 11 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -4178,7 +4178,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 47,
-    "popularity_basis": "Wikipedia: Wär Gott nicht mit uns diese Zeit; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wär Gott nicht mit uns diese Zeit; Wikidata Q28561926: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -4210,7 +4210,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'wo gott der herr nicht bei uns halt'",
     "popularity": 46,
-    "popularity_basis": "Wikipedia: Wo Gott der Herr nicht bei uns hält, BWV 1128; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wo Gott der Herr nicht bei uns hält, BWV 1128; Wikidata Q4020613: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -4275,7 +4275,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 49,
-    "popularity_basis": "Wikipedia: Freu dich sehr, o meine Seele; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Freu dich sehr, o meine Seele; Wikidata Q141957666: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -4307,7 +4307,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'allein gott in der hoh sei ehr'",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Allein Gott in der Höh sei Ehr; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Allein Gott in der Höh sei Ehr; Wikidata Q10405586: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -4532,7 +4532,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'ein lammlein geht'",
     "popularity": 46,
-    "popularity_basis": "Wikipedia: Ein Lämmlein geht und trägt die Schuld (Stölzel); composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Ein Lämmlein geht und trägt die Schuld (Stölzel); Wikidata Q10469986: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -4664,7 +4664,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'befiehl du deine wege'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Befiehl du deine Wege; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Befiehl du deine Wege; Wikidata Q814199: articles in 5 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_271",
@@ -4803,8 +4803,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'o haupt voll blut'; source tag 'offertory'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 52,
+    "popularity_basis": "Wikidata Q1534665: articles in 11 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "Bach_BWV275_bwv275_mxl",
@@ -4994,7 +4994,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'christ unser herr zum jordan kam'",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Christ unser Herr zum Jordan kam; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Christ unser Herr zum Jordan kam; Wikidata Q1077933: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -5582,7 +5582,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 49,
-    "popularity_basis": "Wikipedia: Dies sind die heilgen zehn Gebot; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Dies sind die heilgen zehn Gebot; Wikidata Q30643444: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -5617,7 +5617,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "source tag 'festival'",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Dir, dir, Jehova, will ich singen; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Dir, dir, Jehova, will ich singen; Wikidata Q113576353: articles in 1 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "Bach_BWV2_6_bwv2_6_mxl",
@@ -5718,7 +5718,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Du, o schönes Weltgebäude; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Du, o schönes Weltgebäude; Wikidata Q111982743: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -5755,8 +5755,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'ein feste burg'; source tag 'postlude'",
-    "popularity": 60,
-    "popularity_basis": "Wikipedia: Ein feste Burg ist unser Gott, BWV 80; composer article: Johann Sebastian Bach"
+    "popularity": 63,
+    "popularity_basis": "Wikipedia: Ein feste Burg ist unser Gott, BWV 80; Wikidata Q855575: articles in 25 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "Bach_BWV303_bwv303_mxl",
@@ -5786,8 +5786,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'ein feste burg'",
-    "popularity": 60,
-    "popularity_basis": "Wikipedia: Ein feste Burg ist unser Gott, BWV 80; composer article: Johann Sebastian Bach",
+    "popularity": 63,
+    "popularity_basis": "Wikipedia: Ein feste Burg ist unser Gott, BWV 80; Wikidata Q855575: articles in 25 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -5956,7 +5956,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'es ist das heil uns kommen her'; source tag 'postlude'",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Es ist das Heil uns kommen her, BWV 9; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Es ist das Heil uns kommen her, BWV 9; Wikidata Q17050127: articles in 4 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "Bach_BWV309_bwv309_mxl",
@@ -6020,7 +6020,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 49,
-    "popularity_basis": "Wikipedia: Freu dich sehr, o meine Seele; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Freu dich sehr, o meine Seele; Wikidata Q141957666: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -6085,7 +6085,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'es woll uns gott genadig sein'",
     "popularity": 48,
-    "popularity_basis": "Wikipedia: Es woll uns Gott genädig sein; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Es woll uns Gott genädig sein; Wikidata Q30592131: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -6117,7 +6117,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'es woll uns gott genadig sein'",
     "popularity": 48,
-    "popularity_basis": "Wikipedia: Es woll uns Gott genädig sein; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Es woll uns Gott genädig sein; Wikidata Q30592131: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -6313,7 +6313,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'gottes sohn ist kommen'",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Darzu ist erschienen der Sohn Gottes, BWV 40; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Darzu ist erschienen der Sohn Gottes, BWV 40; Wikidata Q1538924: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -6473,7 +6473,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 49,
-    "popularity_basis": "Wikipedia: Gott sei gelobet und gebenedeiet; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Gott sei gelobet und gebenedeiet; Wikidata Q17584337: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -6739,7 +6739,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 49,
-    "popularity_basis": "Wikipedia: Freu dich sehr, o meine Seele; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Freu dich sehr, o meine Seele; Wikidata Q141957666: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -6835,7 +6835,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 52,
-    "popularity_basis": "Wikipedia: Herr Jesu Christ, dich zu uns wend; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Herr Jesu Christ, dich zu uns wend; Wikidata Q20204971: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -6899,7 +6899,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 46,
-    "popularity_basis": "Wikipedia: Herr Jesu Christ, du höchstes Gut; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Herr Jesu Christ, du höchstes Gut; Wikidata Q55613669: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -6963,7 +6963,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 46,
-    "popularity_basis": "Wikipedia: Herr Jesu Christ, wahr Mensch und Gott; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Herr Jesu Christ, wahr Mensch und Gott; Wikidata Q104614592: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -7027,7 +7027,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 48,
-    "popularity_basis": "Wikipedia: Straf mich nicht in deinem Zorn; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Straf mich nicht in deinem Zorn; Wikidata Q26809179: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -7124,7 +7124,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'herzlich lieb hab ich dich'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Herzlich lieb hab ich dich, o Herr; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Herzlich lieb hab ich dich, o Herr; Wikidata Q3134688: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -7188,7 +7188,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'heut triumphieret gottes sohn'",
     "popularity": 47,
-    "popularity_basis": "Wikipedia: Heut triumphieret Gottes Sohn; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Heut triumphieret Gottes Sohn; Wikidata Q87719516: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -7707,7 +7707,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'jesu meine freude'; source tag 'communion'",
     "popularity": 58,
-    "popularity_basis": "Wikipedia: Jesu, meine Freude; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Jesu, meine Freude; Wikidata Q17050641: articles in 1 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "Bach_BWV359_bwv359_mxl",
@@ -7899,7 +7899,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'jesus christus unser heiland der den tod'",
     "popularity": 48,
-    "popularity_basis": "Wikipedia: Jesus Christus, unser Heiland, der den Tod überwand; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Jesus Christus, unser Heiland, der den Tod überwand; Wikidata Q18646470: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -7930,8 +7930,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'jesus meine zuversicht'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 32,
+    "popularity_basis": "Wikidata Q43250686: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -8033,8 +8033,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'in dulci jubilo'; source tag 'postlude'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 55,
+    "popularity_basis": "Wikidata Q1660736: articles in 16 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "Bach_BWV369_bwv369_mxl",
@@ -8161,7 +8161,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'komm gott schopfer'",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Komm, Gott Schöpfer, Heiliger Geist; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Komm, Gott Schöpfer, Heiliger Geist; Wikidata Q19892963: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -8256,8 +8256,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q10551758: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -8321,7 +8321,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'lobt gott ihr christen'",
     "popularity": 49,
-    "popularity_basis": "Wikipedia: Lobt Gott, ihr Christen alle gleich; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Lobt Gott, ihr Christen alle gleich; Wikidata Q15832617: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -8352,8 +8352,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'lobt gott ihr christen'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q15832617: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -8449,7 +8449,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 45,
-    "popularity_basis": "Wikipedia: Meinen Jesum laß ich nicht; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Meinen Jesum laß ich nicht; Wikidata Q33131319: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -8514,7 +8514,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 45,
-    "popularity_basis": "Wikipedia: Meinen Jesum laß ich nicht; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Meinen Jesum laß ich nicht; Wikidata Q33131319: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -8579,7 +8579,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'mit fried und freud ich fahr dahin'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Mit Fried und Freud ich fahr dahin; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Mit Fried und Freud ich fahr dahin; Wikidata Q3317042: articles in 5 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -8611,7 +8611,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 54,
-    "popularity_basis": "Wikipedia: Mitten wir im Leben sind; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Mitten wir im Leben sind; Wikidata Q27899289: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -8675,7 +8675,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'nun bitten wir den heiligen geist'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Nun bitten wir den Heiligen Geist; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun bitten wir den Heiligen Geist; Wikidata Q2005040: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -8712,7 +8712,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'nun danket alle gott'; source tag 'postlude'",
     "popularity": 56,
-    "popularity_basis": "Wikipedia: Nun danket alle Gott, BWV 192; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Nun danket alle Gott, BWV 192; Wikidata Q2005051: articles in 7 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "Bach_BWV387_bwv387_mxl",
@@ -8809,7 +8809,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'nun lob mein seel den herren'",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Nun lob, mein Seel, den Herren; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun lob, mein Seel, den Herren; Wikidata Q17012749: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -8842,7 +8842,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'aus tiefer not'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Aus tiefer Not schrei ich zu dir, BWV 38; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Aus tiefer Not schrei ich zu dir, BWV 38; Wikidata Q3615722: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -8874,7 +8874,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'nun lob mein seel den herren'",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Nun lob, mein Seel, den Herren; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun lob, mein Seel, den Herren; Wikidata Q17012749: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -8938,7 +8938,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Nun ruhen alle Wälder; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun ruhen alle Wälder; Wikidata Q11618143: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -8970,7 +8970,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'o welt sieh hier dein leben'",
     "popularity": 48,
-    "popularity_basis": "Wikipedia: O Welt, sieh hier dein Leben; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: O Welt, sieh hier dein Leben; Wikidata Q17012758: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -9002,7 +9002,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'o welt sieh hier dein leben'",
     "popularity": 48,
-    "popularity_basis": "Wikipedia: O Welt, sieh hier dein Leben; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: O Welt, sieh hier dein Leben; Wikidata Q17012758: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -9034,7 +9034,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'o welt sieh hier dein leben'",
     "popularity": 48,
-    "popularity_basis": "Wikipedia: O Welt, sieh hier dein Leben; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: O Welt, sieh hier dein Leben; Wikidata Q17012758: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -9100,7 +9100,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: O Ewigkeit, du Donnerwort, BWV 20; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: O Ewigkeit, du Donnerwort, BWV 20; Wikidata Q11261336: articles in 2 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "Bach_BWV398_bwv398_mxl",
@@ -9196,7 +9196,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 49,
-    "popularity_basis": "Wikipedia: Freu dich sehr, o meine Seele; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Freu dich sehr, o meine Seele; Wikidata Q141957666: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -9228,7 +9228,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Ach Gott, wie manches Herzeleid, BWV 3; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Ach Gott, wie manches Herzeleid, BWV 3; Wikidata Q8184398: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -9292,8 +9292,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'o lamm gottes unschuldig'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 47,
+    "popularity_basis": "Wikidata Q10510317: articles in 7 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -9325,7 +9325,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'o mensch bewein'",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: O Mensch, bewein dein Sünde groß; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: O Mensch, bewein dein Sünde groß; Wikidata Q11276318: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -9484,8 +9484,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 32,
+    "popularity_basis": "Wikidata Q104657247: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -9582,7 +9582,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'wir christenleut'",
     "popularity": 41,
-    "popularity_basis": "Wikipedia: Wir Christenleut; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wir Christenleut; Wikidata Q3569426: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -9680,7 +9680,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 54,
-    "popularity_basis": "Wikipedia: Sei gegrüßet, Jesu gütig, BWV 768; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Sei gegrüßet, Jesu gütig, BWV 768; Wikidata Q3954601: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -9712,7 +9712,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 43,
-    "popularity_basis": "Wikipedia: Singet dem Herrn ein neues Lied; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Singet dem Herrn ein neues Lied; Wikidata Q104842220: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -9776,7 +9776,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 46,
-    "popularity_basis": "Wikipedia: Sollt ich meinem Gott nicht singen?; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Sollt ich meinem Gott nicht singen?; Wikidata Q108732690: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -9840,8 +9840,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'valet will ich dir geben'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 36,
+    "popularity_basis": "Wikidata Q2508980: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -9872,8 +9872,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q10718714: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -10001,7 +10001,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 44,
-    "popularity_basis": "Wikipedia: Warum betrübst du dich, mein Herz; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Warum betrübst du dich, mein Herz; Wikidata Q28154420: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -10033,7 +10033,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 44,
-    "popularity_basis": "Wikipedia: Warum betrübst du dich, mein Herz; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Warum betrübst du dich, mein Herz; Wikidata Q28154420: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -10065,7 +10065,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 49,
-    "popularity_basis": "Wikipedia: Warum sollt ich mich denn grämen; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Warum sollt ich mich denn grämen; Wikidata Q25303396: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -10485,7 +10485,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 56,
-    "popularity_basis": "Wikipedia: Wer nur den lieben Gott läßt walten; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wer nur den lieben Gott läßt walten; Wikidata Q951416: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -10549,7 +10549,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'wie schon leuchtet der morgenstern'",
     "popularity": 63,
-    "popularity_basis": "Wikipedia: Wie schön leuchtet der Morgenstern; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wie schön leuchtet der Morgenstern; Wikidata Q287208: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -10581,7 +10581,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'wir glauben all an einen gott'",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Wir glauben all an einen Gott; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wir glauben all an einen Gott; Wikidata Q18655785: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -10645,7 +10645,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'ermuntre dich mein schwacher geist'",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Ermuntre dich, mein schwacher Geist; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Ermuntre dich, mein schwacher Geist; Wikidata Q110065832: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -10677,7 +10677,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Nun ruhen alle Wälder; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun ruhen alle Wälder; Wikidata Q11618143: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -10773,7 +10773,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 44,
-    "popularity_basis": "Wikipedia: Warum betrübst du dich, mein Herz; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Warum betrübst du dich, mein Herz; Wikidata Q28154420: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -10837,7 +10837,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 46,
-    "popularity_basis": "Wikipedia: Herr Jesu Christ, du höchstes Gut; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Herr Jesu Christ, du höchstes Gut; Wikidata Q55613669: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -10900,7 +10900,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Werde munter, mein Gemüte; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Werde munter, mein Gemüte; Wikidata Q30593009: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -10932,7 +10932,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Du, o schönes Weltgebäude; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Du, o schönes Weltgebäude; Wikidata Q111982743: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -10996,7 +10996,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Auf meinen lieben Gott; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Auf meinen lieben Gott; Wikidata Q31896752: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11060,7 +11060,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'nun komm der heiden heiland'",
     "popularity": 59,
-    "popularity_basis": "Wikipedia: Nun komm, der Heiden Heiland, BWV 61; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun komm, der Heiden Heiland, BWV 61; Wikidata Q690357: articles in 8 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11092,7 +11092,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'gelobet seist du jesu christ'",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Gelobet seist du, Jesu Christ, BWV 91; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Gelobet seist du, Jesu Christ, BWV 91; Wikidata Q1144499: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11156,7 +11156,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'jesu meine freude'",
     "popularity": 61,
-    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; Wikidata Q17050641: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11187,8 +11187,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'puer natus in bethlehem'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 52,
+    "popularity_basis": "Wikidata Q2117374: articles in 11 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "Bach_BWV65_7_bwv65_7_mxl",
@@ -11219,7 +11219,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 49,
-    "popularity_basis": "Wikipedia: Was mein Gott will, das g'scheh allzeit; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Was mein Gott will, das g'scheh allzeit; Wikidata Q64759763: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11345,7 +11345,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'es woll uns gott genadig sein'",
     "popularity": 48,
-    "popularity_basis": "Wikipedia: Es woll uns Gott genädig sein; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Es woll uns Gott genädig sein; Wikidata Q30592131: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11377,7 +11377,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'erhalt uns herr bei deinem wort'",
     "popularity": 54,
-    "popularity_basis": "Wikipedia: Erhalt uns, Herr, bei deinem Wort; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Erhalt uns, Herr, bei deinem Wort; Wikidata Q1314698: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11502,8 +11502,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 32,
+    "popularity_basis": "Wikidata Q104641609: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11535,7 +11535,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'ach gott vom himmel sieh darein'",
     "popularity": 54,
-    "popularity_basis": "Wikipedia: Ach Gott, vom Himmel sieh darein; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Ach Gott, vom Himmel sieh darein; Wikidata Q1786147: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11629,8 +11629,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'ein feste burg'",
-    "popularity": 60,
-    "popularity_basis": "Wikipedia: Ein feste Burg ist unser Gott, BWV 80; composer article: Johann Sebastian Bach",
+    "popularity": 63,
+    "popularity_basis": "Wikipedia: Ein feste Burg ist unser Gott, BWV 80; Wikidata Q855575: articles in 25 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11662,7 +11662,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'jesu meine freude'",
     "popularity": 61,
-    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; Wikidata Q17050641: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11695,7 +11695,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'mit fried und freud ich fahr dahin'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Mit Fried und Freud ich fahr dahin; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Mit Fried und Freud ich fahr dahin; Wikidata Q3317042: articles in 5 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11727,7 +11727,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 56,
-    "popularity_basis": "Wikipedia: Wer nur den lieben Gott läßt walten; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wer nur den lieben Gott läßt walten; Wikidata Q951416: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11791,7 +11791,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'es ist das heil uns kommen her'",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Es ist das Heil uns kommen her, BWV 9; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Es ist das Heil uns kommen her, BWV 9; Wikidata Q17050127: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11823,7 +11823,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'jesu meine freude'",
     "popularity": 61,
-    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; Wikidata Q17050641: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11855,7 +11855,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
     "popularity": 56,
-    "popularity_basis": "Wikipedia: Wer nur den lieben Gott läßt walten; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wer nur den lieben Gott läßt walten; Wikidata Q951416: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -11950,8 +11950,8 @@
     "source_repository": "Local Corpus",
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "no signal",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q10718714: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -12171,7 +12171,7 @@
     "source_url": "https://github.com/cuthbertLab/music21/tree/master/music21/corpus/bach",
     "tag_basis": "chorale 'es ist das heil uns kommen her'",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Es ist das Heil uns kommen her, BWV 9; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Es ist das Heil uns kommen her, BWV 9; Wikidata Q17050127: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -12524,8 +12524,8 @@
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1745",
     "tag_basis": "chorale 'erhalt uns herr bei deinem wort'; chorale prelude on 'erhalt uns herr bei deinem wort'",
-    "popularity": 18,
-    "popularity_basis": "composer article: Dieterich Buxtehude",
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q1314698: articles in 6 languages; composer article: Dieterich Buxtehude",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -12558,8 +12558,8 @@
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1683",
     "tag_basis": "chorale 'nun bitten wir den heiligen geist'; chorale prelude on 'nun bitten wir den heiligen geist'",
-    "popularity": 18,
-    "popularity_basis": "composer article: Dieterich Buxtehude",
+    "popularity": 36,
+    "popularity_basis": "Wikidata Q2005040: articles in 4 languages; composer article: Dieterich Buxtehude",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -13377,8 +13377,8 @@
     "source_repository": "Humdrum",
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'ein feste burg'",
-    "popularity": 60,
-    "popularity_basis": "Wikipedia: Ein feste Burg ist unser Gott, BWV 80; composer article: Johann Sebastian Bach",
+    "popularity": 63,
+    "popularity_basis": "Wikipedia: Ein feste Burg ist unser Gott, BWV 80; Wikidata Q855575: articles in 25 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -13410,7 +13410,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'es ist das heil uns kommen her'",
     "popularity": 48,
-    "popularity_basis": "Wikipedia: Es spricht der Unweisen Mund wohl; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Es spricht der Unweisen Mund wohl; Wikidata Q42378030: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -13473,7 +13473,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'nun danket alle gott'",
     "popularity": 56,
-    "popularity_basis": "Wikipedia: Nun danket alle Gott, BWV 192; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun danket alle Gott, BWV 192; Wikidata Q2005051: articles in 7 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -13600,7 +13600,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'gelobet seist du jesu christ'",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Gelobet seist du, Jesu Christ, BWV 91; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Gelobet seist du, Jesu Christ, BWV 91; Wikidata Q1144499: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -13632,7 +13632,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'wir christenleut'",
     "popularity": 41,
-    "popularity_basis": "Wikipedia: Wir Christenleut; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wir Christenleut; Wikidata Q3569426: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -13726,7 +13726,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'nun lob mein seel den herren'",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Nun lob, mein Seel, den Herren; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun lob, mein Seel, den Herren; Wikidata Q17012749: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -13789,8 +13789,8 @@
     "source_repository": "Humdrum",
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'in dulci jubilo'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 55,
+    "popularity_basis": "Wikidata Q1660736: articles in 16 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "Bach_chor161",
@@ -13885,7 +13885,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'nun komm der heiden heiland'",
     "popularity": 57,
-    "popularity_basis": "Wikipedia: Nun komm, der Heiden Heiland, BWV 62; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun komm, der Heiden Heiland, BWV 62; Wikidata Q690357: articles in 8 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -13948,7 +13948,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'nun freut euch gottes kinder all'",
     "popularity": 56,
-    "popularity_basis": "Wikipedia: Nun freut euch, lieben Christen g'mein; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun freut euch, lieben Christen g'mein; Wikidata Q17543009: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14043,7 +14043,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "no signal",
     "popularity": 42,
-    "popularity_basis": "Wikipedia: Da der Herr Christ zu Tische saß; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Da der Herr Christ zu Tische saß; Wikidata Q55608813: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14075,7 +14075,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'te deum'",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Herr Gott, dich loben alle wir, BWV 130; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Herr Gott, dich loben alle wir, BWV 130; Wikidata Q32824314: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14107,7 +14107,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "no signal",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Dir, dir, Jehova, will ich singen; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Dir, dir, Jehova, will ich singen; Wikidata Q113576353: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14203,7 +14203,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'ach gott vom himmel sieh darein'",
     "popularity": 54,
-    "popularity_basis": "Wikipedia: Ach Gott, vom Himmel sieh darein; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Ach Gott, vom Himmel sieh darein; Wikidata Q1786147: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14266,7 +14266,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'jesu meine freude'",
     "popularity": 61,
-    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; Wikidata Q17050641: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14298,7 +14298,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "no signal",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: O Ewigkeit, du Donnerwort, BWV 20; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: O Ewigkeit, du Donnerwort, BWV 20; Wikidata Q11261336: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14330,7 +14330,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'befiehl du deine wege'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Befiehl du deine Wege; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Befiehl du deine Wege; Wikidata Q814199: articles in 5 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14362,7 +14362,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'gelobet seist du jesu christ'",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Gelobet seist du, Jesu Christ, BWV 91; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Gelobet seist du, Jesu Christ, BWV 91; Wikidata Q1144499: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14520,7 +14520,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "no signal",
     "popularity": 44,
-    "popularity_basis": "Wikipedia: Der Herr ist mein getreuer Hirt; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Der Herr ist mein getreuer Hirt; Wikidata Q125535250: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14681,7 +14681,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'nun danket alle gott'",
     "popularity": 56,
-    "popularity_basis": "Wikipedia: Nun danket alle Gott, BWV 192; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun danket alle Gott, BWV 192; Wikidata Q2005051: articles in 7 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14713,7 +14713,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'es woll uns gott genadig sein'",
     "popularity": 48,
-    "popularity_basis": "Wikipedia: Es woll uns Gott genädig sein; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Es woll uns Gott genädig sein; Wikidata Q30592131: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14776,7 +14776,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'befiehl du deine wege'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Befiehl du deine Wege; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Befiehl du deine Wege; Wikidata Q814199: articles in 5 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14808,7 +14808,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "no signal",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Was Gott tut, das ist wohlgetan; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Was Gott tut, das ist wohlgetan; Wikidata Q5453989: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14871,7 +14871,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'jesu meine freude'",
     "popularity": 61,
-    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; Wikidata Q17050641: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -14903,7 +14903,7 @@
     "source_url": "https://github.com/craigsapp/bach-370-chorales",
     "tag_basis": "chorale 'befiehl du deine wege'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Befiehl du deine Wege; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Befiehl du deine Wege; Wikidata Q814199: articles in 5 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -16031,7 +16031,7 @@
     "license": "Public Domain",
     "tag_basis": "chorale 'nun komm der heiden heiland'; chorale prelude on 'nun komm der heiden heiland'",
     "popularity": 59,
-    "popularity_basis": "Wikipedia: Nun komm, der Heiden Heiland, BWV 61; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Nun komm, der Heiden Heiland, BWV 61; Wikidata Q690357: articles in 8 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_600",
@@ -16185,8 +16185,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=725",
     "license": "Creative Commons Attribution-ShareAlike 2.5",
     "tag_basis": "chorale 'puer natus in bethlehem'; chorale prelude on 'puer natus in bethlehem'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 52,
+    "popularity_basis": "Wikidata Q2117374: articles in 11 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_604",
@@ -16225,7 +16225,7 @@
     "license": "Public Domain",
     "tag_basis": "chorale 'gelobet seist du jesu christ'; chorale prelude on 'gelobet seist du jesu christ'",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Gelobet seist du, Jesu Christ, BWV 91; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Gelobet seist du, Jesu Christ, BWV 91; Wikidata Q1144499: articles in 6 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_605",
@@ -16304,8 +16304,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=704",
     "license": "Public Domain",
     "tag_basis": "chorale 'vom himmel hoch'; chorale prelude on 'vom himmel hoch'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 51,
+    "popularity_basis": "Wikidata Q1815167: articles in 10 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_607",
@@ -16343,8 +16343,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=850",
     "license": "Creative Commons Attribution-ShareAlike 2.5",
     "tag_basis": "chorale 'vom himmel kam'; source tag 'postlude'; chorale prelude on 'vom himmel kam'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 36,
+    "popularity_basis": "Wikidata Q2533019: articles in 2 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_608",
@@ -16383,8 +16383,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=729",
     "license": "Creative Commons Attribution-ShareAlike 2.5",
     "tag_basis": "chorale 'in dulci jubilo'; source tag 'postlude'; chorale prelude on 'in dulci jubilo'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 55,
+    "popularity_basis": "Wikidata Q1660736: articles in 16 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_609",
@@ -16423,8 +16423,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=953",
     "license": "Public Domain",
     "tag_basis": "chorale 'lobt gott ihr christen'; source tag 'postlude'; chorale prelude on 'lobt gott ihr christen'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q15832617: articles in 3 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_610",
@@ -16465,7 +16465,7 @@
     "license": "Public Domain",
     "tag_basis": "chorale 'jesu meine freude'; chorale prelude on 'jesu meine freude'",
     "popularity": 61,
-    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Jesu, meine Freude, BWV 227; Wikidata Q17050641: articles in 1 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_611",
@@ -16505,7 +16505,7 @@
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'christum wir sollen loben schon'; source tag 'communion'; chorale prelude on 'christum wir sollen loben schon'",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Christum wir sollen loben schon, BWV 121; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Christum wir sollen loben schon, BWV 121; Wikidata Q1087167: articles in 3 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_612",
@@ -16543,7 +16543,7 @@
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'wir christenleut'; chorale prelude on 'wir christenleut'",
     "popularity": 41,
-    "popularity_basis": "Wikipedia: Wir Christenleut; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Wir Christenleut; Wikidata Q3569426: articles in 1 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_613",
@@ -16687,7 +16687,7 @@
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'mit fried und freud ich fahr dahin'; chorale prelude on 'mit fried und freud ich fahr dahin'",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Mit Fried und Freud ich fahr dahin, BWV 125; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Mit Fried und Freud ich fahr dahin, BWV 125; Wikidata Q3317042: articles in 5 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_617",
@@ -16768,8 +16768,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=723",
     "license": "Public Domain",
     "tag_basis": "chorale 'o lamm gottes unschuldig'; source tag 'offertory'; chorale prelude on 'o lamm gottes unschuldig'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 47,
+    "popularity_basis": "Wikidata Q10510317: articles in 7 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_619",
@@ -16809,8 +16809,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=697",
     "license": "Public Domain",
     "tag_basis": "chorale 'christe du lamm gottes'; chorale prelude on 'christe du lamm gottes'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 36,
+    "popularity_basis": "Wikidata Q23509870: articles in 2 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_620",
@@ -16885,8 +16885,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=735",
     "license": "Creative Commons Attribution-ShareAlike 2.5",
     "tag_basis": "chorale 'da jesus an dem kreuze stund'; chorale prelude on 'da jesus an dem kreuze stund'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 32,
+    "popularity_basis": "Wikidata Q65090529: articles in 1 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_622",
@@ -16924,8 +16924,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1000",
     "license": "Public Domain",
     "tag_basis": "chorale 'o mensch bewein dein sunde gross'; chorale prelude on 'o mensch bewein dein sunde gross'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 46,
+    "popularity_basis": "Wikidata Q11276318: articles in 6 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_623",
@@ -17237,7 +17237,7 @@
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'heut triumphieret gottes sohn'; title word 'triumphieret'; chorale prelude on 'heut triumphieret gottes sohn'",
     "popularity": 47,
-    "popularity_basis": "Wikipedia: Heut triumphieret Gottes Sohn; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Heut triumphieret Gottes Sohn; Wikidata Q87719516: articles in 2 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_631",
@@ -17313,8 +17313,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=707",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'komm heiliger geist'; chorale prelude on 'komm heiliger geist'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q10547244: articles in 3 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_633",
@@ -17352,8 +17352,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=708",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "source tag 'pentecost'; chorale prelude on 'liebster jesu wir sind hier'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q10551758: articles in 3 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_634",
@@ -17391,8 +17391,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1172",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "source tag 'pentecost'; chorale prelude on 'liebster jesu wir sind hier'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q10551758: articles in 3 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_635",
@@ -17426,8 +17426,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1173",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "source tag 'trinity'; chorale prelude on 'dies sind die heilgen zehn gebot'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q30643444: articles in 3 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_636",
@@ -17467,8 +17467,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=714",
     "license": "Public Domain",
     "tag_basis": "source tag 'trinity'; source tag 'communion'; source tag 'prayer'; chorale prelude on 'vater unser im himmelreich'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q10718714: articles in 3 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_637",
@@ -17502,8 +17502,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=775",
     "license": "Creative Commons Attribution-ShareAlike 2.5",
     "tag_basis": "source tag 'trinity'; chorale prelude on 'durch adams fall'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 36,
+    "popularity_basis": "Wikidata Q1266849: articles in 2 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_638",
@@ -17542,7 +17542,7 @@
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'es ist das heil uns kommen her'; source tag 'postlude'; chorale prelude on 'es ist das heil uns kommen her'",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Es ist das Heil uns kommen her, BWV 9; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Es ist das Heil uns kommen her, BWV 9; Wikidata Q17050127: articles in 4 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_639",
@@ -17610,8 +17610,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=774",
     "license": "Creative Commons Attribution-ShareAlike 2.5",
     "tag_basis": "source tag 'trinity'; chorale prelude on 'in dich hab ich gehoffet'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 42,
+    "popularity_basis": "Wikidata Q10647807: articles in 4 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_641",
@@ -17682,7 +17682,7 @@
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "source tag 'trinity'; chorale prelude on 'wer nur den lieben gott'",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Wer nur den lieben Gott läßt walten, BWV 93; composer article: Johann Sebastian Bach"
+    "popularity_basis": "Wikipedia: Wer nur den lieben Gott läßt walten, BWV 93; Wikidata Q951416: articles in 6 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BWV_643",
@@ -17797,7 +17797,7 @@
     "license": "Creative Commons Attribution-ShareAlike 2.5",
     "tag_basis": "chorale 'wachet auf ruft uns die stimme'; chorale prelude on 'wachet auf ruft uns die stimme'",
     "popularity": 68,
-    "popularity_basis": "Wikipedia: Wachet auf, ruft uns die Stimme, BWV 140; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wachet auf, ruft uns die Stimme, BWV 140; Wikidata Q1968368: articles in 8 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -17868,7 +17868,7 @@
     "license": "Public Domain",
     "tag_basis": "chorale prelude on 'wer nur den lieben gott'",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: Wer nur den lieben Gott läßt walten, BWV 93; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Wer nur den lieben Gott läßt walten, BWV 93; Wikidata Q951416: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -17904,7 +17904,7 @@
     "license": "Public Domain",
     "tag_basis": "chorale prelude on 'meine seele erhebt den herren'",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Meine Seel erhebt den Herren, BWV 10; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Meine Seel erhebt den Herren, BWV 10; Wikidata Q19972139: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18054,8 +18054,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1325",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'komm heiliger geist'; chorale prelude on 'komm heiliger geist'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q10547244: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18090,8 +18090,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=747",
     "license": "Public Domain",
     "tag_basis": "chorale 'an wasserflussen babylon'; chorale prelude on 'an wasserflussen babylon'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 42,
+    "popularity_basis": "Wikidata Q482515: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18124,8 +18124,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=451",
     "license": "Creative Commons Attribution-ShareAlike 2.5",
     "tag_basis": "chorale 'an wasserflussen babylon'; chorale prelude on 'an wasserflussen babylon'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 42,
+    "popularity_basis": "Wikidata Q482515: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18198,8 +18198,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1187",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale prelude on 'herr jesu christ dich zu uns wend'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q20204971: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18238,8 +18238,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1188",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'o lamm gottes unschuldig'; chorale prelude on 'o lamm gottes unschuldig'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 47,
+    "popularity_basis": "Wikidata Q10510317: articles in 7 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18275,7 +18275,7 @@
     "license": "Public Domain",
     "tag_basis": "chorale 'nun danket alle gott'; chorale prelude on 'nun danket alle gott'",
     "popularity": 56,
-    "popularity_basis": "Wikipedia: Nun danket alle Gott, BWV 192; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun danket alle Gott, BWV 192; Wikidata Q2005051: articles in 7 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18348,7 +18348,7 @@
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'nun komm der heiden heiland'; chorale prelude on 'nun komm der heiden heiland'",
     "popularity": 59,
-    "popularity_basis": "Wikipedia: Nun komm, der Heiden Heiland, BWV 61; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun komm, der Heiden Heiland, BWV 61; Wikidata Q690357: articles in 8 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18387,7 +18387,7 @@
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'nun komm der heiden heiland'; chorale prelude on 'nun komm der heiden heiland'",
     "popularity": 59,
-    "popularity_basis": "Wikipedia: Nun komm, der Heiden Heiland, BWV 61; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun komm, der Heiden Heiland, BWV 61; Wikidata Q690357: articles in 8 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18426,7 +18426,7 @@
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'nun komm der heiden heiland'; chorale prelude on 'nun komm der heiden heiland'",
     "popularity": 59,
-    "popularity_basis": "Wikipedia: Nun komm, der Heiden Heiland, BWV 61; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Nun komm, der Heiden Heiland, BWV 61; Wikidata Q690357: articles in 8 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18460,8 +18460,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1210",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'allein gott in der hoh sei ehr'; chorale prelude on 'allein gott in der hoh sei ehr'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 46,
+    "popularity_basis": "Wikidata Q10405586: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18495,8 +18495,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1212",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'allein gott in der hoh sei ehr'; chorale prelude on 'allein gott in der hoh sei ehr'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 46,
+    "popularity_basis": "Wikidata Q10405586: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18530,8 +18530,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1268",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'allein gott in der hoh sei ehr'; chorale prelude on 'allein gott in der hoh sei ehr'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 46,
+    "popularity_basis": "Wikidata Q10405586: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18643,8 +18643,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1273",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'komm gott schopfer'; chorale prelude on 'komm gott schopfer'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 32,
+    "popularity_basis": "Wikidata Q19892963: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18922,8 +18922,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1326",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'allein gott in der hoh sei ehr'; chorale prelude on 'allein gott in der hoh sei ehr'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 46,
+    "popularity_basis": "Wikidata Q10405586: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18957,8 +18957,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1327",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'allein gott in der hoh sei ehr'; chorale prelude on 'allein gott in der hoh sei ehr'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 46,
+    "popularity_basis": "Wikidata Q10405586: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -18992,8 +18992,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1372",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'allein gott in der hoh sei ehr'; chorale prelude on 'allein gott in der hoh sei ehr'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 46,
+    "popularity_basis": "Wikidata Q10405586: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -19097,8 +19097,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1376",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'wir glauben all an einen gott'; chorale prelude on 'wir glauben all an einen gott'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q18655785: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -19131,8 +19131,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1377",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'wir glauben all an einen gott'; chorale prelude on 'wir glauben all an einen gott'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q18655785: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -19165,8 +19165,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1625",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale prelude on 'vater unser im himmelreich'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q10718714: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -19200,8 +19200,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1626",
     "license": "Creative Commons Attribution-ShareAlike 4.0",
     "tag_basis": "chorale prelude on 'vater unser im himmelreich'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 39,
+    "popularity_basis": "Wikidata Q10718714: articles in 3 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -19239,8 +19239,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=694",
     "license": "Public Domain",
     "tag_basis": "chorale 'aus tiefer not'; chorale prelude on 'aus tiefer not'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 46,
+    "popularity_basis": "Wikidata Q3615722: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -19311,8 +19311,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=716",
     "license": "Public Domain",
     "tag_basis": "chorale 'ein feste burg'; chorale prelude on 'ein feste burg'",
-    "popularity": 60,
-    "popularity_basis": "Wikipedia: Ein feste Burg ist unser Gott, BWV 80; composer article: Johann Sebastian Bach",
+    "popularity": 63,
+    "popularity_basis": "Wikipedia: Ein feste Burg ist unser Gott, BWV 80; Wikidata Q855575: articles in 25 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -19386,7 +19386,7 @@
     "license": "Public Domain",
     "tag_basis": "chorale 'gelobet seist du jesu christ'; chorale prelude on 'gelobet seist du jesu christ'",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Gelobet seist du, Jesu Christ, BWV 91; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Gelobet seist du, Jesu Christ, BWV 91; Wikidata Q1144499: articles in 6 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -19422,7 +19422,7 @@
     "license": "Public Domain",
     "tag_basis": "chorale 'gottes sohn ist kommen'; chorale prelude on 'gottes sohn ist kommen'",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Darzu ist erschienen der Sohn Gottes, BWV 40; composer article: Johann Sebastian Bach",
+    "popularity_basis": "Wikipedia: Darzu ist erschienen der Sohn Gottes, BWV 40; Wikidata Q1538924: articles in 1 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -19493,8 +19493,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=717",
     "license": "Public Domain",
     "tag_basis": "chorale 'nun freut euch lieben christen'; chorale prelude on 'nun freut euch lieben christen'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 42,
+    "popularity_basis": "Wikidata Q17543009: articles in 4 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -19530,8 +19530,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=724",
     "license": "Public Domain",
     "tag_basis": "chorale 'valet will ich dir geben'; chorale prelude on 'valet will ich dir geben'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 36,
+    "popularity_basis": "Wikidata Q2508980: articles in 2 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -19570,8 +19570,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=884",
     "license": "Public Domain",
     "tag_basis": "chorale 'in dulci jubilo'; chorale prelude on 'in dulci jubilo'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach"
+    "popularity": 55,
+    "popularity_basis": "Wikidata Q1660736: articles in 16 languages; composer article: Johann Sebastian Bach"
   },
   {
     "id": "BachJS_BWV769",
@@ -19609,8 +19609,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=768",
     "license": "Public Domain",
     "tag_basis": "chorale 'vom himmel hoch'; chorale prelude on 'vom himmel hoch'",
-    "popularity": 24,
-    "popularity_basis": "composer article: Johann Sebastian Bach",
+    "popularity": 51,
+    "popularity_basis": "Wikidata Q1815167: articles in 10 languages; composer article: Johann Sebastian Bach",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -19643,8 +19643,8 @@
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1684",
     "tag_basis": "chorale 'nun bitten wir den heiligen geist'; chorale prelude on 'nun bitten wir den heiligen geist'",
-    "popularity": 18,
-    "popularity_basis": "composer article: Dieterich Buxtehude",
+    "popularity": 36,
+    "popularity_basis": "Wikidata Q2005040: articles in 4 languages; composer article: Dieterich Buxtehude",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -19674,8 +19674,8 @@
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1898",
     "tag_basis": "chorale 'ein feste burg'; chorale prelude on 'ein feste burg'",
-    "popularity": 20,
-    "popularity_basis": "composer article: Johann Pachelbel",
+    "popularity": 56,
+    "popularity_basis": "Wikidata Q855575: articles in 25 languages; composer article: Johann Pachelbel",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -20353,8 +20353,8 @@
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=572",
     "tag_basis": "chorale 'conditor alme siderum'; chorale prelude on 'conditor alme siderum'",
-    "popularity": 11,
-    "popularity_basis": "composer article: Jean Titelouze",
+    "popularity": 33,
+    "popularity_basis": "Wikidata Q472720: articles in 6 languages; composer article: Jean Titelouze",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -20390,8 +20390,8 @@
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=567",
     "tag_basis": "chorale 'pange lingua'; chorale prelude on 'pange lingua'",
-    "popularity": 11,
-    "popularity_basis": "composer article: Jean Titelouze",
+    "popularity": 46,
+    "popularity_basis": "Wikidata Q371617: articles in 22 languages; composer article: Jean Titelouze",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -20424,8 +20424,8 @@
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=932",
     "tag_basis": "chorale 'a solis ortus'; chorale prelude on 'a solis ortus'",
-    "popularity": 11,
-    "popularity_basis": "composer article: Jean Titelouze",
+    "popularity": 31,
+    "popularity_basis": "Wikidata Q300642: articles in 5 languages; composer article: Jean Titelouze",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -20458,8 +20458,8 @@
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=908",
     "tag_basis": "chorale 'a solis ortus'; chorale prelude on 'a solis ortus'",
-    "popularity": 11,
-    "popularity_basis": "composer article: Jean Titelouze",
+    "popularity": 31,
+    "popularity_basis": "Wikidata Q300642: articles in 5 languages; composer article: Jean Titelouze",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -20494,8 +20494,8 @@
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1378",
     "license": "Creative Commons Attribution-ShareAlike 3.0",
     "tag_basis": "chorale 'conditor alme siderum'; chorale prelude on 'conditor alme siderum'",
-    "popularity": 11,
-    "popularity_basis": "composer article: Jean Titelouze",
+    "popularity": 33,
+    "popularity_basis": "Wikidata Q472720: articles in 6 languages; composer article: Jean Titelouze",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -20701,8 +20701,8 @@
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=534",
     "tag_basis": "chorale 'veni creator'; chorale prelude on 'veni creator'",
-    "popularity": 11,
-    "popularity_basis": "composer article: Jean Titelouze",
+    "popularity": 47,
+    "popularity_basis": "Wikidata Q1410832: articles in 25 languages; composer article: Jean Titelouze",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -20737,8 +20737,8 @@
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=551",
     "tag_basis": "chorale 'veni creator'; chorale prelude on 'veni creator'",
-    "popularity": 11,
-    "popularity_basis": "composer article: Jean Titelouze",
+    "popularity": 47,
+    "popularity_basis": "Wikidata Q1410832: articles in 25 languages; composer article: Jean Titelouze",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -20773,8 +20773,8 @@
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=549",
     "tag_basis": "chorale 'veni creator'; chorale prelude on 'veni creator'",
-    "popularity": 11,
-    "popularity_basis": "composer article: Jean Titelouze",
+    "popularity": 47,
+    "popularity_basis": "Wikidata Q1410832: articles in 25 languages; composer article: Jean Titelouze",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -20809,8 +20809,8 @@
     "source_repository": "Mutopia",
     "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=476",
     "tag_basis": "chorale 'veni creator'; chorale prelude on 'veni creator'",
-    "popularity": 11,
-    "popularity_basis": "composer article: Jean Titelouze",
+    "popularity": 47,
+    "popularity_basis": "Wikidata Q1410832: articles in 25 languages; composer article: Jean Titelouze",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -21114,7 +21114,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Easter",
     "popularity": 41,
-    "popularity_basis": "Wikipedia: Jesus Christ Is Risen Today"
+    "popularity_basis": "Wikipedia: Jesus Christ Is Risen Today; Wikidata Q16061709: articles in 5 languages"
   },
   {
     "id": "Words_15th_Century_Litany_adapted_by_Martin_L_God_the_Father_Be_Our_Stay",
@@ -21206,7 +21206,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Good Friday",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Were You There"
+    "popularity_basis": "Wikipedia: Were You There; Wikidata Q17035491: articles in 3 languages"
   },
   {
     "id": "Words_Ambrose_of_Milan_4th_Century_German_ver_O_Trinity_of_Blessed_Light",
@@ -21295,7 +21295,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 62,
-    "popularity_basis": "Wikipedia: Jesus Loves Me"
+    "popularity_basis": "Wikipedia: Jesus Loves Me; Wikidata Q3808173: articles in 6 languages"
   },
   {
     "id": "Words_Annie_Sherwood_Hawks_1872_I_Need_Thee_Every_Hour",
@@ -21324,8 +21324,8 @@
     "source_repository": "Open Hymnal",
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
-    "popularity": 0,
-    "popularity_basis": "no signal"
+    "popularity": 18,
+    "popularity_basis": "Wikidata Q119586118: articles in 2 languages"
   },
   {
     "id": "Words_Anonymous_circa_1597_Translated_Theodor_We_Gather_Together",
@@ -21355,7 +21355,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 59,
-    "popularity_basis": "Wikipedia: We Gather Together"
+    "popularity_basis": "Wikipedia: We Gather Together; Wikidata Q678287: articles in 5 languages"
   },
   {
     "id": "Words_Attr_Dallan_Forgaill_8th_Century_Transl_Be_Thou_My_Vision",
@@ -21385,7 +21385,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 68,
-    "popularity_basis": "Wikipedia: Be Thou My Vision"
+    "popularity_basis": "Wikipedia: Be Thou My Vision; Wikidata Q3269803: articles in 10 languages"
   },
   {
     "id": "Words_Attr_to_King_Gustavus_Adolphus_of_Swede_Fear_Not_O_Little_Flock",
@@ -21448,7 +21448,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 52,
-    "popularity_basis": "Wikipedia: Rock of Ages (Christian hymn); composer article: Thomas Hastings (composer)"
+    "popularity_basis": "Wikipedia: Rock of Ages (Christian hymn); Wikidata Q1432435: articles in 9 languages; composer article: Thomas Hastings (composer)"
   },
   {
     "id": "Words_Aurelius_Clemens_Prudentius_348-413_Tra_Despair_Not_O_Heart",
@@ -21694,7 +21694,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Good Friday",
     "popularity": 57,
-    "popularity_basis": "Wikipedia: O Sacred Head, Now Wounded"
+    "popularity_basis": "Wikipedia: O Sacred Head, Now Wounded; Wikidata Q1534665: articles in 11 languages"
   },
   {
     "id": "Words_Bernard_of_Cluny_1146_Translated_by_Joh_Jerusalem_the_Golden",
@@ -21724,7 +21724,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 49,
-    "popularity_basis": "Wikipedia: Jerusalem the Golden (hymn)"
+    "popularity_basis": "Wikipedia: Jerusalem the Golden (hymn); Wikidata Q19076435: articles in 1 languages"
   },
   {
     "id": "Words_Bernhardt_S_Ingemann_1826_Translated_by_Sabi_Through_The_Night_of_Doubt_and_Sorrow-Rex_Gloriae",
@@ -21784,7 +21784,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Pentecost",
     "popularity": 44,
-    "popularity_basis": "Wikipedia: Come Down, O Love Divine"
+    "popularity_basis": "Wikipedia: Come Down, O Love Divine; Wikidata Q96375320: articles in 1 languages"
   },
   {
     "id": "Words_C_W_Fry_1881_alt_The_Lily_of_the_Valley",
@@ -21814,7 +21814,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 49,
-    "popularity_basis": "Wikipedia: The Lily of the Valley"
+    "popularity_basis": "Wikipedia: The Lily of the Valley; Wikidata Q17050879: articles in 2 languages"
   },
   {
     "id": "Words_Charles_Coffin_1736_st_1-3_translated_b_On_Jordan_s_Bank_the_Baptist_s_Cry",
@@ -21968,8 +21968,8 @@
     "source_repository": "Open Hymnal",
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Thanksgiving",
-    "popularity": 0,
-    "popularity_basis": "no signal"
+    "popularity": 22,
+    "popularity_basis": "Wikidata Q17512020: articles in 3 languages"
   },
   {
     "id": "Words_Charles_Wesley_1739_alt_Hark_The_Herald_Angels_Sing",
@@ -21999,7 +21999,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 71,
-    "popularity_basis": "Wikipedia: Hark! The Herald Angels Sing"
+    "popularity_basis": "Wikipedia: Hark! The Herald Angels Sing; Wikidata Q1585437: articles in 22 languages"
   },
   {
     "id": "Words_Charles_Wesley_1740_Music_Azmon_Carl_G_Glser_O_For_A_Thousand_Tongues-Azmon",
@@ -22032,7 +22032,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 36,
-    "popularity_basis": "Wikipedia: O for a Thousand Tongues to Sing"
+    "popularity_basis": "Wikipedia: O for a Thousand Tongues to Sing; Wikidata Q7073362: articles in 4 languages"
   },
   {
     "id": "Words_Charles_Wesley_1745_Come_Thou_Long-Expected_Jesus",
@@ -22062,7 +22062,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Advent",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Come, Thou Long Expected Jesus"
+    "popularity_basis": "Wikipedia: Come, Thou Long Expected Jesus; Wikidata Q5151283: articles in 3 languages"
   },
   {
     "id": "Words_Christian_L_Scheidt_1742_Translated_by_Matth_By_Grace_Im_Saved-O_Dass_Ich_Tansend_Zungen",
@@ -22121,7 +22121,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 73,
-    "popularity_basis": "Wikipedia: In the Bleak Midwinter"
+    "popularity_basis": "Wikipedia: In the Bleak Midwinter; Wikidata Q3797415: articles in 10 languages"
   },
   {
     "id": "Words_Christina_Rossetti_1892_Music_Rossetti_Willi_None_Other_Lamb-Rossetti",
@@ -22455,8 +22455,8 @@
     "source_repository": "Open Hymnal",
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
-    "popularity": 0,
-    "popularity_basis": "no signal"
+    "popularity": 11,
+    "popularity_basis": "Wikidata Q11972281: articles in 1 languages"
   },
   {
     "id": "Words_Claudia_F_Hernaman_1873_Music_St_Flavia_Lord_Who_Throughout_These_Forty_Days",
@@ -22702,7 +22702,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 42,
-    "popularity_basis": "Wikipedia: The God of Abraham Praise"
+    "popularity_basis": "Wikipedia: The God of Abraham Praise; Wikidata Q7736915: articles in 6 languages"
   },
   {
     "id": "Words_Edmund_H_Sears_1849_Music_Carol_Richard_It_Came_Upon_A_Midnight_Clear",
@@ -22735,7 +22735,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: It Came Upon the Midnight Clear; composer article: Richard Willis"
+    "popularity_basis": "Wikipedia: It Came Upon the Midnight Clear; Wikidata Q1094974: articles in 9 languages; composer article: Richard Willis"
   },
   {
     "id": "Words_Edward_Caswall_1851_Music_Humility_John_Goss_See_Amid_The_Winters_Snow-Humility",
@@ -22768,7 +22768,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 47,
-    "popularity_basis": "Wikipedia: See, amid the Winter's Snow; composer article: John Goss (composer)"
+    "popularity_basis": "Wikipedia: See, amid the Winter's Snow; Wikidata Q7445450: articles in 2 languages; composer article: John Goss (composer)"
   },
   {
     "id": "Words_Edward_H_Plumptre_1865_alt_Music_Marion_Arth_Rejoice_O_Pilgrim_Throng-Marion",
@@ -22864,7 +22864,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 47,
-    "popularity_basis": "Wikipedia: My Hope Is Built on Nothing Less"
+    "popularity_basis": "Wikipedia: My Hope Is Built on Nothing Less; Wikidata Q6945688: articles in 1 languages"
   },
   {
     "id": "Words_Edward_Perronet_1780_Music_Coronation_O_All_Hail_The_Power_Of_Jesus_Name",
@@ -22897,7 +22897,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 44,
-    "popularity_basis": "Wikipedia: All Hail the Power of Jesus' Name; composer article: Oliver Holden"
+    "popularity_basis": "Wikipedia: All Hail the Power of Jesus' Name; Wikidata Q4728782: articles in 3 languages; composer article: Oliver Holden"
   },
   {
     "id": "Words_Edward_or_Ernest_William_Blandy_1890_Where_He_Leads_Me",
@@ -22957,7 +22957,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Pentecost",
     "popularity": 44,
-    "popularity_basis": "Wikipedia: Breathe on Me, Breath of God"
+    "popularity_basis": "Wikipedia: Breathe on Me, Breath of God; Wikidata Q30325447: articles in 3 languages"
   },
   {
     "id": "Words_Eliza_S_Alderson_1864_Music_HyFrydol_Ro_Lord_of_Glory_Who_Hast_Bought_Us",
@@ -23019,8 +23019,8 @@
     "source_repository": "Open Hymnal",
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
-    "popularity": 0,
-    "popularity_basis": "no signal"
+    "popularity": 11,
+    "popularity_basis": "Wikidata Q11960534: articles in 1 languages"
   },
   {
     "id": "Words_Elizabeth_Payson_Prentis_1856_More_Love_To_Thee-More_Love_To_Thee",
@@ -23108,8 +23108,8 @@
     "source_repository": "Open Hymnal",
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
-    "popularity": 0,
-    "popularity_basis": "no signal"
+    "popularity": 11,
+    "popularity_basis": "Wikidata Q11997614: articles in 1 languages"
   },
   {
     "id": "Words_Fanny_Crosby_1873_Blessed_Assurance",
@@ -23139,7 +23139,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 59,
-    "popularity_basis": "Wikipedia: Blessed Assurance"
+    "popularity_basis": "Wikipedia: Blessed Assurance; Wikidata Q986617: articles in 8 languages"
   },
   {
     "id": "Words_Fanny_Crosby_1875_Music_and_Setting_To_God_B_To_God_Be_the_Glory-To_God_Be_the_Glory",
@@ -23169,7 +23169,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 54,
-    "popularity_basis": "Wikipedia: To God Be the Glory"
+    "popularity_basis": "Wikipedia: To God Be the Glory; Wikidata Q2855428: articles in 5 languages"
   },
   {
     "id": "Words_Fanny_J_Crosby_1868_Pass_Me_Not_O_Gentle_Savior",
@@ -23199,7 +23199,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 52,
-    "popularity_basis": "Wikipedia: Pass Me Not, O Gentle Saviour"
+    "popularity_basis": "Wikipedia: Pass Me Not, O Gentle Saviour; Wikidata Q7142402: articles in 4 languages"
   },
   {
     "id": "Words_Fanny_J_Crosby_1875_Adapted_by_Margaret_Clar_My_Song_Shall_Be_Of_Jesus-Sondance",
@@ -23262,7 +23262,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Thanksgiving",
     "popularity": 39,
-    "popularity_basis": "Wikipedia: For the Beauty of the Earth"
+    "popularity_basis": "Wikipedia: For the Beauty of the Earth; Wikidata Q5467011: articles in 2 languages"
   },
   {
     "id": "Words_Frances_R_Havergal_1874_Music_Mozart_Wo_Take_My_Life_And_Let_It_Be",
@@ -23358,7 +23358,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 33,
-    "popularity_basis": "Wikipedia: Angel Voices, Ever Singing; composer article: Edwin George Monk"
+    "popularity_basis": "Wikipedia: Angel Voices, Ever Singing; Wikidata Q85741676: articles in 1 languages; composer article: Edwin George Monk"
   },
   {
     "id": "Words_Francis_of_Assisi_circa_1225_Translated_All_Creatures_of_Our_God_and_King",
@@ -23388,7 +23388,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 57,
-    "popularity_basis": "Wikipedia: All Creatures of Our God and King"
+    "popularity_basis": "Wikipedia: All Creatures of Our God and King; Wikidata Q16147267: articles in 4 languages"
   },
   {
     "id": "Words_Frank_Bottome_1890_The_Comforter_Has_Come",
@@ -23447,8 +23447,8 @@
     "source_repository": "Open Hymnal",
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
-    "popularity": 0,
-    "popularity_basis": "no signal"
+    "popularity": 11,
+    "popularity_basis": "Wikidata Q19392278: articles in 1 languages"
   },
   {
     "id": "Words_Frederick_W_Faber_1849_Refrain_by_James_Faith_of_Our_Fathers",
@@ -23478,7 +23478,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Communion Of Saints",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Faith of Our Fathers (hymn)"
+    "popularity_basis": "Wikipedia: Faith of Our Fathers (hymn); Wikidata Q5431274: articles in 1 languages"
   },
   {
     "id": "Words_Frederick_W_Faber_1854_Arranged_and_alt_Hark_Hark_My_Soul",
@@ -23568,7 +23568,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 64,
-    "popularity_basis": "Wikipedia: Angels We Have Heard on High"
+    "popularity_basis": "Wikipedia: Angels We Have Heard on High; Wikidata Q2325483: articles in 22 languages"
   },
   {
     "id": "Words_Friedrich_C_Heyder_1710_Translation_com_I_Come_O_Savior_To_Thy_Table",
@@ -23719,7 +23719,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 58,
-    "popularity_basis": "Wikipedia: The Old Rugged Cross"
+    "popularity_basis": "Wikipedia: The Old Rugged Cross; Wikidata Q3429914: articles in 4 languages"
   },
   {
     "id": "Words_George_H_Bourne_1874_alt_Lord_Enthroned_In_Heavenly_Splendor-Bryn_Calfaria",
@@ -23779,7 +23779,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 42,
-    "popularity_basis": "Wikipedia: Lift High the Cross"
+    "popularity_basis": "Wikipedia: Lift High the Cross; Wikidata Q19893108: articles in 2 languages"
   },
   {
     "id": "Words_Gerhard_Tersteegen_1729_Translated_by_F_God_Himself_is_Present",
@@ -24107,7 +24107,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Praise, my soul, the King of heaven"
+    "popularity_basis": "Wikipedia: Praise, my soul, the King of heaven; Wikidata Q17014276: articles in 3 languages"
   },
   {
     "id": "Words_Henry_F_Lyte_1847_Music_Eventide_Willia_Abide_With_Me",
@@ -24140,7 +24140,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 63,
-    "popularity_basis": "Wikipedia: Abide with Me; composer article: William Henry Monk"
+    "popularity_basis": "Wikipedia: Abide with Me; Wikidata Q2476190: articles in 12 languages; composer article: William Henry Monk"
   },
   {
     "id": "Words_Henry_J_van_Dyke_1907_Joyful_Joyful_We_Adore_Thee",
@@ -24202,7 +24202,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 66,
-    "popularity_basis": "Wikipedia: I Heard the Bells on Christmas Day"
+    "popularity_basis": "Wikipedia: I Heard the Bells on Christmas Day; Wikidata Q3544997: articles in 6 languages"
   },
   {
     "id": "Words_Henry_Wadsworth_Longfellow_alt_1842_Blind_Bartimaeus",
@@ -24262,7 +24262,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 73,
-    "popularity_basis": "Wikipedia: It Is Well with My Soul"
+    "popularity_basis": "Wikipedia: It Is Well with My Soul; Wikidata Q1998326: articles in 8 languages"
   },
   {
     "id": "Words_Isaac_Watts_1707_When_I_Survey_The_Wondrous_Cross-Duke_Street",
@@ -24292,7 +24292,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Lent",
     "popularity": 56,
-    "popularity_basis": "Wikipedia: When I Survey the Wondrous Cross"
+    "popularity_basis": "Wikipedia: When I Survey the Wondrous Cross; Wikidata Q5969162: articles in 4 languages"
   },
   {
     "id": "Words_Isaac_Watts_1707_When_I_Survey_The_Wondrous_Cross-Hamburg",
@@ -24322,7 +24322,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Lent",
     "popularity": 56,
-    "popularity_basis": "Wikipedia: When I Survey the Wondrous Cross"
+    "popularity_basis": "Wikipedia: When I Survey the Wondrous Cross; Wikidata Q5969162: articles in 4 languages"
   },
   {
     "id": "Words_Isaac_Watts_1707_When_I_Survey_The_Wondrous_Cross-O_Waly_Waly",
@@ -24352,7 +24352,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Lent",
     "popularity": 56,
-    "popularity_basis": "Wikipedia: When I Survey the Wondrous Cross"
+    "popularity_basis": "Wikipedia: When I Survey the Wondrous Cross; Wikidata Q5969162: articles in 4 languages"
   },
   {
     "id": "Words_Isaac_Watts_1707_When_I_Survey_The_Wondrous_Cross-Rockingham_Old",
@@ -24382,7 +24382,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Lent",
     "popularity": 56,
-    "popularity_basis": "Wikipedia: When I Survey the Wondrous Cross"
+    "popularity_basis": "Wikipedia: When I Survey the Wondrous Cross; Wikidata Q5969162: articles in 4 languages"
   },
   {
     "id": "Words_Isaac_Watts_1709_I_Sing_The_Mighty_Power_Of_God-Ellacombe",
@@ -24502,7 +24502,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 73,
-    "popularity_basis": "Wikipedia: Joy to the World"
+    "popularity_basis": "Wikipedia: Joy to the World; Wikidata Q1192264: articles in 25 languages"
   },
   {
     "id": "Words_Isaac_Watts_1719_Music_Lea_James_Lea_Su_Let_Children_Hear_The_Mighty_Deeds",
@@ -24565,7 +24565,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: Our God, Our Help in Ages Past; composer article: William Croft"
+    "popularity_basis": "Wikipedia: Our God, Our Help in Ages Past; Wikidata Q7110660: articles in 3 languages; composer article: William Croft"
   },
   {
     "id": "Words_Isaac_Watts_1719_alt_O_That_The_Lord_Would_Guide_My_Ways",
@@ -24655,7 +24655,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Communion Of Saints",
     "popularity": 48,
-    "popularity_basis": "Wikipedia: When the Roll Is Called Up Yonder"
+    "popularity_basis": "Wikipedia: When the Roll Is Called Up Yonder; Wikidata Q10605087: articles in 2 languages"
   },
   {
     "id": "Words_James_Montgomery_1816_Angels_From_The_Realms_Of_Glory-Regent_Square",
@@ -24685,7 +24685,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Angels from the Realms of Glory"
+    "popularity_basis": "Wikipedia: Angels from the Realms of Glory; Wikidata Q3544254: articles in 5 languages"
   },
   {
     "id": "Words_James_Montgomery_1820_Music_Gethsemane__Go_To_Dark_Gethsemane",
@@ -24838,7 +24838,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Praise to the Lord, the Almighty"
+    "popularity_basis": "Wikipedia: Praise to the Lord, the Almighty; Wikidata Q1729571: articles in 9 languages"
   },
   {
     "id": "Words_Johann_Graumann_1525_Translated_by_Cath_My_Soul_Now_Praise_Thy_Maker",
@@ -25111,7 +25111,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Advent",
     "popularity": 52,
-    "popularity_basis": "Wikipedia: Lo! He comes with clouds descending"
+    "popularity_basis": "Wikipedia: Lo! He comes with clouds descending; Wikidata Q19100915: articles in 4 languages"
   },
   {
     "id": "Words_John_Ellerton_1876_Music_Aurelia_Samuel_O_Father_All_Creating",
@@ -25174,7 +25174,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 69,
-    "popularity_basis": "Wikipedia: O Come, All Ye Faithful"
+    "popularity_basis": "Wikipedia: O Come, All Ye Faithful; Wikidata Q356486: articles in 38 languages"
   },
   {
     "id": "Words_John_Fawcett_1773_verse_3_alt_by_Godfre_Lord_Dismiss_Us_With_Thy_Blessing",
@@ -25325,7 +25325,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 38,
-    "popularity_basis": "Wikipedia: Far, Far Away on Judea's Plains"
+    "popularity_basis": "Wikipedia: Far, Far Away on Judea's Plains; Wikidata Q5434473: articles in 1 languages"
   },
   {
     "id": "Words_John_Marriott_1813_God_Whose_Almighty_Word",
@@ -25451,7 +25451,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 57,
-    "popularity_basis": "Wikipedia: Glorious Things of Thee Are Spoken"
+    "popularity_basis": "Wikipedia: Glorious Things of Thee Are Spoken; Wikidata Q15616533: articles in 4 languages"
   },
   {
     "id": "Words_John_Newton_1779_last_verse_author_unkn_Amazing_Grace",
@@ -25481,7 +25481,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 80,
-    "popularity_basis": "Wikipedia: Amazing Grace"
+    "popularity_basis": "Wikipedia: Amazing Grace; Wikidata Q210211: articles in 48 languages"
   },
   {
     "id": "Words_John_Rippon_1787_How_Firm_A_Foundation",
@@ -25511,7 +25511,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 51,
-    "popularity_basis": "Wikipedia: How Firm a Foundation"
+    "popularity_basis": "Wikipedia: How Firm a Foundation; Wikidata Q5917697: articles in 1 languages"
   },
   {
     "id": "Words_Johnson_Oatman_Jr_1894_No_Not_One",
@@ -25540,8 +25540,8 @@
     "source_repository": "Open Hymnal",
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
-    "popularity": 0,
-    "popularity_basis": "no signal"
+    "popularity": 11,
+    "popularity_basis": "Wikidata Q90314769: articles in 1 languages"
   },
   {
     "id": "Words_Josef_Mohr_1818_stanzas_1_3_Translated__Silent_Night",
@@ -25572,8 +25572,8 @@
     "source_repository": "Open Hymnal",
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
-    "popularity": 75,
-    "popularity_basis": "Wikipedia: Silent Night"
+    "popularity": 77,
+    "popularity_basis": "Wikipedia: Silent Night; Wikidata Q172152: articles in 69 languages"
   },
   {
     "id": "Words_Joseph_Armitage_Robinson_1888_Tis_Good_Lord_To_Be_Here",
@@ -25663,7 +25663,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 60,
-    "popularity_basis": "Wikipedia: What a Friend We Have in Jesus"
+    "popularity_basis": "Wikipedia: What a Friend We Have in Jesus; Wikidata Q3364742: articles in 11 languages"
   },
   {
     "id": "Words_Joseph_S_Cook_1919_Gentle_Mary_Laid_Her_Child",
@@ -25783,7 +25783,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 40,
-    "popularity_basis": "Wikipedia: Be Still My Soul"
+    "popularity_basis": "Wikipedia: Be Still My Soul; Wikidata Q4875585: articles in 1 languages"
   },
   {
     "id": "Words_Latin_c_1400_sometimes_attr_John_Hus_Tr_To_Avert_From_Men_God_s_Wrath",
@@ -26600,7 +26600,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Reformation",
     "popularity": 65,
-    "popularity_basis": "Wikipedia: A Mighty Fortress Is Our God"
+    "popularity_basis": "Wikipedia: A Mighty Fortress Is Our God; Wikidata Q855575: articles in 25 languages"
   },
   {
     "id": "Words_Martin_Luther_1529_Translation_composit_A_Mighty_Fortress_Is_Our_God",
@@ -26629,7 +26629,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Reformation",
     "popularity": 65,
-    "popularity_basis": "Wikipedia: A Mighty Fortress Is Our God"
+    "popularity_basis": "Wikipedia: A Mighty Fortress Is Our God; Wikidata Q855575: articles in 25 languages"
   },
   {
     "id": "Words_Martin_Luther_1529_or_1531_Translated_b_Lord_God_Thy_Praise_We_Sing",
@@ -26718,7 +26718,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 31,
-    "popularity_basis": "Wikipedia: Our Father, Thou in Heaven Above"
+    "popularity_basis": "Wikipedia: Our Father, Thou in Heaven Above; Wikidata Q42378005: articles in 1 languages"
   },
   {
     "id": "Words_Martin_Luther_1541_Translated_by_Cather_Lord_Keep_Us_Steadfast_in_Thy_Word",
@@ -26839,7 +26839,7 @@
     "era": "Baroque",
     "tag_basis": "Open Hymnal category Thanksgiving",
     "popularity": 52,
-    "popularity_basis": "Wikipedia: Now Thank We All Our God; composer article: Johann Crüger"
+    "popularity_basis": "Wikipedia: Now Thank We All Our God; Wikidata Q2005051: articles in 7 languages; composer article: Johann Crüger"
   },
   {
     "id": "Words_Martin_Schalling_circa_1571_Translated__Lord_Thee_I_Love_with_All_My_Heart",
@@ -27021,8 +27021,8 @@
     "source_repository": "Open Hymnal",
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Communion Of Saints",
-    "popularity": 0,
-    "popularity_basis": "no signal"
+    "popularity": 11,
+    "popularity_basis": "Wikidata Q90003437: articles in 1 languages"
   },
   {
     "id": "Words_Medieval_text_expanded_by_Martin_Luther_1524_We_All_Believe_In_One_True_God-Wir_Glauben_All_An_",
@@ -27597,7 +27597,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: O Little Town of Bethlehem; composer article: Lewis Redner"
+    "popularity_basis": "Wikipedia: O Little Town of Bethlehem; Wikidata Q1619459: articles in 14 languages; composer article: Lewis Redner"
   },
   {
     "id": "Words_Psalm_23_from_the_Scottish_Psalter_1650_The_Lord_s_My_Shepherd",
@@ -27627,7 +27627,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 53,
-    "popularity_basis": "Wikipedia: The Lord's My Shepherd"
+    "popularity_basis": "Wikipedia: The Lord's My Shepherd; Wikidata Q96030850: articles in 5 languages"
   },
   {
     "id": "Words_Ray_Palmer_1830_Music_and_Setting_Olive_My_Faith_Looks_Up_To_Thee",
@@ -27656,8 +27656,8 @@
     "source_repository": "Open Hymnal",
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
-    "popularity": 0,
-    "popularity_basis": "no signal"
+    "popularity": 11,
+    "popularity_basis": "Wikidata Q10585652: articles in 1 languages"
   },
   {
     "id": "Words_Reginald_Heber_1826_Holy_Holy_Holy",
@@ -27686,8 +27686,8 @@
     "source_repository": "Open Hymnal",
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Trinity",
-    "popularity": 0,
-    "popularity_basis": "no signal"
+    "popularity": 41,
+    "popularity_basis": "Wikidata Q1185012: articles in 12 languages"
   },
   {
     "id": "Words_Robert_Grant_1815_alt_Savior_When_In_Dust_To_Thee",
@@ -27780,7 +27780,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 44,
-    "popularity_basis": "Wikipedia: Come Thou Fount of Every Blessing"
+    "popularity_basis": "Wikipedia: Come Thou Fount of Every Blessing; Wikidata Q5151284: articles in 3 languages"
   },
   {
     "id": "Words_S_Trevor_Francis_1875_O_The_Deep_Deep_Love_Of_Jesus-Ebenezer-Ton_Y_Botel",
@@ -27810,7 +27810,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 45,
-    "popularity_basis": "Wikipedia: O the Deep, Deep Love of Jesus"
+    "popularity_basis": "Wikipedia: O the Deep, Deep Love of Jesus; Wikidata Q7073376: articles in 1 languages"
   },
   {
     "id": "Words_Samuel_John_Stone_1866_Music_Aurelia_Sa_The_Church_s_One_Foundation",
@@ -27843,7 +27843,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Communion Of Saints",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: The Church's One Foundation; composer article: Samuel Sebastian Wesley"
+    "popularity_basis": "Wikipedia: The Church's One Foundation; Wikidata Q7722849: articles in 5 languages; composer article: Samuel Sebastian Wesley"
   },
   {
     "id": "Words_Samuel_Medley_1775_Music_Duke_Street_Jo_I_Know_That_My_Redeemer_Lives",
@@ -27876,7 +27876,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Easter",
     "popularity": 38,
-    "popularity_basis": "Wikipedia: I Know That My Redeemer Lives; composer article: John Hatton"
+    "popularity_basis": "Wikipedia: I Know That My Redeemer Lives; Wikidata Q96381852: articles in 1 languages; composer article: John Hatton"
   },
   {
     "id": "Words_Stanzas_1-7_Charles_Wesley_1739_Stanzas_8-10_Christ_The_Lord_Is_Risen_Today-Llanfair",
@@ -27906,7 +27906,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Easter",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Christ the Lord Is Risen Today"
+    "popularity_basis": "Wikipedia: Christ the Lord Is Risen Today; Wikidata Q5108997: articles in 6 languages"
   },
   {
     "id": "Words_Stanzas_1-7_Charles_Wesley_1739_Stanzas_8-10_Christ_The_Lord_Is_Risen_Today-Orientis_Partibus-R",
@@ -27936,7 +27936,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Easter",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Christ the Lord Is Risen Today"
+    "popularity_basis": "Wikipedia: Christ the Lord Is Risen Today; Wikidata Q5108997: articles in 6 languages"
   },
   {
     "id": "Words_Synesius_of_Cyrene_circa_430_Translated_Lord_Jesus_Think_On_Me",
@@ -27996,7 +27996,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Palm Sunday",
     "popularity": 44,
-    "popularity_basis": "Wikipedia: All Glory, Laud and Honour"
+    "popularity_basis": "Wikipedia: All Glory, Laud and Honour; Wikidata Q16147296: articles in 3 languages"
   },
   {
     "id": "Words_Thomas_B_Pollock_1870_Jesus_In_Thy_Dying_Woes",
@@ -28148,7 +28148,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 45,
-    "popularity_basis": "Wikipedia: Awake My Soul and with the Sun; composer article: Louis Bourgeois (composer)"
+    "popularity_basis": "Wikipedia: Awake My Soul and with the Sun; Wikidata Q64563283: articles in 1 languages; composer article: Louis Bourgeois (composer)"
   },
   {
     "id": "Words_Thomas_Ken_1674_Music_Old_100th_Genevan_Praise_God_From_Whom_All_Blessings_Flow",
@@ -28332,7 +28332,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Advent",
     "popularity": 57,
-    "popularity_basis": "Wikipedia: Gabriel's Message"
+    "popularity_basis": "Wikipedia: Gabriel's Message; Wikidata Q1705753: articles in 5 languages"
   },
   {
     "id": "Words_Traditional_English_God_Rest_Ye_Merry_Gentlemen",
@@ -28362,7 +28362,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 69,
-    "popularity_basis": "Wikipedia: God Rest Ye Merry, Gentlemen"
+    "popularity_basis": "Wikipedia: God Rest Ye Merry, Gentlemen; Wikidata Q1512638: articles in 16 languages"
   },
   {
     "id": "Words_Traditional_English_carol_possibly_dati_The_First_Noel",
@@ -28394,7 +28394,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 67,
-    "popularity_basis": "Wikipedia: The First Noel"
+    "popularity_basis": "Wikipedia: The First Noel; Wikidata Q686012: articles in 19 languages"
   },
   {
     "id": "Words_Unknown_15th_Century_Translated_by_Benj_O_Love_How_Deep_How_Broad_How_High",
@@ -28484,7 +28484,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 55,
-    "popularity_basis": "Wikipedia: Crown Him with Many Crowns"
+    "popularity_basis": "Wikipedia: Crown Him with Many Crowns; Wikidata Q99291538: articles in 2 languages"
   },
   {
     "id": "Words_W_Hope_Davison_1880_Jesus_King_Of_Glory-St_Alban",
@@ -28544,7 +28544,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: Immortal, Invisible, God Only Wise"
+    "popularity_basis": "Wikipedia: Immortal, Invisible, God Only Wise; Wikidata Q17005422: articles in 1 languages"
   },
   {
     "id": "Words_Will_L_Thompson_1886_There_s_a_Great_Day_Coming",
@@ -28723,7 +28723,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Epiphany",
     "popularity": 48,
-    "popularity_basis": "Wikipedia: As with Gladness Men of Old"
+    "popularity_basis": "Wikipedia: As with Gladness Men of Old; Wikidata Q3601328: articles in 2 languages"
   },
   {
     "id": "Words_William_Chatterton_Dix_1865_What_Child_Is_This",
@@ -28753,7 +28753,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 66,
-    "popularity_basis": "Wikipedia: What Child Is This?"
+    "popularity_basis": "Wikipedia: What Child Is This?; Wikidata Q2606480: articles in 15 languages"
   },
   {
     "id": "Words_William_Chatterton_Dix_1867_Alleluia_Sing_To_Jesus",
@@ -28783,7 +28783,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 45,
-    "popularity_basis": "Wikipedia: Alleluia! Sing to Jesus"
+    "popularity_basis": "Wikipedia: Alleluia! Sing to Jesus; Wikidata Q19035435: articles in 1 languages"
   },
   {
     "id": "Words_William_H_Turton_1881_Thou_Who_At_Thy_First_Eucharist-Unde_Et_Memores",
@@ -28845,7 +28845,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 25,
-    "popularity_basis": "Wikipedia: Under His Wings (Manders)"
+    "popularity_basis": "Wikipedia: Under His Wings (Manders); Wikidata Q28419623: articles in 1 languages"
   },
   {
     "id": "Words_William_W_How_1864_For_All_The_Saints",
@@ -28875,7 +28875,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Communion Of Saints",
     "popularity": 59,
-    "popularity_basis": "Wikipedia: For All the Saints"
+    "popularity_basis": "Wikipedia: For All the Saints; Wikidata Q1436524: articles in 3 languages"
   },
   {
     "id": "Words_William_W_How_1864_We_Give_Thee_But_Thine_Own",
@@ -28965,7 +28965,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 37,
-    "popularity_basis": "Wikipedia: Savior, Like a Shepherd Lead us"
+    "popularity_basis": "Wikipedia: Savior, Like a Shepherd Lead us; Wikidata Q48727636: articles in 2 languages"
   },
   {
     "id": "Words_attr_Ignaz_Franz_1774_Translated_by_Cla_Holy_God_We_Praise_Thy_Name",
@@ -28995,7 +28995,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Trinity",
     "popularity": 54,
-    "popularity_basis": "Wikipedia: Holy God, We Praise Thy Name"
+    "popularity_basis": "Wikipedia: Holy God, We Praise Thy Name; Wikidata Q66385375: articles in 7 languages"
   },
   {
     "id": "Words_from_Landshuter_Gesangbuch_1777_Transla_O_Lord_I_Am_Not_Worthy",
@@ -29057,7 +29057,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Lord's Supper",
     "popularity": 58,
-    "popularity_basis": "Wikipedia: Let all mortal flesh keep silence"
+    "popularity_basis": "Wikipedia: Let all mortal flesh keep silence; Wikidata Q6533061: articles in 1 languages"
   },
   {
     "id": "Words_from_Symphonia_Sirenum_Selectarum_Kln_1695_t_The_Strife_Is_Oer_The_Battle_Done-Victory-Palestri",
@@ -29088,7 +29088,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Easter",
     "popularity": 42,
-    "popularity_basis": "Wikipedia: The Strife is O'er, the Battle Done"
+    "popularity_basis": "Wikipedia: The Strife is O'er, the Battle Done; Wikidata Q85808567: articles in 2 languages"
   },
   {
     "id": "Words_st_1-2_by_Sarah_F_Adams_1841_st_3-5_by_Herve_Nearer_My_God_To_Thee-Bethany",
@@ -29118,7 +29118,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "no signal",
     "popularity": 73,
-    "popularity_basis": "Wikipedia: Nearer, My God, to Thee"
+    "popularity_basis": "Wikipedia: Nearer, My God, to Thee; Wikidata Q833220: articles in 25 languages"
   },
   {
     "id": "Words_stanzas_1_2_anonymous_published_Philade_Away_In_A_Manger",
@@ -29148,7 +29148,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Christmas",
     "popularity": 66,
-    "popularity_basis": "Wikipedia: Away in a Manger"
+    "popularity_basis": "Wikipedia: Away in a Manger; Wikidata Q791656: articles in 10 languages"
   },
   {
     "id": "Words_unknown_circa_1673_Translated_by_Cather_All_Depends_On_Our_Possessing",
@@ -29302,7 +29302,7 @@
     "source_url": "https://github.com/mzealey/openhymnal",
     "tag_basis": "Open Hymnal category Advent",
     "popularity": 70,
-    "popularity_basis": "Wikipedia: O Come, O Come, Emmanuel"
+    "popularity_basis": "Wikipedia: O Come, O Come, Emmanuel; Wikidata Q331595: articles in 18 languages"
   },
   {
     "id": "Words_variously_ascribed_to_Ambrose_Gregory_t_Come_God_Creator_Holy_Ghost",
@@ -86673,8 +86673,8 @@
       }
     ],
     "tag_basis": "chorale 'allein gott in der hoh sei ehr'; chorale prelude on 'allein gott in der hoh sei ehr'",
-    "popularity": 12,
-    "popularity_basis": "composer article: Nicolaus Vetter; 2 editions listed",
+    "popularity": 33,
+    "popularity_basis": "Wikidata Q10405586: articles in 6 languages; composer article: Nicolaus Vetter; 2 editions listed",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -88102,8 +88102,8 @@
       }
     ],
     "tag_basis": "title word 'chorale preludes'",
-    "popularity": 29,
-    "popularity_basis": "composer article: Johann Sebastian Bach; 3 editions listed"
+    "popularity": 36,
+    "popularity_basis": "Wikidata Q138773838: articles in 1 languages; composer article: Johann Sebastian Bach; 3 editions listed"
   },
   {
     "id": "IMSLP_Turke_Choralpraludium_Nun_ruhen_alle_Walder",
@@ -90051,8 +90051,8 @@
       }
     ],
     "tag_basis": "chorale prelude on 'in dich hab ich gehoffet'",
-    "popularity": 0,
-    "popularity_basis": "no signal",
+    "popularity": 18,
+    "popularity_basis": "Wikidata Q10647807: articles in 4 languages",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -91096,8 +91096,8 @@
       }
     ],
     "tag_basis": "chorale 'nun danket alle gott'; chorale prelude on 'nun danket alle gott'",
-    "popularity": 0,
-    "popularity_basis": "no signal",
+    "popularity": 23,
+    "popularity_basis": "Wikidata Q2005051: articles in 7 languages",
     "title_en_source": "translated for organists.org (established English hymn title where one exists)"
   },
   {
@@ -95926,7 +95926,7 @@
     "pd_basis": "composer died 1703",
     "tag_basis": "chorale 'a solis ortus'; chorale prelude on 'a solis ortus'",
     "popularity": 50,
-    "popularity_basis": "Wikipedia: A solis ortus cardine; composer article: Nicolas de Grigny; 5 editions listed"
+    "popularity_basis": "Wikipedia: A solis ortus cardine; Wikidata Q300642: articles in 5 languages; composer article: Nicolas de Grigny; 5 editions listed"
   },
   {
     "id": "IMSLP_Grigny_Veni_Creator",
@@ -96013,8 +96013,8 @@
     ],
     "pd_basis": "composer died 1703",
     "tag_basis": "chorale 'veni creator'; chorale prelude on 'veni creator'",
-    "popularity": 20,
-    "popularity_basis": "composer article: Nicolas de Grigny; 7 editions listed"
+    "popularity": 56,
+    "popularity_basis": "Wikidata Q1410832: articles in 25 languages; composer article: Nicolas de Grigny; 7 editions listed"
   },
   {
     "id": "IMSLP_Grigny_Verbum_supernum",
