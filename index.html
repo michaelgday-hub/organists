@@ -366,6 +366,35 @@
     }
     .info-card ul { padding-left: 1.25rem; }
     .hidden { display: none !important; }
+    .account-btn {
+      border: 1px solid var(--accent-sapphire);
+      background: var(--accent-sapphire-soft);
+      color: var(--accent-sapphire);
+      border-radius: 999px;
+      padding: 0.35rem 0.85rem;
+      font: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      max-width: 16rem;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .account-pane .gate-row { flex-direction: column; align-items: stretch; }
+    .account-pane .gate-input { width: 100%; }
+    .account-pane .gate-label { display: block; margin-top: 0.65rem; }
+    .account-links { margin-top: 0.8rem; font-size: 0.84rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+    .account-links button {
+      background: none; border: none; padding: 0; font: inherit; color: var(--accent-sapphire);
+      text-decoration: underline; cursor: pointer;
+    }
+    .account-note {
+      background: var(--accent-sapphire-soft); color: var(--ink-primary);
+      padding: 0.7rem 0.85rem; border-radius: 8px; font-size: 0.86rem; margin-top: 0.6rem;
+    }
+    .account-status-ok { background: var(--accent-emerald-soft); color: var(--accent-emerald); }
+    #turnstileBox { margin-top: 0.75rem; min-height: 0; }
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -483,6 +512,7 @@
           <p class="brand-subtitle">organists.org &middot; Preserved Public-Domain Scores for Sanctuary &amp; Study</p>
         </div>
         <div class="header-pills">
+          <button type="button" class="account-btn hidden" id="accountBtn" onclick="openAccountModal()">Sign in</button>
           <button type="button" class="access-badge" id="accessStatusBtn" onclick="openAccessModal()">
             <span id="accessStatusText">🔒 Member / .edu Unlock</span>
           </button>
@@ -650,6 +680,74 @@
     </div>
   </div>
 
+  <div id="accountModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 class="modal-title" id="accountTitle">Sign in</h2>
+        <button type="button" class="modal-close" aria-label="Close" onclick="closeAccountModal()">&times;</button>
+      </div>
+
+      <form id="paneSignin" class="account-pane" onsubmit="return accountSignIn(event)">
+        <label class="gate-label" for="signinEmail">Email</label>
+        <input type="email" id="signinEmail" class="gate-input" autocomplete="email" required />
+        <label class="gate-label" for="signinPassword">Password</label>
+        <input type="password" id="signinPassword" class="gate-input" autocomplete="current-password" required />
+        <div class="gate-row" style="margin-top:0.9rem;"><button type="submit" class="gate-submit">Sign in</button></div>
+        <div class="account-links">
+          <button type="button" onclick="showAccountPane('signup')">Create an account</button>
+          <button type="button" onclick="showAccountPane('forgot')">Forgot your password?</button>
+        </div>
+      </form>
+
+      <form id="paneSignup" class="account-pane hidden" onsubmit="return accountSignUp(event)">
+        <p class="gate-hint" style="margin:0;">Accounts are free for organ students with a <code>.edu</code> address and for
+          Chambersburg AGO members. Everyone else can try the library free for seven days.</p>
+        <label class="gate-label" for="signupEmail">Email</label>
+        <input type="email" id="signupEmail" class="gate-input" autocomplete="email" required />
+        <label class="gate-label" for="signupPassword">Password (at least 10 characters)</label>
+        <input type="password" id="signupPassword" class="gate-input" autocomplete="new-password" minlength="10" required />
+        <label class="gate-label" for="signupPassword2">Password again</label>
+        <input type="password" id="signupPassword2" class="gate-input" autocomplete="new-password" minlength="10" required />
+        <div id="turnstileBox"></div>
+        <div class="gate-row" style="margin-top:0.9rem;"><button type="submit" class="gate-submit">Create account</button></div>
+        <div class="account-links"><button type="button" onclick="showAccountPane('signin')">I already have an account</button></div>
+      </form>
+
+      <form id="paneForgot" class="account-pane hidden" onsubmit="return accountForgot(event)">
+        <p class="gate-hint" style="margin:0;">Enter your email and we will send you a link to choose a new password.</p>
+        <label class="gate-label" for="forgotEmail">Email</label>
+        <input type="email" id="forgotEmail" class="gate-input" autocomplete="email" required />
+        <div class="gate-row" style="margin-top:0.9rem;"><button type="submit" class="gate-submit">Send reset link</button></div>
+        <div class="account-links"><button type="button" onclick="showAccountPane('signin')">Back to sign in</button></div>
+      </form>
+
+      <form id="paneNewpw" class="account-pane hidden" onsubmit="return accountNewPassword(event)">
+        <p class="gate-hint" style="margin:0;">Choose a new password for <strong id="newpwEmail"></strong>.</p>
+        <label class="gate-label" for="newPassword">New password (at least 10 characters)</label>
+        <input type="password" id="newPassword" class="gate-input" autocomplete="new-password" minlength="10" required />
+        <label class="gate-label" for="newPassword2">New password again</label>
+        <input type="password" id="newPassword2" class="gate-input" autocomplete="new-password" minlength="10" required />
+        <div class="gate-row" style="margin-top:0.9rem;"><button type="submit" class="gate-submit">Save new password</button></div>
+      </form>
+
+      <div id="paneAccount" class="account-pane hidden">
+        <p style="margin:0; font-size:0.9rem;">Signed in as <strong id="accountEmail"></strong></p>
+        <div id="accountStatus" class="account-note"></div>
+        <div class="account-links">
+          <button type="button" onclick="showAccountPane('newpw')">Change password</button>
+          <button type="button" onclick="accountSignOut()">Sign out</button>
+        </div>
+      </div>
+
+      <div id="paneMessage" class="account-pane hidden">
+        <div id="accountMessage" class="account-note"></div>
+        <div class="account-links"><button type="button" onclick="showAccountPane(accountSession ? 'account' : 'signin')">Continue</button></div>
+      </div>
+
+      <p id="accountError" class="gate-error hidden" role="alert"></p>
+    </div>
+  </div>
+
   <footer>
     <div class="container">
       organists.org &middot; Public Organ Library &middot; Preserved for Liturgical &amp; Educational Use
@@ -663,6 +761,12 @@
     // put your GoatCounter site code here, e.g. "organists" for https://organists.goatcounter.com.
     const GOATCOUNTER_CODE = "organlibrary";
     const STORAGE_KEY = "organists_library_access_v1";
+    // Accounts (Supabase). Off while empty. The URL and the "anon public" key from the Supabase
+    // dashboard (Project Settings -> API) are meant to be public; never put the service_role key here.
+    const SUPABASE_URL = "";
+    const SUPABASE_ANON_KEY = "";
+    // Cloudflare Turnstile site key (public) for the sign-up form; optional.
+    const TURNSTILE_SITE_KEY = "";
 
     let scores = [];
     let selectedSeason = "ALL";
@@ -1197,6 +1301,226 @@
     }
 
     updateAccessUI();
+    // ---------- Accounts (stage 1: sign up, confirm, sign in, reset password) ----------
+    let accountClient = null;
+    let accountSession = null;
+    let turnstileToken = null;
+    let turnstileWidget = null;
+    const ACCOUNT_TITLES = { signin: "Sign in", signup: "Create an account", forgot: "Reset your password",
+                             newpw: "Choose a new password", account: "Your account", message: "organists.org" };
+
+    function loadScript(src) {
+      return new Promise(function(resolve, reject) {
+        const s = document.createElement("script");
+        s.src = src; s.async = true; s.onload = resolve; s.onerror = reject;
+        document.head.appendChild(s);
+      });
+    }
+
+    async function initAccounts(client) {
+      if (!client) {
+        if (!SUPABASE_URL || !SUPABASE_ANON_KEY) return;
+        await loadScript("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2");
+        client = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY,
+          { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } });
+      }
+      accountClient = client;
+      document.getElementById("accountBtn").classList.remove("hidden");
+      client.auth.onAuthStateChange(function(event, session) {
+        accountSession = session;
+        updateAccountButton();
+        if (event === "PASSWORD_RECOVERY") { openAccountModal("newpw"); }
+        else if (event === "SIGNED_IN" && /type=signup|#account/.test(location.href)) {
+          history.replaceState(null, "", location.pathname);
+          openAccountModal("account");
+        }
+      });
+      const res = await client.auth.getSession();
+      accountSession = res.data ? res.data.session : null;
+      updateAccountButton();
+      if (location.hash === "#signin") openAccountModal("signin");
+    }
+
+    function updateAccountButton() {
+      const btn = document.getElementById("accountBtn");
+      btn.textContent = accountSession ? accountSession.user.email : "Sign in";
+      btn.title = accountSession ? "Your account" : "Sign in or create an account";
+    }
+
+    function accountError(msg) {
+      const el = document.getElementById("accountError");
+      el.textContent = msg || "";
+      el.classList.toggle("hidden", !msg);
+    }
+
+    function friendlyAuthError(err) {
+      const m = (err && err.message) || String(err || "");
+      if (/invalid login credentials/i.test(m)) return "That email and password don't match an account.";
+      if (/email not confirmed/i.test(m)) return "Please confirm your email first: open the link we sent you. (Check your spam folder.)";
+      if (/already registered|already been registered/i.test(m)) return "There is already an account with that email. Try signing in, or reset your password.";
+      if (/rate limit|too many/i.test(m)) return "Too many attempts. Please wait a few minutes and try again.";
+      if (/captcha/i.test(m)) return "Please complete the human check and try again.";
+      if (/password/i.test(m) && /(short|weak|characters)/i.test(m)) return "Please choose a longer password (at least 10 characters).";
+      return m || "Something went wrong. Please try again.";
+    }
+
+    function openAccountModal(pane) {
+      if (!accountClient) return;
+      showAccountPane(pane || (accountSession ? "account" : "signin"));
+      document.getElementById("accountModal").classList.remove("hidden");
+    }
+
+    function closeAccountModal() {
+      document.getElementById("accountModal").classList.add("hidden");
+      accountError("");
+    }
+
+    function showAccountPane(name) {
+      const ids = { signin: "paneSignin", signup: "paneSignup", forgot: "paneForgot", newpw: "paneNewpw",
+                    account: "paneAccount", message: "paneMessage" };
+      Object.keys(ids).forEach(function(k) { document.getElementById(ids[k]).classList.toggle("hidden", k !== name); });
+      document.getElementById("accountTitle").textContent = ACCOUNT_TITLES[name];
+      accountError("");
+      if (name === "account") renderAccountStatus();
+      if (name === "newpw") document.getElementById("newpwEmail").textContent = accountSession ? accountSession.user.email : "";
+      if (name === "signup") renderTurnstile();
+      const first = document.querySelector("#" + ids[name] + " input");
+      if (first) setTimeout(function() { first.focus(); }, 0);
+    }
+
+    function showAccountMessage(html) {
+      document.getElementById("accountMessage").innerHTML = html;
+      showAccountPane("message");
+    }
+
+    async function renderTurnstile() {
+      if (!TURNSTILE_SITE_KEY || turnstileWidget !== null) return;
+      if (!window.turnstile) await loadScript("https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit");
+      turnstileWidget = window.turnstile.render("#turnstileBox", {
+        sitekey: TURNSTILE_SITE_KEY,
+        callback: function(t) { turnstileToken = t; },
+        "expired-callback": function() { turnstileToken = null; }
+      });
+    }
+
+    function busy(form, on) {
+      form.querySelectorAll("button, input").forEach(function(el) { el.disabled = on; });
+    }
+
+    async function accountSignIn(ev) {
+      ev.preventDefault();
+      const form = ev.target;
+      const email = document.getElementById("signinEmail").value.trim();
+      busy(form, true);
+      const res = await accountClient.auth.signInWithPassword({ email: email, password: document.getElementById("signinPassword").value });
+      busy(form, false);
+      if (res.error) {
+        accountError(friendlyAuthError(res.error));
+        if (/not confirmed/i.test(res.error.message || "")) {
+          const el = document.getElementById("accountError");
+          const b = document.createElement("button");
+          b.type = "button"; b.textContent = " Send the confirmation email again";
+          b.style.cssText = "background:none;border:none;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;padding:0;margin-left:0.3rem;";
+          b.onclick = async function() {
+            const r = await accountClient.auth.resend({ type: "signup", email: email,
+              options: { emailRedirectTo: location.origin + location.pathname + "#account" } });
+            accountError(r.error ? friendlyAuthError(r.error) : "Sent. Please check your inbox.");
+          };
+          el.appendChild(b);
+        }
+        return false;
+      }
+      document.getElementById("signinPassword").value = "";
+      showAccountPane("account");
+      return false;
+    }
+
+    async function accountSignUp(ev) {
+      ev.preventDefault();
+      const form = ev.target;
+      const email = document.getElementById("signupEmail").value.trim();
+      const pw = document.getElementById("signupPassword").value;
+      if (pw.length < 10) { accountError("Please choose a password of at least 10 characters."); return false; }
+      if (pw !== document.getElementById("signupPassword2").value) { accountError("The two passwords don't match."); return false; }
+      if (TURNSTILE_SITE_KEY && !turnstileToken) { accountError("Please complete the human check."); return false; }
+      busy(form, true);
+      const res = await accountClient.auth.signUp({ email: email, password: pw, options: {
+        emailRedirectTo: location.origin + location.pathname + "#account",
+        captchaToken: turnstileToken || undefined } });
+      busy(form, false);
+      if (window.turnstile && turnstileWidget !== null) { window.turnstile.reset(turnstileWidget); turnstileToken = null; }
+      if (res.error) { accountError(friendlyAuthError(res.error)); return false; }
+      form.reset();
+      const safe = email.replace(/[&<>"']/g, function(c) { return "&#" + c.charCodeAt(0) + ";"; });
+      showAccountMessage("<strong>Almost done.</strong> We sent a confirmation link to <strong>" + safe +
+        "</strong>. Open it to activate your account. If it hasn't arrived in a few minutes, check your spam folder.");
+      return false;
+    }
+
+    async function accountForgot(ev) {
+      ev.preventDefault();
+      const form = ev.target;
+      busy(form, true);
+      const res = await accountClient.auth.resetPasswordForEmail(document.getElementById("forgotEmail").value.trim(),
+        { redirectTo: location.origin + location.pathname + "#reset" });
+      busy(form, false);
+      if (res.error) { accountError(friendlyAuthError(res.error)); return false; }
+      form.reset();
+      showAccountMessage("If there is an account with that email, a link to choose a new password is on its way.");
+      return false;
+    }
+
+    async function accountNewPassword(ev) {
+      ev.preventDefault();
+      const form = ev.target;
+      const pw = document.getElementById("newPassword").value;
+      if (pw.length < 10) { accountError("Please choose a password of at least 10 characters."); return false; }
+      if (pw !== document.getElementById("newPassword2").value) { accountError("The two passwords don't match."); return false; }
+      busy(form, true);
+      const res = await accountClient.auth.updateUser({ password: pw });
+      busy(form, false);
+      if (res.error) { accountError(friendlyAuthError(res.error)); return false; }
+      form.reset();
+      history.replaceState(null, "", location.pathname);
+      showAccountMessage("Your new password is saved.");
+      return false;
+    }
+
+    async function accountSignOut() {
+      await accountClient.auth.signOut();
+      accountSession = null;
+      updateAccountButton();
+      closeAccountModal();
+    }
+
+    const ACCESS_LABELS = {
+      edu: "Free student access (.edu address)", chapter: "Free access as a Chambersburg AGO member",
+      approved_student: "Free student access", trial: "Free trial", subscriber: "Subscriber", manual: "Complimentary access"
+    };
+
+    async function renderAccountStatus() {
+      const box = document.getElementById("accountStatus");
+      box.classList.remove("account-status-ok");
+      box.textContent = "Checking your access…";
+      if (!accountSession) return;
+      document.getElementById("accountEmail").textContent = accountSession.user.email;
+      const res = await accountClient.from("profiles").select("access_reason, access_until").eq("id", accountSession.user.id).maybeSingle();
+      const p = res.data;
+      const active = p && p.access_reason !== "none" && (!p.access_until || new Date(p.access_until) > new Date());
+      if (active) {
+        box.classList.add("account-status-ok");
+        box.textContent = ACCESS_LABELS[p.access_reason] +
+          (p.access_until ? " until " + new Date(p.access_until).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) : "") + ".";
+      } else {
+        box.textContent = "Your account is ready. Free access for .edu addresses and chapter members, and the seven-day trial, are coming soon.";
+      }
+    }
+
+    document.addEventListener("keydown", function(e) {
+      if (e.key === "Escape" && !document.getElementById("accountModal").classList.contains("hidden")) closeAccountModal();
+    });
+
+    initAccounts();
     loadCatalog();
   </script>
 </body>
