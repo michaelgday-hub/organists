@@ -514,7 +514,7 @@
         <div class="header-pills">
           <button type="button" class="account-btn hidden" id="accountBtn" onclick="openAccountModal()">Sign in</button>
           <button type="button" class="access-badge" id="accessStatusBtn" onclick="openAccessModal()">
-            <span id="accessStatusText">🔒 Member / .edu Unlock</span>
+            <span id="accessStatusText">🔒 Unlock downloads</span>
           </button>
           <div class="status-pill" id="liveCounterPill">
             <span class="status-dot"></span>
@@ -600,7 +600,7 @@
               <li><strong>Tablet</strong>: narrow 6&nbsp;mm margins and large staves for a 12.9-inch iPad and <em>forScore</em>, with single-sided page turns.</li>
               <li><strong>Print</strong>: a 12&nbsp;mm inner gutter for double-sided printing and spiral or comb binding, so no bar is lost near the spine.</li>
             </ul>
-            Downloads are for chapter members, patrons and .edu students and faculty.</li>
+            Downloads are for chapter members, patrons, and organ students and teachers at schools and universities.</li>
           <li><strong>Free scan</strong>: a link to a scan of a historical printed edition (mostly 1650–1930) held by a library: IMSLP, Gallica (Bibliothèque nationale de France), HathiTrust, the Internet Archive, or European libraries via Europeana. These open on the library's own site and are free for everyone.</li>
         </ul>
         <p>Every score is public domain in the United States. A few free scans are modern typesettings that their editors released under an open licence; those cards say so.</p>
@@ -621,8 +621,9 @@
     <section id="view-membership" class="hidden">
       <div class="info-card">
         <h2>Access</h2>
-        <p>The free scans are open to everyone. Downloads of the engraved Tablet and Print PDFs are included for active members of the <strong>Chambersburg Chapter of the American Guild of Organists (AGO)</strong> and for organ students and faculty with an <strong>.edu</strong> address.</p>
-        <p>Chapter members receive the access code from the chapter. Students and faculty can unlock downloads with their .edu address using the <strong>Member / .edu Unlock</strong> button at the top of the page.</p>
+        <p>The free scans are open to everyone. Downloads of the engraved Tablet and Print PDFs are free for active members of the <strong>Chambersburg Chapter of the American Guild of Organists (AGO)</strong> and for organ students and teachers with a school or university email address (<code>.edu</code>, <code>.ac.uk</code> and other academic addresses, in any country).</p>
+        <p>To unlock downloads, use <strong>Sign in</strong> at the top of the page to create a free account: students and teachers with their academic address, chapter members with the address the chapter has for them. Downloads unlock as soon as you confirm your email. A student without a school address can ask for free access from their account page.</p>
+        <p>Chapter members can also still use the chapter access code for now.</p>
       </div>
       <div class="info-card" style="margin-top:0.85rem;">
         <h2>Contribute</h2>
@@ -638,7 +639,7 @@
         <div>
           <h2 class="modal-title" id="modalTitle">Unlock Score Downloads</h2>
           <p style="font-size:0.86rem; color:var(--ink-secondary); margin-top:0.2rem;">
-            Complimentary access is included for active Chambersburg AGO members and verified <code>.edu</code> students &amp; faculty.
+            Free for active Chambersburg AGO members and for organ students and teachers with a school or university email address.
           </p>
         </div>
         <button type="button" class="modal-close" aria-label="Close" onclick="closeAccessModal()">&times;</button>
@@ -660,12 +661,12 @@
         </div>
 
         <div class="gate-group">
-          <label class="gate-label" for="eduEmailInput">2. Academic <code>.edu</code> Email Address</label>
+          <label class="gate-label">2. Students, teachers and chapter members: a free account</label>
           <div class="gate-row">
-            <input type="email" id="eduEmailInput" class="gate-input" placeholder="yourname@university.edu" />
-            <button type="button" class="gate-submit" onclick="verifyEduEmail()">Verify .edu</button>
+            <button type="button" class="gate-submit" onclick="gateToAccount('signup')">Create account</button>
+            <button type="button" class="gate-submit" onclick="gateToAccount('signin')">Sign in</button>
           </div>
-          <p class="gate-hint">Instant complimentary access for organ students &amp; faculty.</p>
+          <p class="gate-hint">Sign up with your school or university address (<code>.edu</code>, <code>.ac.uk</code> and other academic addresses), or the address the Chambersburg chapter has for you. Downloads unlock once you confirm your email.</p>
         </div>
 
         <div class="gate-group">
@@ -700,8 +701,9 @@
       </form>
 
       <form id="paneSignup" class="account-pane hidden" onsubmit="return accountSignUp(event)">
-        <p class="gate-hint" style="margin:0;">Accounts are free for organ students with a <code>.edu</code> address and for
-          Chambersburg AGO members. Everyone else can try the library free for seven days.</p>
+        <p class="gate-hint" style="margin:0;">Accounts are free for organ students and teachers who sign up with their school or university
+          address (<code>.edu</code>, <code>.ac.uk</code> and other academic addresses) and for Chambersburg AGO members
+          who use the address the chapter has for them.</p>
         <label class="gate-label" for="signupEmail">Email</label>
         <input type="email" id="signupEmail" class="gate-input" autocomplete="email" required />
         <label class="gate-label" for="signupPassword">Password (at least 10 characters)</label>
@@ -733,6 +735,12 @@
       <div id="paneAccount" class="account-pane hidden">
         <p style="margin:0; font-size:0.9rem;">Signed in as <strong id="accountEmail"></strong></p>
         <div id="accountStatus" class="account-note"></div>
+        <form id="accessRequestForm" class="hidden" onsubmit="return accountRequestAccess(event)">
+          <label class="gate-label" for="accessRequestNote">A student without a school email address? Ask for free access:</label>
+          <textarea id="accessRequestNote" class="gate-input" rows="3" maxlength="1000" required
+            placeholder="Your school or teacher, and what you're studying" style="resize:vertical; font:inherit;"></textarea>
+          <div class="gate-row" style="margin-top:0.6rem;"><button type="submit" class="gate-submit">Ask for access</button></div>
+        </form>
         <div class="account-links">
           <button type="button" onclick="showAccountPane('newpw')">Change password</button>
           <button type="button" onclick="accountSignOut()">Sign out</button>
@@ -779,6 +787,8 @@
     let selectedSource = "ALL";
     let sortMode = "popular";
     let pendingPdfUrl = null;
+    let pendingPdfAfterSignIn = null;
+    let accountAccess = null;   // the signed-in account's profile, when it grants downloads now
 
     function getAccessState() {
       try {
@@ -790,11 +800,15 @@
 
     function isUnlocked() {
       const state = getAccessState();
-      return Boolean(state && state.granted);
+      return Boolean(accountAccess || (state && state.granted));
     }
 
     function updateAccessUI() {
-      const state = getAccessState();
+      let state = getAccessState();
+      if (accountAccess) {
+        state = { granted: true, badge: ACCESS_BADGES[accountAccess.access_reason] || "Account",
+                  detail: ACCESS_LABELS[accountAccess.access_reason] + " (" + accountSession.user.email + ")" };
+      }
       const btn = document.getElementById("accessStatusBtn");
       const text = document.getElementById("accessStatusText");
       const unlockedBox = document.getElementById("unlockedSummary");
@@ -819,7 +833,7 @@
         document.getElementById("unlockedLabel").textContent = "Active Access: " + state.detail;
       } else {
         btn.classList.remove("unlocked");
-        text.textContent = "🔒 Member / .edu Unlock";
+        text.textContent = "🔒 Unlock downloads";
         unlockedBox.classList.add("hidden");
         gateForms.classList.remove("hidden");
       }
@@ -868,17 +882,16 @@
       }
     }
 
-    function verifyEduEmail() {
-      const email = (document.getElementById("eduEmailInput").value || "").trim().toLowerCase();
-      if (!email.includes("@") || !email.endsWith(".edu")) {
-        showGateError("Please enter a valid academic email address ending in .edu.");
-        return;
-      }
-      grantAccess(".edu Academic", "Academic Access (" + email + ")");
+    function gateToAccount(pane) {
+      const url = pendingPdfUrl;
+      closeAccessModal();
+      pendingPdfAfterSignIn = url;
+      openAccountModal(pane);
     }
 
     function signOutAccess() {
       localStorage.removeItem(STORAGE_KEY);
+      if (accountAccess) { accountSignOut(); return; }
       updateAccessUI();
     }
 
@@ -1329,14 +1342,18 @@
       accountClient = client;
       document.getElementById("accountBtn").classList.remove("hidden");
       client.auth.onAuthStateChange(function(event, session) {
+        const changedUser = (accountSession && accountSession.user.id) !== (session && session.user.id);
         accountSession = session;
         updateAccountButton();
+        // supabase-js asks that no other Supabase calls are awaited inside this callback
+        if (changedUser || event === "SIGNED_OUT") setTimeout(loadAccountAccess, 0);
         if (event === "PASSWORD_RECOVERY") { openAccountModal("newpw"); }
         else if (event === "SIGNED_IN" && cameFromEmailLink()) { showConfirmedAccount(); }
       });
       const res = await client.auth.getSession();
       accountSession = res.data ? res.data.session : null;
       updateAccountButton();
+      if (accountSession) loadAccountAccess();
       if (accountSession && cameFromResetLink()) { history.replaceState(null, "", location.pathname); openAccountModal("newpw"); }
       else if (accountSession && cameFromEmailLink()) showConfirmedAccount();
       else if (ARRIVAL_HASH === "#signin") openAccountModal("signin");
@@ -1509,31 +1526,95 @@
     async function accountSignOut() {
       await accountClient.auth.signOut();
       accountSession = null;
+      accountAccess = null;
+      pendingPdfAfterSignIn = null;
       updateAccountButton();
+      updateAccessUI();
       closeAccountModal();
     }
 
     const ACCESS_LABELS = {
-      edu: "Free student access (.edu address)", chapter: "Free access as a Chambersburg AGO member",
+      edu: "Free access with your academic email address", chapter: "Free access as a Chambersburg AGO member",
       approved_student: "Free student access", trial: "Free trial", subscriber: "Subscriber", manual: "Complimentary access"
     };
+    const ACCESS_BADGES = {
+      edu: "Academic", chapter: "Chapter member", approved_student: "Student", trial: "Trial", subscriber: "Subscriber",
+      manual: "Complimentary"
+    };
+
+    function formatDate(d) {
+      return new Date(d).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
+    }
+
+    // read the signed-in account's access (row-level security returns only their own profile)
+    async function loadAccountAccess() {
+      let profile = null;
+      if (accountSession) {
+        const res = await accountClient.from("profiles").select("access_reason, access_until")
+          .eq("id", accountSession.user.id).maybeSingle();
+        profile = res.data || null;
+      }
+      const active = profile && profile.access_reason !== "none" &&
+        (!profile.access_until || new Date(profile.access_until) > new Date());
+      accountAccess = active ? profile : null;
+      updateAccessUI();
+      if (accountAccess && pendingPdfAfterSignIn) {
+        const url = pendingPdfAfterSignIn;
+        pendingPdfAfterSignIn = null;
+        closeAccountModal();
+        window.open(url, "_blank", "noopener");
+      }
+      return profile;
+    }
 
     async function renderAccountStatus() {
       const box = document.getElementById("accountStatus");
+      const form = document.getElementById("accessRequestForm");
       box.classList.remove("account-status-ok");
+      form.classList.add("hidden");
       box.textContent = "Checking your access…";
       if (!accountSession) return;
       document.getElementById("accountEmail").textContent = accountSession.user.email;
-      const res = await accountClient.from("profiles").select("access_reason, access_until").eq("id", accountSession.user.id).maybeSingle();
-      const p = res.data;
-      const active = p && p.access_reason !== "none" && (!p.access_until || new Date(p.access_until) > new Date());
-      if (active) {
+      const p = await loadAccountAccess();
+      if (accountAccess) {
         box.classList.add("account-status-ok");
         box.textContent = ACCESS_LABELS[p.access_reason] +
-          (p.access_until ? " until " + new Date(p.access_until).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) : "") + ".";
-      } else {
-        box.textContent = "Your account is ready. Free access for .edu addresses and chapter members, and the seven-day trial, are coming soon.";
+          (p.access_until ? " until " + formatDate(p.access_until) : "") + ". Score downloads are unlocked.";
+        return;
       }
+      let text = "";
+      if (p && p.access_reason === "chapter" && p.access_until) text = "Your chapter access ended on " + formatDate(p.access_until) + ". ";
+      else if (p && p.access_reason !== "none" && p.access_until) text = "Your free access ended on " + formatDate(p.access_until) + ". ";
+      text += "Score downloads are free for organ students and teachers with a school or university email address and for " +
+        "Chambersburg AGO members. A seven-day trial and subscriptions for everyone else are coming soon.";
+      box.textContent = text;
+      const req = await accountClient.from("access_requests").select("status, created_at")
+        .order("created_at", { ascending: false }).limit(1).maybeSingle();
+      if (req.data && req.data.status === "pending") {
+        box.textContent += " Your request for student access, sent " + formatDate(req.data.created_at) +
+          ", is waiting for review. Downloads unlock as soon as it is approved.";
+      } else {
+        if (req.data && req.data.status === "declined") box.textContent += " Your earlier request for student access wasn't approved.";
+        form.classList.remove("hidden");
+      }
+    }
+
+    async function accountRequestAccess(ev) {
+      ev.preventDefault();
+      const form = ev.target;
+      const note = document.getElementById("accessRequestNote").value.trim();
+      if (note.length < 3) { accountError("Please say a little about your studies."); return false; }
+      busy(form, true);
+      const res = await accountClient.from("access_requests").insert({ user_id: accountSession.user.id, note: note });
+      busy(form, false);
+      if (res.error) {
+        accountError(/duplicate|unique/i.test(res.error.message) ? "You already have a request waiting for review." : friendlyAuthError(res.error));
+        return false;
+      }
+      form.reset();
+      accountError("");
+      renderAccountStatus();
+      return false;
     }
 
     document.addEventListener("keydown", function(e) {
