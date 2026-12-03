@@ -623,6 +623,7 @@
         <h2>Access</h2>
         <p>The free scans are open to everyone. Downloads of the engraved Tablet and Print PDFs are free for active members of the <strong>Chambersburg Chapter of the American Guild of Organists (AGO)</strong> and for organ students and teachers with a school or university email address (<code>.edu</code>, <code>.ac.uk</code> and other academic addresses, in any country).</p>
         <p>To unlock downloads, use <strong>Sign in</strong> at the top of the page to create a free account: students and teachers with their academic address, chapter members with the address the chapter has for them. Downloads unlock as soon as you confirm your email. A student without a school address can ask for free access from their account page.</p>
+        <p>Everyone else can try the downloads free for seven days, with no card needed, and then subscribe for <strong>$45 a year</strong> or <strong>$5 a month</strong>. Subscriptions can be cancelled at any time; downloads continue to the end of the period paid for. Churches that pay for their organist's music can put the church's name on the receipts.</p>
         <p>Chapter members can also still use the chapter access code for now.</p>
       </div>
       <div class="info-card" style="margin-top:0.85rem;">
@@ -670,10 +671,12 @@
         </div>
 
         <div class="gate-group">
-          <label class="gate-label">3. Everyone else</label>
-          <a id="subscribeLink" class="gate-sub-btn" href="#" onclick="showFreeScans(event)">
-            Browse the free library scans &rarr;
-          </a>
+          <label class="gate-label">3. Everyone else: try it free for seven days</label>
+          <div class="gate-row">
+            <button type="button" class="gate-submit" onclick="gateToAccount('signup')">Start a free trial</button>
+          </div>
+          <p class="gate-hint">No card needed. After the trial, $45 a year or $5 a month. The free library scans stay open to everyone:
+            <a href="#" onclick="showFreeScans(event)">browse them</a>.</p>
         </div>
 
         <p id="gateError" class="gate-error hidden"></p>
@@ -703,7 +706,8 @@
       <form id="paneSignup" class="account-pane hidden" onsubmit="return accountSignUp(event)">
         <p class="gate-hint" style="margin:0;">Accounts are free for organ students and teachers who sign up with their school or university
           address (<code>.edu</code>, <code>.ac.uk</code> and other academic addresses) and for Chambersburg AGO members
-          who use the address the chapter has for them.</p>
+          who use the address the chapter has for them. Everyone else can try the library free for seven days, then
+          subscribe for $45 a year or $5 a month.</p>
         <label class="gate-label" for="signupEmail">Email</label>
         <input type="email" id="signupEmail" class="gate-input" autocomplete="email" required />
         <label class="gate-label" for="signupPassword">Password (at least 10 characters)</label>
@@ -735,6 +739,26 @@
       <div id="paneAccount" class="account-pane hidden">
         <p style="margin:0; font-size:0.9rem;">Signed in as <strong id="accountEmail"></strong></p>
         <div id="accountStatus" class="account-note"></div>
+        <div id="planBox" class="hidden">
+          <div id="trialRow">
+            <div class="gate-row" style="margin-top:0.8rem;">
+              <button type="button" class="gate-submit" onclick="accountStartTrial(this)">Start my free 7-day trial</button>
+            </div>
+            <p class="gate-hint">No card needed. One trial per account.</p>
+          </div>
+          <label class="gate-label" id="subscribeLabel">Subscribe</label>
+          <div class="gate-row">
+            <button type="button" class="gate-submit" onclick="accountSubscribe('year', this)">$45 a year</button>
+            <button type="button" class="gate-submit" style="background:#fff; color:var(--ink); border:1px solid #D9CFB8;" onclick="accountSubscribe('month', this)">$5 a month</button>
+          </div>
+          <p class="gate-hint">The yearly plan saves $15. Cancel any time: downloads continue to the end of the period you paid for. Payments are handled by Stripe.</p>
+        </div>
+        <div id="manageBox" class="hidden">
+          <div class="gate-row" style="margin-top:0.8rem;">
+            <button type="button" class="gate-submit" onclick="accountManage(this)">Manage subscription</button>
+          </div>
+          <p class="gate-hint">Change plan, update your card, see receipts or cancel.</p>
+        </div>
         <form id="accessRequestForm" class="hidden" onsubmit="return accountRequestAccess(event)">
           <label class="gate-label" for="accessRequestNote">A student without a school email address? Ask for free access:</label>
           <textarea id="accessRequestNote" class="gate-input" rows="3" maxlength="1000" required
@@ -886,7 +910,7 @@
       const url = pendingPdfUrl;
       closeAccessModal();
       pendingPdfAfterSignIn = url;
-      openAccountModal(pane);
+      openAccountModal(accountSession ? "account" : pane);
     }
 
     function signOutAccess() {
@@ -1356,6 +1380,11 @@
       if (accountSession) loadAccountAccess();
       if (accountSession && cameFromResetLink()) { history.replaceState(null, "", location.pathname); openAccountModal("newpw"); }
       else if (accountSession && cameFromEmailLink()) showConfirmedAccount();
+      else if (/account=(subscribed|subscribe|open)/.test(ARRIVAL_URL)) {
+        justSubscribed = /account=subscribed/.test(ARRIVAL_URL);
+        history.replaceState(null, "", location.pathname);
+        openAccountModal(accountSession ? "account" : "signin");
+      }
       else if (ARRIVAL_HASH === "#signin") openAccountModal("signin");
     }
 
@@ -1550,7 +1579,8 @@
     async function loadAccountAccess() {
       let profile = null;
       if (accountSession) {
-        const res = await accountClient.from("profiles").select("access_reason, access_until")
+        const res = await accountClient.from("profiles")
+          .select("access_reason, access_until, trial_used_at, stripe_status, stripe_customer_id")
           .eq("id", accountSession.user.id).maybeSingle();
         profile = res.data || null;
       }
@@ -1567,36 +1597,101 @@
       return profile;
     }
 
-    async function renderAccountStatus() {
+    let justSubscribed = false;
+
+    async function renderAccountStatus(attempt) {
       const box = document.getElementById("accountStatus");
       const form = document.getElementById("accessRequestForm");
+      const planBox = document.getElementById("planBox");
+      const manageBox = document.getElementById("manageBox");
       box.classList.remove("account-status-ok");
-      form.classList.add("hidden");
-      box.textContent = "Checking your access…";
+      [form, planBox, manageBox].forEach(function(el) { el.classList.add("hidden"); });
+      if (!attempt) box.textContent = "Checking your access…";
       if (!accountSession) return;
       document.getElementById("accountEmail").textContent = accountSession.user.email;
       const p = await loadAccountAccess();
-      if (accountAccess) {
-        box.classList.add("account-status-ok");
-        box.textContent = ACCESS_LABELS[p.access_reason] +
-          (p.access_until ? " until " + formatDate(p.access_until) : "") + ". Score downloads are unlocked.";
+
+      // back from Stripe: the webhook usually arrives within a few seconds
+      if (justSubscribed && !(accountAccess && accountAccess.access_reason === "subscriber")) {
+        box.textContent = "Thank you! Your subscription is being set up. This takes a few seconds…";
+        if ((attempt || 0) < 15) { setTimeout(function() { renderAccountStatus((attempt || 0) + 1); }, 2000); return; }
+        box.textContent = "Thank you! Your payment went through, but your account hasn't been updated yet. " +
+          "Please reload the page in a minute. If downloads are still locked, reply to your receipt email.";
         return;
       }
+      justSubscribed = false;
+
+      if (accountAccess) {
+        const r = p.access_reason;
+        box.classList.add("account-status-ok");
+        if (r === "subscriber") {
+          box.textContent = "Thank you for subscribing. Score downloads are unlocked.";
+          manageBox.classList.remove("hidden");
+        } else if (r === "trial") {
+          box.textContent = "Free trial until " + formatDate(p.access_until) + ". Score downloads are unlocked. " +
+            "To keep them after the trial, subscribe at any time:";
+          document.getElementById("trialRow").classList.add("hidden");
+          document.getElementById("subscribeLabel").textContent = "Subscribe";
+          planBox.classList.remove("hidden");
+        } else {
+          box.textContent = ACCESS_LABELS[r] + (p.access_until ? " until " + formatDate(p.access_until) : "") +
+            ". Score downloads are unlocked.";
+        }
+        return;
+      }
+
       let text = "";
-      if (p && p.access_reason === "chapter" && p.access_until) text = "Your chapter access ended on " + formatDate(p.access_until) + ". ";
+      if (p && p.access_reason === "trial") text = "Your free trial ended on " + formatDate(p.access_until) + ". ";
+      else if (p && p.access_reason === "subscriber") text = "Your subscription has ended. ";
+      else if (p && p.access_reason === "chapter" && p.access_until) text = "Your chapter access ended on " + formatDate(p.access_until) + ". ";
       else if (p && p.access_reason !== "none" && p.access_until) text = "Your free access ended on " + formatDate(p.access_until) + ". ";
       text += "Score downloads are free for organ students and teachers with a school or university email address and for " +
-        "Chambersburg AGO members. A seven-day trial and subscriptions for everyone else are coming soon.";
+        "Chambersburg AGO members. Everyone else can " + (p && p.trial_used_at ? "subscribe:" : "try them free for seven days, then subscribe:");
       box.textContent = text;
+      document.getElementById("trialRow").classList.toggle("hidden", Boolean(p && p.trial_used_at));
+      document.getElementById("subscribeLabel").textContent = p && p.trial_used_at ? "Subscribe" : "Or subscribe now";
+      planBox.classList.remove("hidden");
+      if (p && p.stripe_customer_id) manageBox.classList.remove("hidden");
+
       const req = await accountClient.from("access_requests").select("status, created_at")
         .order("created_at", { ascending: false }).limit(1).maybeSingle();
       if (req.data && req.data.status === "pending") {
-        box.textContent += " Your request for student access, sent " + formatDate(req.data.created_at) +
-          ", is waiting for review. Downloads unlock as soon as it is approved.";
+        box.textContent += " (Your request for student access, sent " + formatDate(req.data.created_at) +
+          ", is waiting for review. Downloads unlock as soon as it is approved.)";
       } else {
-        if (req.data && req.data.status === "declined") box.textContent += " Your earlier request for student access wasn't approved.";
         form.classList.remove("hidden");
       }
+    }
+
+    async function accountStartTrial(btn) {
+      btn.disabled = true;
+      const res = await accountClient.rpc("start_trial");
+      btn.disabled = false;
+      if (res.error) { accountError(res.error.message); return; }
+      accountError("");
+      await renderAccountStatus();
+    }
+
+    // ask a server function for a Stripe page, then go there
+    async function goToStripe(fn, body, btn, fallback) {
+      btn.disabled = true;
+      accountError("");
+      const res = await accountClient.functions.invoke(fn, { body: body });
+      if (res.data && res.data.url) { location.href = res.data.url; return; }
+      btn.disabled = false;
+      let msg = fallback;
+      try { const j = await res.error.context.json(); if (j && j.error) msg = j.error; } catch (e) {}
+      accountError(msg);
+    }
+
+    function accountSubscribe(plan, btn) {
+      goToStripe("create-checkout", { plan: plan, return_url: location.origin + location.pathname }, btn,
+        "The payment page couldn't be opened. Please try again in a moment.");
+    }
+
+    function accountManage(btn) {
+      goToStripe("customer-portal", { return_url: location.origin + location.pathname }, btn,
+        "The subscription page couldn't be opened. Please try again in a moment.");
     }
 
     async function accountRequestAccess(ev) {
