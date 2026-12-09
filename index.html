@@ -639,6 +639,13 @@
       <div class="info-card">
         <h2>Custom transcriptions</h2>
         <p>Don't see a piece in the library? Ask for a three-staff edition with registrations and piston changes written for your instrument. Typical price: <strong>$149&ndash;$249</strong>. The price is confirmed before any work starts, and nothing is charged by sending this form.</p>
+        <p>Most "organ" arrangements for sale are piano scores with a bass line added. These are written for the organ:</p>
+        <ul>
+          <li><strong>Held notes are written out.</strong> An organ has no sustain pedal: a note sounds only while a finger or foot holds it, so the arrangement keeps the harmony under the hands instead of relying on a pedal.</li>
+          <li><strong>Two manuals and pedal.</strong> The melody, accompaniment and bass are spread across the keyboards and the pedalboard, so a solo line can sing out on its own manual.</li>
+          <li><strong>Three staves</strong>, with the pedal part on its own staff, as organists expect to read it.</li>
+          <li><strong>Registrations and piston changes</strong> for your stoplist, marked where they happen.</li>
+        </ul>
         <p>We can take on public-domain music. For music under copyright, you need written permission from the rights holder first.</p>
         <form id="commissionForm" onsubmit="return commissionSubmit(event)">
           <label class="gate-label" for="cName">Your name</label>
@@ -647,8 +654,34 @@
           <input id="cWork" class="gate-input" required maxlength="200" />
           <label class="gate-label" for="cLink">Link to a recording or score (optional)</label>
           <input id="cLink" class="gate-input" type="url" maxlength="300" />
+          <label class="gate-label" for="cSource">What should it be arranged from?</label>
+          <select id="cSource" class="gate-input" required>
+            <option value="">Choose one</option>
+            <option>Piano score</option>
+            <option>Choral or hymn score (SATB)</option>
+            <option>Orchestral or instrumental score</option>
+            <option>An older organ edition that needs a new layout</option>
+            <option>Recording only</option>
+            <option>Something else (say in the notes)</option>
+          </select>
           <label class="gate-label" for="cManuals">Number of manuals</label>
           <input id="cManuals" class="gate-input" type="number" min="1" max="7" required />
+          <label class="gate-label" for="cPedal">Pedalboard</label>
+          <select id="cPedal" class="gate-input" required>
+            <option value="">Choose one</option>
+            <option>Full pedalboard (30 or 32 notes)</option>
+            <option>Short pedalboard (fewer than 30 notes)</option>
+            <option>No pedals, or manuals only please</option>
+          </select>
+          <label class="gate-label" for="cLevel">How hard should it be?</label>
+          <select id="cLevel" class="gate-input" required>
+            <option value="">Choose one</option>
+            <option>Easy: simple pedal, few changes</option>
+            <option>Moderate</option>
+            <option>Advanced</option>
+          </select>
+          <label class="gate-label" for="cUse">Where it will be played (optional)</label>
+          <input id="cUse" class="gate-input" maxlength="200" placeholder="Prelude, offertory, wedding, recital..." />
           <label class="gate-label" for="cPistons">General and divisional pistons</label>
           <input id="cPistons" class="gate-input" maxlength="200" />
           <label class="gate-label" for="cStops">Stoplist (or say that you will attach it)</label>
@@ -879,7 +912,7 @@
     // A payment page that accepts one-time tips (for example a Stripe Payment Link). No tip prompt while empty.
     const TIP_URL = "";
     // An address that receives mail. Turns on the custom-transcription request form. Off while empty.
-    const CONTACT_EMAIL = "";
+    const CONTACT_EMAIL = "library@organists.org";
     // Set to true only when (1) the yearly Stripe price is $29, (2) the account server functions are live and
     // (3) the catalog holds at least one premium edition.
     const MEMBERSHIP_OPEN = false;
@@ -1051,7 +1084,8 @@
     function commissionText() {
       const v = function(id) { return document.getElementById(id).value.trim(); };
       return ["Name: " + v("cName"), "Work and composer: " + v("cWork"), "Recording or score: " + v("cLink"),
-              "Manuals: " + v("cManuals"), "Pistons: " + v("cPistons"), "Stoplist:", v("cStops"), "Notes: " + v("cNotes"),
+              "Arrange from: " + v("cSource"), "Manuals: " + v("cManuals"), "Pedalboard: " + v("cPedal"),
+              "Difficulty: " + v("cLevel"), "Use: " + v("cUse"), "Pistons: " + v("cPistons"), "Stoplist:", v("cStops"), "Notes: " + v("cNotes"),
               "I confirm the work is public domain, or that I have written permission to have it arranged."].join("\n");
     }
 
