@@ -366,6 +366,19 @@
     }
     .info-card ul { padding-left: 1.25rem; }
     .hidden { display: none !important; }
+    body.m-free [data-model="sub"], body.m-sub [data-model="free"] { display: none !important; }
+    .badge-new { background: var(--accent-amethyst-soft); color: var(--accent-amethyst); }
+    .preview-row { display: flex; gap: 0.7rem; flex-wrap: wrap; align-items: center; margin-top: 0.5rem; font-size: 0.84rem; }
+    .preview-row audio { height: 32px; max-width: 100%; }
+    .tip-banner {
+      position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); width: min(560px, calc(100% - 2rem));
+      background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: var(--radius-lg);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.16); padding: 0.9rem 1.1rem; z-index: 900; font-size: 0.88rem;
+    }
+    .tip-banner .gate-row { margin-top: 0.6rem; flex-wrap: wrap; align-items: center; }
+    .tip-banner a.gate-submit { text-decoration: none; }
+    #commissionForm .gate-input { width: 100%; font: inherit; font-size: 0.9rem; }
+    #commissionForm .gate-label { margin-top: 0.7rem; }
     .account-btn {
       border: 1px solid var(--accent-sapphire);
       background: var(--accent-sapphire-soft);
@@ -527,6 +540,7 @@
         <button class="tab-btn active" data-view="catalog">Score Catalog</button>
         <button class="tab-btn" data-view="guide">About the Scores</button>
         <button class="tab-btn" data-view="membership">Membership &amp; Contribute</button>
+        <button class="tab-btn hidden" data-view="commission" data-needs="contact">Custom Transcriptions</button>
       </nav>
     </div>
   </header>
@@ -586,6 +600,8 @@
         <button id="resetBtn" class="tab-btn hidden" style="padding: 0.25rem 0.6rem; font-size: 0.8rem;">Reset filters</button>
       </div>
 
+      <p class="gate-hint hidden" data-needs="contact" style="margin-bottom:0.8rem;">Don't see a piece?
+        <a href="#" onclick="document.querySelector('[data-view=commission]').click(); return false;">Ask for a custom transcription</a>.</p>
       <div class="score-grid" id="scoreGrid"></div>
       <div id="loadMoreWrap" class="hidden" style="text-align:center;margin-top:1.25rem;"><button id="loadMoreBtn" type="button" class="chip" style="padding:0.65rem 1.35rem;font-weight:600;">Load more scores</button></div>
     </section>
@@ -600,7 +616,8 @@
               <li><strong>Tablet</strong>: narrow 6&nbsp;mm margins and large staves for a 12.9-inch iPad and <em>forScore</em>, with single-sided page turns.</li>
               <li><strong>Print</strong>: a 12&nbsp;mm inner gutter for double-sided printing and spiral or comb binding, so no bar is lost near the spine.</li>
             </ul>
-            Downloads are for chapter members, patrons, and organ students and teachers at schools and universities.</li>
+            <span data-model="sub">Downloads are for chapter members, patrons, and organ students and teachers at schools and universities.</span>
+            <span data-model="free">Engravings in the archive are free to download. New editions are marked and are for members.</span></li>
           <li><strong>Free scan</strong>: a link to a scan of a historical printed edition (mostly 1650–1930) held by a library: IMSLP, Gallica (Bibliothèque nationale de France), HathiTrust, the Internet Archive, or European libraries via Europeana. These open on the library's own site and are free for everyone.</li>
         </ul>
         <p>Every score is public domain in the United States. A few free scans are modern typesettings that their editors released under an open licence; those cards say so.</p>
@@ -618,12 +635,53 @@
       </div>
     </section>
 
+    <section id="view-commission" class="hidden">
+      <div class="info-card">
+        <h2>Custom transcriptions</h2>
+        <p>Don't see a piece in the library? Ask for a three-staff edition with registrations and piston changes written for your instrument. Typical price: <strong>$149&ndash;$249</strong>. The price is confirmed before any work starts, and nothing is charged by sending this form.</p>
+        <p>We can take on public-domain music. For music under copyright, you need written permission from the rights holder first.</p>
+        <form id="commissionForm" onsubmit="return commissionSubmit(event)">
+          <label class="gate-label" for="cName">Your name</label>
+          <input id="cName" class="gate-input" required maxlength="100" />
+          <label class="gate-label" for="cWork">Work and composer</label>
+          <input id="cWork" class="gate-input" required maxlength="200" />
+          <label class="gate-label" for="cLink">Link to a recording or score (optional)</label>
+          <input id="cLink" class="gate-input" type="url" maxlength="300" />
+          <label class="gate-label" for="cManuals">Number of manuals</label>
+          <input id="cManuals" class="gate-input" type="number" min="1" max="7" required />
+          <label class="gate-label" for="cPistons">General and divisional pistons</label>
+          <input id="cPistons" class="gate-input" maxlength="200" />
+          <label class="gate-label" for="cStops">Stoplist (or say that you will attach it)</label>
+          <textarea id="cStops" class="gate-input" rows="6" maxlength="6000" required></textarea>
+          <label class="gate-label" for="cNotes">Date needed and other notes (optional)</label>
+          <textarea id="cNotes" class="gate-input" rows="3" maxlength="1500"></textarea>
+          <label style="display:flex; gap:0.5rem; margin-top:0.8rem; font-size:0.86rem;"><input type="checkbox" required />
+            <span>This work is in the public domain, or I have written permission to have it arranged.</span></label>
+          <div class="gate-row" style="margin-top:0.9rem; flex-wrap:wrap;">
+            <button type="submit" class="gate-submit">Write the email</button>
+            <button type="button" class="gate-submit" onclick="commissionCopy(this)">Copy the request</button>
+          </div>
+          <p class="gate-hint" id="commissionHint"></p>
+        </form>
+      </div>
+    </section>
+
     <section id="view-membership" class="hidden">
       <div class="info-card">
         <h2>Access</h2>
+        <div data-model="free">
+          <p>The free scans and the engraved Tablet and Print PDFs in the archive are free to download. No account is needed.</p>
+          <p>Newly engraved editions are marked <strong>New edition</strong>. They are free for active members of the <strong>Chambersburg Chapter of the American Guild of Organists (AGO)</strong> and for organ students and teachers with a school or university email address.</p>
+          <p data-needs="membership" class="hidden">Everyone else can try them free for seven days, with no card needed, and then join for <strong>$29 a year</strong>. See the <a href="legal.html">terms, privacy and refund policy</a>.</p>
+          <p data-needs="no-membership">Membership for everyone else is not open yet.</p>
+          <p data-needs="church" class="hidden"><strong>Churches and schools:</strong> shared access for your organists and substitutes is $79 a year. <a id="churchLink" href="#">Ask about a licence</a>.</p>
+        </div>
+        <div data-model="sub">
         <p>The free scans are open to everyone. Downloads of the engraved Tablet and Print PDFs are free for active members of the <strong>Chambersburg Chapter of the American Guild of Organists (AGO)</strong> and for organ students and teachers with a school or university email address (<code>.edu</code>, <code>.ac.uk</code> and other academic addresses, in any country).</p>
         <p>To unlock downloads, use <strong>Sign in</strong> at the top of the page to create a free account: students and teachers with their academic address, chapter members with the address the chapter has for them. Downloads unlock as soon as you confirm your email. A student without a school address can ask for free access from their account page.</p>
+        <p>Everyone else can try the downloads free for seven days, with no card needed, and then subscribe for <strong>$45 a year</strong> or <strong>$5 a month</strong>. Subscriptions can be cancelled at any time; downloads continue to the end of the period paid for. Churches that pay for their organist's music can put the church's name on the receipts. See the <a href="legal.html">terms, privacy and refund policy</a>.</p>
         <p>Chapter members can also still use the chapter access code for now.</p>
+        </div>
       </div>
       <div class="info-card" style="margin-top:0.85rem;">
         <h2>Contribute</h2>
@@ -637,9 +695,9 @@
     <div class="modal-card">
       <div class="modal-header">
         <div>
-          <h2 class="modal-title" id="modalTitle">Unlock Score Downloads</h2>
+          <h2 class="modal-title" id="modalTitle">Unlock Downloads</h2>
           <p style="font-size:0.86rem; color:var(--ink-secondary); margin-top:0.2rem;">
-            Free for active Chambersburg AGO members and for organ students and teachers with a school or university email address.
+            <span data-model="free">New editions are free</span><span data-model="sub">Free</span> for active Chambersburg AGO members and for organ students and teachers with a school or university email address.
           </p>
         </div>
         <button type="button" class="modal-close" aria-label="Close" onclick="closeAccessModal()">&times;</button>
@@ -651,7 +709,7 @@
       </div>
 
       <div id="gateForms">
-        <div class="gate-group" style="border-top:none; padding-top:0; margin-top:0.25rem;">
+        <div class="gate-group" data-model="sub" style="border-top:none; padding-top:0; margin-top:0.25rem;">
           <label class="gate-label" for="memberCodeInput">1. Chambersburg AGO or Patron Code</label>
           <div class="gate-row">
             <input type="text" id="memberCodeInput" class="gate-input" placeholder="Enter chapter access code" autocomplete="off" />
@@ -661,7 +719,7 @@
         </div>
 
         <div class="gate-group">
-          <label class="gate-label">2. Students, teachers and chapter members: a free account</label>
+          <label class="gate-label">Students, teachers and chapter members: a free account</label>
           <div class="gate-row">
             <button type="button" class="gate-submit" onclick="gateToAccount('signup')">Create account</button>
             <button type="button" class="gate-submit" onclick="gateToAccount('signin')">Sign in</button>
@@ -669,11 +727,21 @@
           <p class="gate-hint">Sign up with your school or university address (<code>.edu</code>, <code>.ac.uk</code> and other academic addresses), or the address the Chambersburg chapter has for you. Downloads unlock once you confirm your email.</p>
         </div>
 
-        <div class="gate-group">
-          <label class="gate-label">3. Everyone else</label>
-          <a id="subscribeLink" class="gate-sub-btn" href="#" onclick="showFreeScans(event)">
-            Browse the free library scans &rarr;
-          </a>
+        <div class="gate-group" data-model="free">
+          <div data-needs="membership" class="hidden">
+            <label class="gate-label">Everyone else: seven days free, then $29 a year</label>
+            <div class="gate-row"><button type="button" class="gate-submit" onclick="gateToAccount('signup')">Start a free trial</button></div>
+          </div>
+          <p class="gate-hint">The archive is free for everyone. <a href="#" onclick="closeAccessModal(); return false;">Back to the catalog</a>.</p>
+        </div>
+
+        <div class="gate-group" data-model="sub">
+          <label class="gate-label">Everyone else: try it free for seven days</label>
+          <div class="gate-row">
+            <button type="button" class="gate-submit" onclick="gateToAccount('signup')">Start a free trial</button>
+          </div>
+          <p class="gate-hint">No card needed. After the trial, $45 a year or $5 a month. The free library scans stay open to everyone:
+            <a href="#" onclick="showFreeScans(event)">browse them</a>.</p>
         </div>
 
         <p id="gateError" class="gate-error hidden"></p>
@@ -701,9 +769,12 @@
       </form>
 
       <form id="paneSignup" class="account-pane hidden" onsubmit="return accountSignUp(event)">
-        <p class="gate-hint" style="margin:0;">Accounts are free for organ students and teachers who sign up with their school or university
+        <p class="gate-hint" data-model="free" style="margin:0;">The archive needs no account. An account is for the new editions: free for
+          organ students and teachers with a school or university address and for Chambersburg AGO members.</p>
+        <p class="gate-hint" data-model="sub" style="margin:0;">Accounts are free for organ students and teachers who sign up with their school or university
           address (<code>.edu</code>, <code>.ac.uk</code> and other academic addresses) and for Chambersburg AGO members
-          who use the address the chapter has for them.</p>
+          who use the address the chapter has for them. Everyone else can try the library free for seven days, then
+          subscribe for $45 a year or $5 a month.</p>
         <label class="gate-label" for="signupEmail">Email</label>
         <input type="email" id="signupEmail" class="gate-input" autocomplete="email" required />
         <label class="gate-label" for="signupPassword">Password (at least 10 characters)</label>
@@ -711,6 +782,7 @@
         <label class="gate-label" for="signupPassword2">Password again</label>
         <input type="password" id="signupPassword2" class="gate-input" autocomplete="new-password" minlength="10" required />
         <div id="turnstileBox"></div>
+        <p class="gate-hint">By creating an account you agree to the <a href="legal.html#terms" target="_blank">terms</a> and <a href="legal.html#privacy" target="_blank">privacy policy</a>.</p>
         <div class="gate-row" style="margin-top:0.9rem;"><button type="submit" class="gate-submit">Create account</button></div>
         <div class="account-links"><button type="button" onclick="showAccountPane('signin')">I already have an account</button></div>
       </form>
@@ -735,6 +807,26 @@
       <div id="paneAccount" class="account-pane hidden">
         <p style="margin:0; font-size:0.9rem;">Signed in as <strong id="accountEmail"></strong></p>
         <div id="accountStatus" class="account-note"></div>
+        <div id="planBox" class="hidden">
+          <div id="trialRow">
+            <div class="gate-row" style="margin-top:0.8rem;">
+              <button type="button" class="gate-submit" onclick="accountStartTrial(this)">Start my free 7-day trial</button>
+            </div>
+            <p class="gate-hint">No card needed. One trial per account.</p>
+          </div>
+          <label class="gate-label" id="subscribeLabel">Subscribe</label>
+          <div class="gate-row">
+            <button type="button" class="gate-submit" onclick="accountSubscribe('year', this)"><span data-model="sub">$45 a year</span><span data-model="free">$29 a year</span></button>
+            <button type="button" class="gate-submit" data-model="sub" style="background:#fff; color:var(--ink); border:1px solid #D9CFB8;" onclick="accountSubscribe('month', this)">$5 a month</button>
+          </div>
+          <p class="gate-hint"><span data-model="sub">The yearly plan saves $15. </span>Renews automatically until you cancel. Cancel any time: downloads continue to the end of the period you paid for. Payments are handled by Stripe. <a href="legal.html#terms" target="_blank">Terms</a> &middot; <a href="legal.html#refunds" target="_blank">Refunds</a></p>
+        </div>
+        <div id="manageBox" class="hidden">
+          <div class="gate-row" style="margin-top:0.8rem;">
+            <button type="button" class="gate-submit" onclick="accountManage(this)">Manage subscription</button>
+          </div>
+          <p class="gate-hint">Change plan, update your card, see receipts or cancel.</p>
+        </div>
         <form id="accessRequestForm" class="hidden" onsubmit="return accountRequestAccess(event)">
           <label class="gate-label" for="accessRequestNote">A student without a school email address? Ask for free access:</label>
           <textarea id="accessRequestNote" class="gate-input" rows="3" maxlength="1000" required
@@ -756,9 +848,19 @@
     </div>
   </div>
 
+  <div id="tipBanner" class="tip-banner hidden" role="status">
+    <strong>Enjoying the free edition?</strong> A tip helps pay for hosting and new engravings. Tips are not tax-deductible.
+    <div class="gate-row">
+      <a id="tipLink" class="gate-submit" href="#" target="_blank" rel="noopener">Leave a tip</a>
+      <button type="button" class="chip" onclick="document.getElementById('tipBanner').classList.add('hidden')">No thanks</button>
+    </div>
+  </div>
+
   <footer>
     <div class="container">
       organists.org &middot; Public Organ Library &middot; Preserved for Liturgical &amp; Educational Use
+      <div style="margin-top:0.4rem;"><a href="library/" style="color:inherit;">Browse by composer</a></div>
+      <div style="margin-top:0.4rem;"><a href="legal.html#terms" style="color:inherit;">Terms</a> &middot; <a href="legal.html#privacy" style="color:inherit;">Privacy</a> &middot; <a href="legal.html#refunds" style="color:inherit;">Refunds</a></div>
     </div>
   </footer>
 
@@ -769,6 +871,18 @@
     // put your GoatCounter site code here, e.g. "organists" for https://organists.goatcounter.com.
     const GOATCOUNTER_CODE = "organlibrary";
     const STORAGE_KEY = "organists_library_access_v1";
+
+    // ---------- Access model and revenue features ----------
+    // true:  the engraved archive downloads freely; only catalog entries marked "tier": "premium" need an account.
+    // false: every engraved PDF needs an account with access (the earlier subscription model).
+    const FREE_ARCHIVE = true;
+    // A payment page that accepts one-time tips (for example a Stripe Payment Link). No tip prompt while empty.
+    const TIP_URL = "";
+    // An address that receives mail. Turns on the custom-transcription request form. Off while empty.
+    const CONTACT_EMAIL = "";
+    // Set to true only when (1) the yearly Stripe price is $29, (2) the account server functions are live and
+    // (3) the catalog holds at least one premium edition.
+    const MEMBERSHIP_OPEN = false;
     // Accounts (Supabase). Off while empty. The URL and the "anon public" key from the Supabase
     // dashboard (Project Settings -> API) are meant to be public; never put the service_role key here.
     const ARRIVAL_HASH = location.hash;
@@ -795,6 +909,27 @@
         return JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
       } catch (e) {
         return null;
+      }
+    }
+
+    function premiumCount() {
+      return scores.filter(function(s) { return s.premium; }).length;
+    }
+
+    function membershipOpen() {
+      return FREE_ARCHIVE && MEMBERSHIP_OPEN && premiumCount() > 0;
+    }
+
+    function applyModel() {
+      document.body.classList.add(FREE_ARCHIVE ? "m-free" : "m-sub");
+      const premium = premiumCount() > 0;
+      document.getElementById("accessStatusBtn").classList.toggle("hidden", FREE_ARCHIVE && !premium);
+      document.querySelectorAll("[data-needs='membership']").forEach(function(el) { el.classList.toggle("hidden", !membershipOpen()); });
+      document.querySelectorAll("[data-needs='no-membership']").forEach(function(el) { el.classList.toggle("hidden", membershipOpen()); });
+      document.querySelectorAll("[data-needs='contact']").forEach(function(el) { el.classList.toggle("hidden", !CONTACT_EMAIL); });
+      document.querySelectorAll("[data-needs='church']").forEach(function(el) { el.classList.toggle("hidden", !(CONTACT_EMAIL && membershipOpen())); });
+      if (CONTACT_EMAIL) {
+        document.getElementById("churchLink").href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("Church or school licence");
       }
     }
 
@@ -836,6 +971,14 @@
         text.textContent = "🔒 Unlock downloads";
         unlockedBox.classList.add("hidden");
         gateForms.classList.remove("hidden");
+      }
+
+      if (FREE_ARCHIVE) {
+        // shared access codes do not open the new editions: those need a signed-in account
+        btn.classList.toggle("unlocked", Boolean(accountAccess));
+        text.textContent = accountAccess ? "✓ New editions" : "🔒 New editions";
+        unlockedBox.classList.toggle("hidden", !accountAccess);
+        gateForms.classList.toggle("hidden", Boolean(accountAccess));
       }
 
       if (scores.length > 0) {
@@ -886,7 +1029,7 @@
       const url = pendingPdfUrl;
       closeAccessModal();
       pendingPdfAfterSignIn = url;
-      openAccountModal(pane);
+      openAccountModal(accountSession ? "account" : pane);
     }
 
     function signOutAccess() {
@@ -905,14 +1048,60 @@
       renderScores();
     }
 
+    function commissionText() {
+      const v = function(id) { return document.getElementById(id).value.trim(); };
+      return ["Name: " + v("cName"), "Work and composer: " + v("cWork"), "Recording or score: " + v("cLink"),
+              "Manuals: " + v("cManuals"), "Pistons: " + v("cPistons"), "Stoplist:", v("cStops"), "Notes: " + v("cNotes"),
+              "I confirm the work is public domain, or that I have written permission to have it arranged."].join("\n");
+    }
+
+    function commissionSubmit(e) {
+      e.preventDefault();
+      const body = encodeURIComponent(commissionText());
+      const hint = document.getElementById("commissionHint");
+      if (body.length > 1800) {   // long mailto links are cut off by some mail programs
+        hint.textContent = "This request is too long to open as an email. Use \"Copy the request\" and paste it into a message to " + CONTACT_EMAIL + ".";
+        return false;
+      }
+      hint.textContent = "Your mail program should open. If it doesn't, copy the request and email it to " + CONTACT_EMAIL + ".";
+      location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("Custom transcription request") + "&body=" + body;
+      return false;
+    }
+
+    function commissionCopy(btn) {
+      if (!document.getElementById("commissionForm").reportValidity()) return;
+      const hint = document.getElementById("commissionHint");
+      navigator.clipboard.writeText(commissionText()).then(
+        function() { hint.textContent = "Copied. Paste it into an email to " + CONTACT_EMAIL + "."; },
+        function() { hint.textContent = "Copying isn't available in this browser."; });
+    }
+
     function goToMembership(e) {
       e.preventDefault();
       closeAccessModal();
       document.querySelector('[data-view="membership"]').click();
     }
 
+    let tipShown = false;
+    function showTipPrompt() {
+      if (!TIP_URL || tipShown) return;
+      tipShown = true;
+      document.getElementById("tipLink").href = TIP_URL;
+      document.getElementById("tipBanner").classList.remove("hidden");
+    }
+
+    // New editions live in private storage; the server decides who gets a short-lived link.
+    async function openPremium(path) {
+      if (!accountAccess) { openAccessModal(); return; }
+      const res = await accountClient.storage.from("premium").createSignedUrl(path, 60);
+      if (res.error || !res.data) { alert("That download couldn't be opened. Please try again in a moment."); return; }
+      location.assign(res.data.signedUrl);
+    }
+
     function handleScoreDownload(event, pdfUrl) {
-      if (isUnlocked()) {
+      if (FREE_ARCHIVE || isUnlocked()) {
+        // with a tip prompt, open the PDF in a new tab so the prompt stays on this one
+        if (TIP_URL) { event.currentTarget.target = "_blank"; event.currentTarget.rel = "noopener"; showTipPrompt(); }
         return true;
       }
       event.preventDefault();
@@ -993,6 +1182,10 @@
           year: parseInt(item.publication_year, 10) || 9999,
           popularity: Number(item.popularity) || 0,
           order: idx,
+          premium: item.tier === "premium",
+          premiumFiles: item.premium_files || {},
+          previewImage: item.preview_image || "",
+          previewAudio: item.preview_audio || "",
           tablet_pdf: resolvePdfPath(files.tablet_pdf || item.tablet_pdf, "scores_tablet", stem + "_Tablet.pdf"),
           print_pdf: resolvePdfPath(files.print_pdf || item.print_pdf, "scores_print", stem + "_Print.pdf")
         };
@@ -1011,12 +1204,29 @@
           s.sortTitle = fold(s.title);
         });
         document.getElementById("scoreCountText").textContent = scores.length + " Scores Online";
-        renderScores();
+        applyModel();
+        updateAccessUI();
+        applyDeepLink();
       } catch (err) {
         document.getElementById("scoreCountText").textContent = "Catalog Offline";
         document.getElementById("scoreGrid").innerHTML =
           '<div class="info-card"><p>Unable to load master_catalog.json (' + err.message + ').</p></div>';
       }
+    }
+
+    // Links from the library/ landing pages: ?score=ID shows one score, ?composer=NAME filters.
+    function applyDeepLink() {
+      const params = new URLSearchParams(location.search);
+      const id = params.get("score"), composer = params.get("composer");
+      if (id && scores.some(function(s) { return String(s.id) === id; })) {
+        window.onlyScoreId = id;
+      } else if (composer && scores.some(function(s) { return s.composer === composer; })) {
+        window.selectedComposer = composer;
+        document.getElementById("composerFilter").value = composer;
+      } else {
+        return;
+      }
+      renderScores();
     }
 
     function seasonBadgeClass(season) {
@@ -1125,7 +1335,9 @@
       var selComp = window.selectedComposer || "ALL";
       var visLimit = window.visibleLimit || 60;
 
+      const only = window.onlyScoreId;
       const filtered = scores.filter(function(s) {
+        if (only) return String(s.id) === only;
         const matchesTradition = selTrad === "ALL" || (s.tradition || "") === selTrad;
         const matchesComposer = selComp === "ALL" || (s.composer || "") === selComp;
         const matchesSeason = selectedSeason === "ALL" || s.season === selectedSeason;
@@ -1147,7 +1359,7 @@
       filtered.sort(cmp);
 
       const isFiltered = selTrad !== "ALL" || selComp !== "ALL" || selectedSeason !== "ALL" || selectedUse !== "ALL" ||
-        selectedFormat !== "ALL" || selectedVoicing !== "ALL" || selectedSource !== "ALL" || q.length > 0;
+        selectedFormat !== "ALL" || selectedVoicing !== "ALL" || selectedSource !== "ALL" || q.length > 0 || Boolean(only);
       document.getElementById("resetBtn").classList.toggle("hidden", !isFiltered);
       var shownCount = Math.min(visLimit, filtered.length);
       document.getElementById("resultsSummary").textContent = "Showing " + shownCount + " of " + filtered.length + " matching scores (" + scores.length + " total)";
@@ -1170,13 +1382,28 @@
         }
       }
 
-      const unlocked = isUnlocked();
+      const unlocked = FREE_ARCHIVE || isUnlocked();
       const icon = unlocked ? "↓" : "🔒";
+      const premiumIcon = accountAccess ? "↓" : "🔒";
+      function premiumButton(path, label, cls) {
+        return path ? '<button type="button" class="btn-pdf ' + cls + '" data-premium="' + esc(path) + '"><span class="lock-icon">' +
+          premiumIcon + '</span> ' + label + '</button>' : "";
+      }
+      // previews are public files in this repository (relative paths only)
+      function previewRow(s) {
+        const local = function(u) { return /^previews\/[\w .\/-]+$/.test(u) ? esc(u) : ""; };
+        const img = local(s.previewImage), audio = local(s.previewAudio);
+        if (!img && !audio) return "";
+        return '<div class="preview-row">' + (img ? '<a href="' + img + '" target="_blank" rel="noopener">Preview page 1</a>' : "") +
+          (audio ? '<audio controls preload="none" src="' + audio + '"></audio>' : "") + '</div>';
+      }
       grid.innerHTML = filtered.slice(0, visLimit).map(function(s) {
         const bwvTag = s.bwv ? '<span class="badge badge-bwv">' + esc(s.bwv) + '</span>' : '';
         const englishLine = s.english ? '<p class="score-english">' + esc(s.english) + '</p>' : '';
         const editionNote = s.linkOnly && s.edition ? ' &middot; ' + esc(s.edition) : '';
-        const actions = s.linkOnly
+        const actions = s.premium
+          ? premiumButton(s.premiumFiles.tablet_pdf, "Tablet PDF", "btn-tablet") + premiumButton(s.premiumFiles.print_pdf, "Print PDF", "btn-print")
+          : s.linkOnly
           ? '<a class="btn-pdf btn-tablet" href="' + safeUrl(s.externalUrl) + '" target="_blank" rel="noopener">' +
               'View scan <span class="lock-icon">↗</span>' +
             '</a>' +
@@ -1199,15 +1426,23 @@
               '<span class="badge badge-use">' + esc(s.use) + '</span>' +
               (s.voicing ? '<span class="badge badge-voicing">' + { manuals: "Manuals only", pedal: "Pedal", harmonium: "Harmonium" }[s.voicing] + '</span>' : '') +
               (s.linkOnly ? '<span class="badge badge-format-scan">Free scan</span>' : '<span class="badge badge-format-engraved">Engraved PDF</span>') +
+              (s.premium ? '<span class="badge badge-new">New edition &middot; Members</span>' : '') +
             '</div>' +
             '<h2 class="score-title">' + esc(s.title) + '</h2>' +
             englishLine +
             '<p class="score-subtitle">' + esc(s.composer) + editionNote + '</p>' +
+            (s.premium ? previewRow(s) : '') +
           '</div>' +
           '<div class="score-actions">' + actions + '</div>' +
         '</article>';
       }).join("");
     }
+
+    // Any use of the search panel or Reset leaves the single-score view.
+    ["input", "change", "click"].forEach(function(type) {
+      document.querySelector(".search-panel").addEventListener(type, function() { window.onlyScoreId = null; }, true);
+    });
+    document.getElementById("resetBtn").addEventListener("click", function() { window.onlyScoreId = null; }, true);
 
     document.getElementById("searchInput").addEventListener("input", function(e) {
       searchQuery = e.target.value;
@@ -1256,6 +1491,11 @@
       renderScores();
     });
 
+    document.getElementById("scoreGrid").addEventListener("click", function(e) {
+      const btn = e.target.closest("[data-premium]");
+      if (btn) openPremium(btn.dataset.premium);
+    });
+
     document.getElementById("loadMoreBtn").addEventListener("click", function() {
       window.visibleLimit = (window.visibleLimit || 60) + 60;
       renderScores();
@@ -1289,7 +1529,7 @@
         document.querySelectorAll("nav.tabs .tab-btn").forEach(function(t) { t.classList.remove("active"); });
         tab.classList.add("active");
         const view = tab.dataset.view;
-        ["catalog", "guide", "membership"].forEach(function(v) {
+        ["catalog", "guide", "membership", "commission"].forEach(function(v) {
           document.getElementById("view-" + v).classList.toggle("hidden", v !== view);
         });
       });
@@ -1315,6 +1555,7 @@
       });
     }
 
+    applyModel();
     updateAccessUI();
     // ---------- Accounts (stage 1: sign up, confirm, sign in, reset password) ----------
     let accountClient = null;
@@ -1356,6 +1597,11 @@
       if (accountSession) loadAccountAccess();
       if (accountSession && cameFromResetLink()) { history.replaceState(null, "", location.pathname); openAccountModal("newpw"); }
       else if (accountSession && cameFromEmailLink()) showConfirmedAccount();
+      else if (/account=(subscribed|subscribe|open)/.test(ARRIVAL_URL)) {
+        justSubscribed = /account=subscribed/.test(ARRIVAL_URL);
+        history.replaceState(null, "", location.pathname);
+        openAccountModal(accountSession ? "account" : "signin");
+      }
       else if (ARRIVAL_HASH === "#signin") openAccountModal("signin");
     }
 
@@ -1550,7 +1796,8 @@
     async function loadAccountAccess() {
       let profile = null;
       if (accountSession) {
-        const res = await accountClient.from("profiles").select("access_reason, access_until")
+        const res = await accountClient.from("profiles")
+          .select("access_reason, access_until, trial_used_at, stripe_status, stripe_customer_id")
           .eq("id", accountSession.user.id).maybeSingle();
         profile = res.data || null;
       }
@@ -1567,36 +1814,110 @@
       return profile;
     }
 
-    async function renderAccountStatus() {
+    let justSubscribed = false;
+
+    async function renderAccountStatus(attempt) {
       const box = document.getElementById("accountStatus");
       const form = document.getElementById("accessRequestForm");
+      const planBox = document.getElementById("planBox");
+      const manageBox = document.getElementById("manageBox");
       box.classList.remove("account-status-ok");
-      form.classList.add("hidden");
-      box.textContent = "Checking your access…";
+      [form, planBox, manageBox].forEach(function(el) { el.classList.add("hidden"); });
+      if (!attempt) box.textContent = "Checking your access…";
       if (!accountSession) return;
       document.getElementById("accountEmail").textContent = accountSession.user.email;
       const p = await loadAccountAccess();
-      if (accountAccess) {
-        box.classList.add("account-status-ok");
-        box.textContent = ACCESS_LABELS[p.access_reason] +
-          (p.access_until ? " until " + formatDate(p.access_until) : "") + ". Score downloads are unlocked.";
+      const unlockedWhat = FREE_ARCHIVE ? "New editions are unlocked." : "Score downloads are unlocked.";
+
+      // back from Stripe: the webhook usually arrives within a few seconds
+      if (justSubscribed && !(accountAccess && accountAccess.access_reason === "subscriber")) {
+        box.textContent = "Thank you! Your subscription is being set up. This takes a few seconds…";
+        if ((attempt || 0) < 15) { setTimeout(function() { renderAccountStatus((attempt || 0) + 1); }, 2000); return; }
+        box.textContent = "Thank you! Your payment went through, but your account hasn't been updated yet. " +
+          "Please reload the page in a minute. If downloads are still locked, reply to your receipt email.";
         return;
       }
+      justSubscribed = false;
+
+      if (accountAccess) {
+        const r = p.access_reason;
+        box.classList.add("account-status-ok");
+        if (r === "trial" && FREE_ARCHIVE && !membershipOpen()) {
+          box.textContent = "Free trial until " + formatDate(p.access_until) + ". " + unlockedWhat;
+        } else if (r === "subscriber") {
+          box.textContent = "Thank you for subscribing. " + unlockedWhat;
+          manageBox.classList.remove("hidden");
+        } else if (r === "trial") {
+          box.textContent = "Free trial until " + formatDate(p.access_until) + ". " + unlockedWhat + " " +
+            "To keep them after the trial, subscribe at any time:";
+          document.getElementById("trialRow").classList.add("hidden");
+          document.getElementById("subscribeLabel").textContent = "Subscribe";
+          planBox.classList.remove("hidden");
+        } else {
+          box.textContent = ACCESS_LABELS[r] + (p.access_until ? " until " + formatDate(p.access_until) : "") +
+            ". " + unlockedWhat;
+        }
+        return;
+      }
+
+      if (FREE_ARCHIVE && !membershipOpen()) {
+        box.textContent = "The archive is free to download without signing in. Membership for the new editions isn't open yet.";
+        if (p && p.stripe_customer_id) manageBox.classList.remove("hidden");
+        return;
+      }
+
       let text = "";
-      if (p && p.access_reason === "chapter" && p.access_until) text = "Your chapter access ended on " + formatDate(p.access_until) + ". ";
+      if (p && p.access_reason === "trial") text = "Your free trial ended on " + formatDate(p.access_until) + ". ";
+      else if (p && p.access_reason === "subscriber") text = "Your subscription has ended. ";
+      else if (p && p.access_reason === "chapter" && p.access_until) text = "Your chapter access ended on " + formatDate(p.access_until) + ". ";
       else if (p && p.access_reason !== "none" && p.access_until) text = "Your free access ended on " + formatDate(p.access_until) + ". ";
-      text += "Score downloads are free for organ students and teachers with a school or university email address and for " +
-        "Chambersburg AGO members. A seven-day trial and subscriptions for everyone else are coming soon.";
+      text += (FREE_ARCHIVE ? "New editions are" : "Score downloads are") + " free for organ students and teachers with a school or university email address and for " +
+        "Chambersburg AGO members. Everyone else can " + (p && p.trial_used_at ? "subscribe:" : "try them free for seven days, then subscribe:");
       box.textContent = text;
+      document.getElementById("trialRow").classList.toggle("hidden", Boolean(p && p.trial_used_at));
+      document.getElementById("subscribeLabel").textContent = p && p.trial_used_at ? "Subscribe" : "Or subscribe now";
+      planBox.classList.remove("hidden");
+      if (p && p.stripe_customer_id) manageBox.classList.remove("hidden");
+
       const req = await accountClient.from("access_requests").select("status, created_at")
         .order("created_at", { ascending: false }).limit(1).maybeSingle();
       if (req.data && req.data.status === "pending") {
-        box.textContent += " Your request for student access, sent " + formatDate(req.data.created_at) +
-          ", is waiting for review. Downloads unlock as soon as it is approved.";
+        box.textContent += " (Your request for student access, sent " + formatDate(req.data.created_at) +
+          ", is waiting for review. Downloads unlock as soon as it is approved.)";
       } else {
-        if (req.data && req.data.status === "declined") box.textContent += " Your earlier request for student access wasn't approved.";
         form.classList.remove("hidden");
       }
+    }
+
+    async function accountStartTrial(btn) {
+      btn.disabled = true;
+      const res = await accountClient.rpc("start_trial");
+      btn.disabled = false;
+      if (res.error) { accountError(res.error.message); return; }
+      accountError("");
+      await renderAccountStatus();
+    }
+
+    // ask a server function for a Stripe page, then go there
+    async function goToStripe(fn, body, btn, fallback) {
+      btn.disabled = true;
+      accountError("");
+      const res = await accountClient.functions.invoke(fn, { body: body });
+      if (res.data && res.data.url) { location.href = res.data.url; return; }
+      btn.disabled = false;
+      let msg = fallback;
+      try { const j = await res.error.context.json(); if (j && j.error) msg = j.error; } catch (e) {}
+      accountError(msg);
+    }
+
+    function accountSubscribe(plan, btn) {
+      goToStripe("create-checkout", { plan: plan, return_url: location.origin + location.pathname }, btn,
+        "The payment page couldn't be opened. Please try again in a moment.");
+    }
+
+    function accountManage(btn) {
+      goToStripe("customer-portal", { return_url: location.origin + location.pathname }, btn,
+        "The subscription page couldn't be opened. Please try again in a moment.");
     }
 
     async function accountRequestAccess(ev) {
