@@ -370,6 +370,10 @@
     .badge-new { background: var(--accent-amethyst-soft); color: var(--accent-amethyst); }
     .preview-row { display: flex; gap: 0.7rem; flex-wrap: wrap; align-items: center; margin-top: 0.5rem; font-size: 0.84rem; }
     .preview-row audio { height: 32px; max-width: 100%; }
+    .sample-list { list-style: none; padding: 0; margin: 0.5rem 0; }
+    .sample-list li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.35rem 0; border-bottom: 1px solid rgba(127,127,127,0.2); }
+    .sample-list audio { height: 32px; max-width: 100%; }
+    .sample-credit { font-size: 0.85rem; opacity: 0.8; }
     .tip-banner {
       position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); width: min(560px, calc(100% - 2rem));
       background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: var(--radius-lg);
@@ -646,6 +650,16 @@
           <li><strong>Three staves</strong>, with the pedal part on its own staff, as organists expect to read it.</li>
           <li><strong>Registrations and piston changes</strong> for your stoplist, marked where they happen.</li>
         </ul>
+        <h3>Hear examples</h3>
+        <p>The opening of five of our arrangements. They are played on a modest organ, the kind our standard registrations are written for: two manuals and pedal, 17 stops (about 20 ranks), typical of a mid-sized parish church. They show the arrangements, not what your instrument can do. On a larger organ, a custom transcription's registrations are written for your own stoplist, and will use more colours and bigger builds than you hear here.</p>
+        <ul class="sample-list">
+          <li><span>Amazing Grace <em>(traditional)</em></span><audio controls preload="none" src="previews/amazing_grace_sample.m4a"></audio></li>
+          <li><span>Ode to Joy <em>(Beethoven)</em></span><audio controls preload="none" src="previews/ode_to_joy_sample.m4a"></audio></li>
+          <li><span>When the Saints Go Marching In <em>(traditional)</em></span><audio controls preload="none" src="previews/when_the_saints_sample.m4a"></audio></li>
+          <li><span>Jeanie with the Light Brown Hair <em>(Foster)</em></span><audio controls preload="none" src="previews/jeanie_sample.m4a"></audio></li>
+          <li><span>Nessun dorma <em>(Puccini)</em></span><audio controls preload="none" src="previews/nessun_dorma_sample.m4a"></audio></li>
+        </ul>
+        <p class="sample-credit">Audio: <a href="https://www.modartt.com/organteq" target="_blank" rel="noopener">Organteq</a> by Modartt.</p>
         <p>We can take on public-domain music. For music under copyright, you need written permission from the rights holder first.</p>
         <form id="commissionForm" onsubmit="return commissionSubmit(event)">
           <label class="gate-label" for="cName">Your name</label>
