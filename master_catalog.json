@@ -125718,5 +125718,45 @@
     "tag_basis": "title word 'offertories'",
     "popularity": 13,
     "popularity_basis": "composer article: Alfred Lefébure-Wély"
+  },
+  {
+    "id": "GALLICA_Vierne_6_Symphonie_pour_orgue_Louis_Vierne_op_59_Roquebrune_15_juillet_15_septem",
+    "catalog_num": "Op. 59",
+    "composer": "Louis Vierne",
+    "title_de": "6e Symphonie pour orgue, op. 59 (autograph manuscript, Roquebrune, July–September 1930)",
+    "title_en": "",
+    "season": "General / Ordinary Time",
+    "service_use": [
+      "Voluntary"
+    ],
+    "difficulty": null,
+    "voicing": "",
+    "source_rel_path": "",
+    "files": {
+      "tablet_pdf": "",
+      "print_pdf": ""
+    },
+    "title": "6e Symphonie pour orgue, op. 59 (autograph manuscript, Roquebrune, July–September 1930)",
+    "staves": null,
+    "source_repository": "Gallica",
+    "source_url": "https://catalogue.bnf.fr/ark:/12148/cb39582418s",
+    "composer_dates": "1870–1937",
+    "tradition": "French",
+    "era": "Early 20th Century",
+    "catalog_number": "Op. 59",
+    "publisher": "1930",
+    "publication_year": "1930",
+    "license": "Public domain in the US from 2027-01-01 (first published 1931); Gallica scan: free non-commercial reuse; linked, not hosted",
+    "ingest_method": "link-only",
+    "external_url": "https://gallica.bnf.fr/ark:/12148/btv1b525122416",
+    "external_files": [
+      {
+        "file_name": "btv1b525122416",
+        "description": "Gallica scan",
+        "publisher": "1930",
+        "year": "1930",
+        "url": "https://gallica.bnf.fr/ark:/12148/btv1b525122416"
+      }
+    ]
   }
 ]
